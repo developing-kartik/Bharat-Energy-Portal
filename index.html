@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bharat Energy Portal — Live Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased">
+  <div class="max-w-7xl mx-auto px-4 py-8">
+    <!-- Header -->
+    <header class="flex flex-col md:flex-row md:items-center md:justify-between border-b border-slate-800 pb-6 mb-8 gap-4">
+      <div>
+        <h1 class="text-3xl font-bold text-emerald-400">Bharat Energy Portal</h1>
+        <p class="text-slate-400 text-sm mt-1">Automated Indian Power Capacity, Market & Sustainability Tracker</p>
+      </div>
+      <div class="bg-slate-900 border border-slate-800 rounded-lg px-4 py-2 text-sm">
+        <div class="flex items-center gap-2">
+          <span class="h-2.5 w-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span id="statusText" class="text-slate-200 font-medium">Loading live feed...</span>
+        </div>
+        <div id="updatedTime" class="text-xs text-slate-400 mt-1">Last sync: --</div>
+      </div>
+    </header>
+
+    <!-- KPI Cards -->
+    <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+        <p class="text-xs uppercase tracking-wider text-slate-400">Total Installed Capacity</p>
+        <p id="kpiTotal" class="text-3xl font-bold text-white mt-2">-- GW</p>
+        <p class="text-xs text-emerald-400 mt-1">Non-Fossil Share: <span id="kpiNonFossil">--%</span></p>
+      </div>
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+        <p class="text-xs uppercase tracking-wider text-slate-400">Peak Demand (ATH 2026)</p>
+        <p id="kpiPeak" class="text-3xl font-bold text-white mt-2">-- GW</p>
+        <p class="text-xs text-slate-400 mt-1">Energy Shortage: <span id="kpiShortage">--%</span></p>
+      </div>
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+        <p class="text-xs uppercase tracking-wider text-slate-400">Per Capita Consumption</p>
+        <p id="kpiCapita" class="text-3xl font-bold text-white mt-2">-- kWh</p>
+        <p class="text-xs text-slate-400 mt-1">T&amp;D Loss: <span id="kpiTdLoss">--%</span></p>
+      </div>
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+        <p class="text-xs uppercase tracking-wider text-slate-400">2030 Non-Fossil Target</p>
+        <p id="kpiTarget" class="text-3xl font-bold text-emerald-400 mt-2">--%</p>
+        <p class="text-xs text-slate-400 mt-1"><span id="kpiNfGw">--</span> / 500 GW achieved</p>
+      </div>
+    </section>
+
+    <!-- Charts -->
+    <section class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+        <h2 class="text-lg font-semibold mb-4">Installed Capacity Mix (GW)</h2>
+        <div class="relative h-72">
+          <canvas id="capacityChart"></canvas>
+        </div>
+      </div>
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+        <h2 class="text-lg font-semibold mb-4">Top 6 States — RE Potential Share (%)</h2>
+        <div class="relative h-72">
+          <canvas id="regionalChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- Official Portals Footer -->
+    <footer class="bg-slate-900 border border-slate-800 rounded-xl p-5 text-sm text-slate-400 flex flex-wrap gap-6 justify-between items-center">
+      <div>Data Sources: National Power Portal (NPP), CEA, MoSPI Energy Statistics India, MERIT India</div>
+      <div class="flex gap-4">
+        <a href="https://npp.gov.in/dashBoard/gc-map-dashboard-meritchart" target="_blank" class="text-emerald-400 hover:underline">NPP MERIT India</a>
+        <a href="https://cea.nic.in" target="_blank" class="text-emerald-400 hover:underline">CEA</a>
+        <a href="https://www.iexindia.com" target="_blank" class="text-emerald-400 hover:underline">IEX India</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    async function loadDashboard() {
+      // Cache-busting timestamp ensures fresh data on every visit
+      const res = await fetch(`./data.json?t=${Date.now()}`);
+      const d = await res.json();
+
+      document.getElementById('statusText').textContent = d.source_status;
+      document.getElementById('updatedTime').textContent = `Last sync: ${d.last_updated_ist}`;
+
+      document.getElementById('kpiTotal').textContent = `${d.installed_capacity.total_gw} GW`;
+      document.getElementById('kpiNonFossil').textContent = `${d.sustainability.non_fossil_pct}%`;
+      document.getElementById('kpiPeak').textContent = `${d.macro_stats.peak_demand_ath_gw} GW`;
+      document.getElementById('kpiShortage').textContent = `${d.macro_stats.energy_shortage_pct}%`;
+      document.getElementById('kpiCapita').textContent = `${d.macro_stats.per_capita_kwh} kWh`;
+      document.getElementById('kpiTdLoss').textContent = `${d.macro_stats.td_loss_pct}%`;
+
+      const pctTarget = ((d.sustainability.non_fossil_gw / d.sustainability.target_2030_gw) * 100).toFixed(1);
+      document.getElementById('kpiTarget').textContent = `${pctTarget}%`;
+      document.getElementById('kpiNfGw').textContent = `${d.sustainability.non_fossil_gw} GW`;
+
+      // Capacity Doughnut Chart
+      new Chart(document.getElementById('capacityChart'), {
+        type: 'doughnut',
+        data: {
+          labels: ['Renewable Energy (RES)', 'Thermal', 'Large Hydro', 'Nuclear'],
+          datasets: [{
+            data: [
+              d.installed_capacity.res_gw,
+              d.installed_capacity.thermal_gw,
+              d.installed_capacity.hydro_gw,
+              d.installed_capacity.nuclear_gw
+            ],
+            backgroundColor: ['#10b981', '#f59e0b', '#3b82f6', '#8b5cf6'],
+            borderWidth: 0
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: 'bottom', labels: { color: '#cbd5e1' } }
+          }
+        }
+      });
+
+      // Regional RE Bar Chart
+      new Chart(document.getElementById('regionalChart'), {
+        type: 'bar',
+        data: {
+          labels: d.regional_re_share.map(s => s.state),
+          datasets: [{
+            label: 'Share of National RE Potential (%)',
+            data: d.regional_re_share.map(s => s.share_pct),
+            backgroundColor: '#10b981',
+            borderRadius: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            x: { ticks: { color: '#cbd5e1' }, grid: { display: false } },
+            y: { ticks: { color: '#cbd5e1' }, grid: { color: '#1e293b' } }
+          }
+        }
+      });
+    }
+
+    loadDashboard();
+  </script>
+</body>
+</html>
