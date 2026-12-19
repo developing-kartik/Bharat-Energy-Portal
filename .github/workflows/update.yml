@@ -2,7 +2,7 @@ name: Auto-Update Energy Data
 
 on:
   schedule:
-    - cron: '0 */6 * * *' # Runs automatically every 6 hours
+    - cron: '*/15 * * * *' # Runs automatically every 6 hours
   workflow_dispatch:       # Allows manual 1-click run from Actions tab
 
 permissions:
