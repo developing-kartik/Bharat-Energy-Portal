@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "19 Dec 2026, 12:30 PM IST",
+  "last_updated_ist": "19 Dec 2026, 06:18 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -181,6 +181,18 @@
     },
     {
       "category": "Renewable",
+      "title": "TruAlt Bioenergy MD Vijay Murugesh Nirani appointed ISMA vice president",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/trualt-bioenergy-md-vijay-murugesh-nirani-appointed-isma-vice-president/136874148",
+      "pub_date": "Sat, 19 Dec 2026 15:56:42 +0530"
+    },
+    {
+      "category": "Renewable",
+      "title": "West Bengal signs pact with Adani for 2,500MW green power; group announces ₹50,000cr investment",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/west-bengal-signs-pact-with-adani-for-2500mw-green-power-group-announces-50000cr-investment/136870418",
+      "pub_date": "Sat, 19 Dec 2026 11:45:46 +0530"
+    },
+    {
+      "category": "Renewable",
       "title": "DHBVN to more than double Haryana solar capacity as 55 projects await commissioning by March 2027",
       "link": "https://energy.economictimes.indiatimes.com/news/renewable/dhbvn-to-more-than-double-haryana-solar-capacity-as-55-projects-await-commissioning-by-march-2027/136847948",
       "pub_date": "Fri, 18 Dec 2026 15:33:15 +0530"
@@ -192,16 +204,10 @@
       "pub_date": "Fri, 18 Dec 2026 12:14:29 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "Premier Energies, Waaree Energies shares plunge up to 10% as PM Surya Ghar portal halts new applications",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/premier-energies-waaree-energies-shares-plunge-up-to-10-as-pm-surya-ghar-portal-halts-new-applications/136840978",
-      "pub_date": "Fri, 18 Dec 2026 11:24:51 +0530"
-    },
-    {
-      "category": "Renewable",
-      "title": "Andhra has potential to emerge as major green hydrogen hub: Pralhad Joshi",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/andhra-has-potential-to-emerge-as-major-green-hydrogen-hub-pralhad-joshi/136821153",
-      "pub_date": "Thu, 17 Dec 2026 17:45:34 +0530"
+      "category": "Coal",
+      "title": "Drilling rig reaches spot near Chinakuri mine to make boreholes to assess underground conditions",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/drilling-rig-reaches-spot-near-chinakuri-mine-to-make-boreholes-to-assess-underground-conditions/136870726",
+      "pub_date": "Sat, 19 Dec 2026 12:06:29 +0530"
     },
     {
       "category": "Coal",
@@ -222,10 +228,16 @@
       "pub_date": "Fri, 18 Dec 2026 13:33:32 +0530"
     },
     {
-      "category": "Coal",
-      "title": "5 more bodies recovered from Bengal mine; expert says finding survivors would be 'miracle'",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/5-more-bodies-recovered-from-bengal-mine-expert-says-finding-survivors-would-be-miracle/136840125",
-      "pub_date": "Fri, 18 Dec 2026 10:37:04 +0530"
+      "category": "Oil & Gas",
+      "title": "ONGC's overseas arm incorporates US subsidiary in Texas to pursue energy biz",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/ongcs-overseas-arm-incorporates-us-subsidiary-in-texas-to-pursue-energy-biz/136872632",
+      "pub_date": "Sat, 19 Dec 2026 14:26:08 +0530"
+    },
+    {
+      "category": "Oil & Gas",
+      "title": "India rides out historic Hormuz oil shock through deft diplomacy, but pays $41 bn price",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/india-rides-out-historic-hormuz-oil-shock-through-deft-diplomacy-but-pays-41-bn-price/136872495",
+      "pub_date": "Sat, 19 Dec 2026 14:21:57 +0530"
     },
     {
       "category": "Oil & Gas",
@@ -238,18 +250,6 @@
       "title": "BPCL gets Tamil Nadu notices proposing ₹3,306 crore VAT penalty",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/bpcl-gets-tamil-nadu-notices-proposing-3306-crore-vat-penalty/136867488",
       "pub_date": "Sat, 19 Dec 2026 08:24:27 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "China, India push for better terms in 2027 West Asia oil deals",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/china-india-push-for-better-terms-in-2027-west-asia-oil-deals/136867339",
-      "pub_date": "Sat, 19 Dec 2026 08:10:58 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "India open to increasing US LNG imports if prices competitive: Hardeep Puri",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/india-open-to-increasing-us-lng-imports-if-prices-competitive-hardeep-puri/136845380",
-      "pub_date": "Fri, 18 Dec 2026 14:11:42 +0530"
     }
   ]
 }
