@@ -1,12 +1,42 @@
 {
-  "last_updated_ist": "19 Dec 2026, 11:53 AM IST",
-  "source_status": "NPP MERIT India Reachable (Synced)",
+  "last_updated_ist": "19 Dec 2026, 12:19 PM IST",
+  "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
     "res_gw": 256.51,
     "thermal_gw": 250.87,
     "hydro_gw": 52.31,
-    "nuclear_gw": 8.78
+    "nuclear_gw": 8.78,
+    "solar_gw": 175.0,
+    "wind_gw": 59.2,
+    "other_res_gw": 22.31
+  },
+  "daily_generation_gwh": {
+    "date": "17 Dec 2026",
+    "total": 4382.6,
+    "thermal": 3966.29,
+    "hydro": 268.35,
+    "nuclear": 144.38,
+    "bhutan_import": 3.58
+  },
+  "transmission": {
+    "lines_ckm": 514261,
+    "transformation_mva": 1545175
+  },
+  "daily_coal_kt": {
+    "date": "17 Dec 2026",
+    "stock": 28150.72,
+    "receipt": 2639.48,
+    "consumption": 2574.27
+  },
+  "oil_gas_bio": {
+    "refining_capacity_mmtpa": 258.1,
+    "refineries_count": 22,
+    "ethanol_blending_pct": 20.0,
+    "ethanol_consumption_bl": 11.0,
+    "cbg_operational_plants": 108,
+    "coal_captive_commercial_mt": 210.46,
+    "coal_imports_fy26_mt": 45.4
   },
   "macro_stats": {
     "peak_demand_ath_gw": 270.82,
@@ -14,7 +44,10 @@
     "td_loss_pct": 17.0,
     "energy_shortage_pct": 0.03,
     "discom_profit_cr": 2701,
-    "smart_meters_crore": 5.62
+    "smart_meters_crore": 5.62,
+    "plf_coal_pct": 68.0,
+    "plf_nuclear_pct": 82.0,
+    "plf_gas_pct": 18.0
   },
   "sustainability": {
     "non_fossil_pct": 55.9,
@@ -23,32 +56,224 @@
     "solar_mfg_gw_yr": 225.0,
     "wind_mfg_gw_yr": 24.0,
     "bess_installed_gwh": 14.9,
-    "bess_pipeline_gwh": 112.6
+    "bess_pipeline_gwh": 112.6,
+    "psp_installed_gw": 7.43,
+    "psp_under_construction_gw": 15.87
   },
   "regional_re_share": [
     {
       "state": "Rajasthan",
-      "share_pct": 23.7
+      "share_pct": 23.7,
+      "strength": "Utility solar parks, desert land"
     },
     {
       "state": "Maharashtra",
-      "share_pct": 14.26
+      "share_pct": 14.26,
+      "strength": "Wind, solar, C&I open access"
     },
     {
       "state": "Gujarat",
-      "share_pct": 9.1
+      "share_pct": 9.1,
+      "strength": "Wind-solar hybrids, green H2 hubs"
     },
     {
       "state": "Andhra Pradesh",
-      "share_pct": 9.1
+      "share_pct": 9.1,
+      "strength": "Solar, wind, pumped storage hydro"
     },
     {
       "state": "Karnataka",
-      "share_pct": 8.59
+      "share_pct": 8.59,
+      "strength": "Mature wind/solar parks, open access"
     },
     {
       "state": "Madhya Pradesh",
-      "share_pct": 8.09
+      "share_pct": 8.09,
+      "strength": "Large solar parks, central grid"
+    }
+  ],
+  "iex_24h": [
+    {
+      "hr": "00:00",
+      "dam": 3.45,
+      "rtm": 3.6
+    },
+    {
+      "hr": "02:00",
+      "dam": 3.1,
+      "rtm": 3.25
+    },
+    {
+      "hr": "04:00",
+      "dam": 3.2,
+      "rtm": 3.15
+    },
+    {
+      "hr": "06:00",
+      "dam": 4.1,
+      "rtm": 4.35
+    },
+    {
+      "hr": "08:00",
+      "dam": 4.8,
+      "rtm": 5.1
+    },
+    {
+      "hr": "10:00",
+      "dam": 3.3,
+      "rtm": 3.1
+    },
+    {
+      "hr": "12:00",
+      "dam": 2.65,
+      "rtm": 2.4
+    },
+    {
+      "hr": "14:00",
+      "dam": 2.85,
+      "rtm": 2.6
+    },
+    {
+      "hr": "16:00",
+      "dam": 4.2,
+      "rtm": 4.55
+    },
+    {
+      "hr": "18:00",
+      "dam": 7.8,
+      "rtm": 8.4
+    },
+    {
+      "hr": "20:00",
+      "dam": 9.1,
+      "rtm": 9.65
+    },
+    {
+      "hr": "22:00",
+      "dam": 5.4,
+      "rtm": 5.15
+    }
+  ],
+  "latest_news": [
+    {
+      "category": "Policy",
+      "title": "Centre to pay out Rs 1 lakh crore via direct benefit transfer scheme in 2017-18",
+      "link": "https://energy.economictimes.indiatimes.com/news/centre-to-pay-out-rs-1-lakh-crore-via-direct-benefit-transfer-scheme-in-2017-18/58709884",
+      "pub_date": "Wed, 17 May 2017 08:37:45 +0530"
+    },
+    {
+      "category": "Policy",
+      "title": "Trump calls for expanded US nuclear capability until &#039;world comes to its senses&#039;",
+      "link": "https://energy.economictimes.indiatimes.com/news/trump-calls-for-expanded-us-nuclear-capability-until-world-comes-to-its-senses/56131602",
+      "pub_date": "Fri, 23 Dec 2016 07:48:10 +0530"
+    },
+    {
+      "category": "Policy",
+      "title": "No tax concession for political parties, clarifies FM Arun Jaitley",
+      "link": "https://energy.economictimes.indiatimes.com/news/no-tax-concession-for-political-parties-clarifies-fm-arun-jaitley/56039244",
+      "pub_date": "Sat, 17 Dec 2016 21:24:11 +0530"
+    },
+    {
+      "category": "Policy",
+      "title": "Government launches cash prize scheme to promote digital payments",
+      "link": "https://energy.economictimes.indiatimes.com/news/government-launches-cash-prize-scheme-to-promote-digital-payments/56000116",
+      "pub_date": "Thu, 15 Dec 2016 16:17:40 +0530"
+    },
+    {
+      "category": "Power",
+      "title": "Battery Smart files draft papers for \u20b91,650-cr IPO",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/battery-smart-files-draft-papers-for-1650-cr-ipo/136870060",
+      "pub_date": "Sat, 19 Dec 2026 11:31:31 +0530"
+    },
+    {
+      "category": "Power",
+      "title": "Andhra Pradesh discoms propose higher rates for EV stations, railways",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/andhra-pradesh-discoms-propose-higher-rates-for-ev-stations-railways/136869596",
+      "pub_date": "Sat, 19 Dec 2026 10:58:01 +0530"
+    },
+    {
+      "category": "Power",
+      "title": "Data centres, EVs to push electricity needs; peak demand likely to touch record 300 GW in 2027: Lal",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/data-centres-evs-to-push-electricity-needs-peak-demand-likely-to-touch-record-300-gw-in-2027-lal/136869552",
+      "pub_date": "Sat, 19 Dec 2026 10:55:44 +0530"
+    },
+    {
+      "category": "Power",
+      "title": "Centre sanctions \u20b943.62 crore for 236 EV chargers across Kerala under PM E-DRIVE",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/centre-sanctions-43-62-crore-for-236-ev-chargers-across-kerala-under-pm-e-drive/136868483",
+      "pub_date": "Sat, 19 Dec 2026 10:00:00 +0530"
+    },
+    {
+      "category": "Renewable",
+      "title": "West Bengal signs pact with Adani for 2,500MW green power; group announces \u20b950,000cr investment",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/west-bengal-signs-pact-with-adani-for-2500mw-green-power-group-announces-50000cr-investment/136870418",
+      "pub_date": "Sat, 19 Dec 2026 11:45:46 +0530"
+    },
+    {
+      "category": "Renewable",
+      "title": "DHBVN to more than double Haryana solar capacity as 55 projects await commissioning by March 2027",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/dhbvn-to-more-than-double-haryana-solar-capacity-as-55-projects-await-commissioning-by-march-2027/136847948",
+      "pub_date": "Fri, 18 Dec 2026 15:33:15 +0530"
+    },
+    {
+      "category": "Renewable",
+      "title": "Juniper Green Energy to invest \u20b932,082 cr in Gujarat for over 6 GW renewable capacity",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/juniper-green-energy-to-invest-32082-cr-in-gujarat-for-over-6-gw-renewable-capacity/136842349",
+      "pub_date": "Fri, 18 Dec 2026 12:14:29 +0530"
+    },
+    {
+      "category": "Renewable",
+      "title": "Premier Energies, Waaree Energies shares plunge up to 10% as PM Surya Ghar portal halts new applications",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/premier-energies-waaree-energies-shares-plunge-up-to-10-as-pm-surya-ghar-portal-halts-new-applications/136840978",
+      "pub_date": "Fri, 18 Dec 2026 11:24:51 +0530"
+    },
+    {
+      "category": "Coal",
+      "title": "Drilling rig reaches spot near Chinakuri mine to make boreholes to assess underground conditions",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/drilling-rig-reaches-spot-near-chinakuri-mine-to-make-boreholes-to-assess-underground-conditions/136870726",
+      "pub_date": "Sat, 19 Dec 2026 12:06:29 +0530"
+    },
+    {
+      "category": "Coal",
+      "title": "WB mine blast: Rescue teams reach areas where 20 workers feared trapped; 34 of 42 bodies recovered",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/wb-mine-blast-rescue-teams-reach-areas-where-20-workers-feared-trapped-34-of-42-bodies-recovered/136869491",
+      "pub_date": "Sat, 19 Dec 2026 10:53:03 +0530"
+    },
+    {
+      "category": "Coal",
+      "title": "Coal Ministry forms high-level panel to probe Chinakuri blast, report expected in 15 days",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/coal-ministry-forms-high-level-panel-to-probe-chinakuri-blast-report-expected-in-15-days/136848038",
+      "pub_date": "Fri, 18 Dec 2026 15:40:58 +0530"
+    },
+    {
+      "category": "Coal",
+      "title": "Bengal mine explosion: PM Modi reviews Chinakuri rescue operations as death toll hits 42",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/bengal-mine-explosion-pm-modi-reviews-chinakuri-rescue-operations-as-death-toll-hits-42/136844199",
+      "pub_date": "Fri, 18 Dec 2026 13:33:32 +0530"
+    },
+    {
+      "category": "Oil & Gas",
+      "title": "Oil slips but Middle East tanker attacks reboot risk premium",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium/136867552",
+      "pub_date": "Sat, 19 Dec 2026 08:30:51 +0530"
+    },
+    {
+      "category": "Oil & Gas",
+      "title": "BPCL gets Tamil Nadu notices proposing \u20b93,306 crore VAT penalty",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/bpcl-gets-tamil-nadu-notices-proposing-3306-crore-vat-penalty/136867488",
+      "pub_date": "Sat, 19 Dec 2026 08:24:27 +0530"
+    },
+    {
+      "category": "Oil & Gas",
+      "title": "China, India push for better terms in 2027 West Asia oil deals",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/china-india-push-for-better-terms-in-2027-west-asia-oil-deals/136867339",
+      "pub_date": "Sat, 19 Dec 2026 08:10:58 +0530"
+    },
+    {
+      "category": "Oil & Gas",
+      "title": "India open to increasing US LNG imports if prices competitive: Hardeep Puri",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/india-open-to-increasing-us-lng-imports-if-prices-competitive-hardeep-puri/136845380",
+      "pub_date": "Fri, 18 Dec 2026 14:11:42 +0530"
     }
   ]
 }
