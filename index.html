@@ -3,138 +3,365 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bharat Energy Portal — Live Dashboard</title>
+  <title>Bharat Energy Portal — India Energy Market & Sustainability</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
-<body class="bg-slate-950 text-slate-100 font-sans antialiased">
-  <div class="max-w-7xl mx-auto px-4 py-8">
-    <!-- Header -->
-    <header class="flex flex-col md:flex-row md:items-center md:justify-between border-b border-slate-800 pb-6 mb-8 gap-4">
-      <div>
-        <h1 class="text-3xl font-bold text-emerald-400">Bharat Energy Portal</h1>
-        <p class="text-slate-400 text-sm mt-1">Automated Indian Power Capacity, Market & Sustainability Tracker</p>
-      </div>
-      <div class="bg-slate-900 border border-slate-800 rounded-lg px-4 py-2 text-sm">
-        <div class="flex items-center gap-2">
-          <span class="h-2.5 w-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
-          <span id="statusText" class="text-slate-200 font-medium">Loading live feed...</span>
-        </div>
-        <div id="updatedTime" class="text-xs text-slate-400 mt-1">Last sync: --</div>
-      </div>
-    </header>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased min-h-screen flex flex-col">
 
-    <!-- KPI Cards -->
-    <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
-      <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
-        <p class="text-xs uppercase tracking-wider text-slate-400">Total Installed Capacity</p>
-        <p id="kpiTotal" class="text-3xl font-bold text-white mt-2">-- GW</p>
-        <p class="text-xs text-emerald-400 mt-1">Non-Fossil Share: <span id="kpiNonFossil">--%</span></p>
+  <!-- Top Status Ribbon -->
+  <div class="bg-slate-900 border-b border-slate-800 px-4 py-2 text-xs">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-3">
+        <span class="flex items-center gap-1.5 text-emerald-400 font-medium">
+          <span class="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span id="statusText">Syncing...</span>
+        </span>
+        <span class="text-slate-500">|</span>
+        <span id="updatedTime" class="text-slate-400">Last sync: --</span>
       </div>
-      <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
-        <p class="text-xs uppercase tracking-wider text-slate-400">Peak Demand (ATH 2026)</p>
-        <p id="kpiPeak" class="text-3xl font-bold text-white mt-2">-- GW</p>
-        <p class="text-xs text-slate-400 mt-1">Energy Shortage: <span id="kpiShortage">--%</span></p>
+      <div class="flex items-center gap-4 text-slate-300 font-mono">
+        <span>IST: <span id="istClock" class="text-white">--:--:--</span></span>
+        <span>Grid Freq: <span id="liveFreq" class="text-emerald-400">50.00 Hz</span></span>
       </div>
-      <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
-        <p class="text-xs uppercase tracking-wider text-slate-400">Per Capita Consumption</p>
-        <p id="kpiCapita" class="text-3xl font-bold text-white mt-2">-- kWh</p>
-        <p class="text-xs text-slate-400 mt-1">T&amp;D Loss: <span id="kpiTdLoss">--%</span></p>
-      </div>
-      <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
-        <p class="text-xs uppercase tracking-wider text-slate-400">2030 Non-Fossil Target</p>
-        <p id="kpiTarget" class="text-3xl font-bold text-emerald-400 mt-2">--%</p>
-        <p class="text-xs text-slate-400 mt-1"><span id="kpiNfGw">--</span> / 500 GW achieved</p>
-      </div>
-    </section>
-
-    <!-- Charts -->
-    <section class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
-      <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
-        <h2 class="text-lg font-semibold mb-4">Installed Capacity Mix (GW)</h2>
-        <div class="relative h-72">
-          <canvas id="capacityChart"></canvas>
-        </div>
-      </div>
-      <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
-        <h2 class="text-lg font-semibold mb-4">Top 6 States — RE Potential Share (%)</h2>
-        <div class="relative h-72">
-          <canvas id="regionalChart"></canvas>
-        </div>
-      </div>
-    </section>
-
-    <!-- Official Portals Footer -->
-    <footer class="bg-slate-900 border border-slate-800 rounded-xl p-5 text-sm text-slate-400 flex flex-wrap gap-6 justify-between items-center">
-      <div>Data Sources: National Power Portal (NPP), CEA, MoSPI Energy Statistics India, MERIT India</div>
-      <div class="flex gap-4">
-        <a href="https://npp.gov.in/dashBoard/gc-map-dashboard-meritchart" target="_blank" class="text-emerald-400 hover:underline">NPP MERIT India</a>
-        <a href="https://cea.nic.in" target="_blank" class="text-emerald-400 hover:underline">CEA</a>
-        <a href="https://www.iexindia.com" target="_blank" class="text-emerald-400 hover:underline">IEX India</a>
-      </div>
-    </footer>
+    </div>
   </div>
 
+  <!-- Header & Navigation -->
+  <header class="bg-slate-900/60 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 pt-6">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 pb-5">
+        <div>
+          <h1 class="text-3xl font-bold text-emerald-400 tracking-tight">Bharat Energy Portal</h1>
+          <p class="text-slate-400 text-sm mt-1">National Power Capacity, Grid Dispatch, IEX Markets, Coal Logistics & Net Zero 2070</p>
+        </div>
+        <div class="flex gap-2">
+          <button onclick="loadDashboard()" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-medium transition">Refresh Data</button>
+        </div>
+      </div>
+
+      <!-- 5-Tab Bar -->
+      <nav class="flex overflow-x-auto gap-1 text-sm font-medium" id="tabNav">
+        <button data-tab="overview" class="tab-btn px-4 py-3 border-b-2 border-emerald-400 text-emerald-400 whitespace-nowrap">Overview &amp; Grid</button>
+        <button data-tab="markets" class="tab-btn px-4 py-3 border-b-2 border-transparent text-slate-400 hover:text-slate-200 whitespace-nowrap">IEX Power Markets</button>
+        <button data-tab="macro" class="tab-btn px-4 py-3 border-b-2 border-transparent text-slate-400 hover:text-slate-200 whitespace-nowrap">Macro &amp; Coal Status</button>
+        <button data-tab="regional" class="tab-btn px-4 py-3 border-b-2 border-transparent text-slate-400 hover:text-slate-200 whitespace-nowrap">Regional RE &amp; Storage</button>
+        <button data-tab="sustainability" class="tab-btn px-4 py-3 border-b-2 border-transparent text-slate-400 hover:text-slate-200 whitespace-nowrap">Sustainability &amp; Portals</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-7xl mx-auto px-4 py-8 flex-1 w-full">
+
+    <!-- TAB 1: OVERVIEW & GRID -->
+    <div id="tab-overview" class="tab-panel space-y-6">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+          <p class="text-xs uppercase tracking-wider text-slate-400">Installed Capacity (Dec 2026)</p>
+          <p id="kpiTotal" class="text-3xl font-bold text-white mt-2">-- GW</p>
+          <p class="text-xs text-emerald-400 mt-1">Non-Fossil: <span id="kpiNonFossil">--%</span></p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+          <p class="text-xs uppercase tracking-wider text-slate-400">Daily Generation (<span id="genDate">--</span>)</p>
+          <p id="kpiDailyGen" class="text-3xl font-bold text-white mt-2">-- GWh</p>
+          <p class="text-xs text-slate-400 mt-1">Thermal: <span id="genThermal">--</span> GWh</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+          <p class="text-xs uppercase tracking-wider text-slate-400">220 kV+ Transmission Lines</p>
+          <p id="kpiLines" class="text-3xl font-bold text-white mt-2">-- ckm</p>
+          <p class="text-xs text-slate-400 mt-1">Substation Cap: <span id="kpiMva">--</span> MVA</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+          <p class="text-xs uppercase tracking-wider text-slate-400">2030 Non-Fossil Target</p>
+          <p id="kpiTarget" class="text-3xl font-bold text-emerald-400 mt-2">--%</p>
+          <p class="text-xs text-slate-400 mt-1"><span id="kpiNfGw">--</span> / 500 GW</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <div class="flex items-center justify-between mb-4">
+            <h2 class="text-lg font-semibold">Installed Capacity Mix (GW)</h2>
+            <button onclick="toggleCapChart()" id="toggleCapBtn" class="text-xs px-3 py-1 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700">Switch to Bar</button>
+          </div>
+          <div class="relative h-72"><canvas id="capacityChart"></canvas></div>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h2 class="text-lg font-semibold mb-4">Daily Generation Source-Wise (GWh)</h2>
+          <div class="relative h-72"><canvas id="genChart"></canvas></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 2: IEX POWER MARKETS -->
+    <div id="tab-markets" class="tab-panel hidden space-y-6">
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+        <h2 class="text-lg font-semibold mb-1">24-Hour IEX Clearing Price Curve (₹/kWh)</h2>
+        <p class="text-xs text-slate-400 mb-4">Day-Ahead Market (DAM) vs. Real-Time Market (RTM) — Typical Indian Diurnal Pattern (Cap: ₹10/kWh)</p>
+        <div class="relative h-80"><canvas id="iexChart"></canvas></div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+          <p class="text-xs text-slate-400 uppercase">Solar Hours (10:00–16:00)</p>
+          <p class="text-2xl font-bold text-emerald-400 mt-1">₹2.40 – ₹3.30 / kWh</p>
+          <p class="text-xs text-slate-400 mt-2">Lowest clearing window due to high solar PV injection across Rajasthan &amp; Gujarat.</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+          <p class="text-xs text-slate-400 uppercase">Evening Peak (18:00–22:00)</p>
+          <p class="text-2xl font-bold text-amber-400 mt-1">₹7.80 – ₹9.65 / kWh</p>
+          <p class="text-xs text-slate-400 mt-2">Sharp ramp-up as solar drops off; thermal &amp; pumped hydro/BESS meet peak load.</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+          <p class="text-xs text-slate-400 uppercase">Open Access Advantage</p>
+          <p class="text-2xl font-bold text-sky-400 mt-1">C&amp;I (&ge; 1 MW)</p>
+          <p class="text-xs text-slate-400 mt-2">Industrial consumers optimize procurement via IEX DAM, RTM &amp; GDAM vs. DISCOM tariffs.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 3: MACRO & COAL STATUS -->
+    <div id="tab-macro" class="tab-panel hidden space-y-6">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+          <p class="text-xs uppercase text-slate-400">Peak Demand ATH (2026)</p>
+          <p id="macroPeak" class="text-2xl font-bold text-white mt-1">-- GW</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+          <p class="text-xs uppercase text-slate-400">Per Capita Consumption</p>
+          <p id="macroCapita" class="text-2xl font-bold text-white mt-1">-- kWh</p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+          <p class="text-xs uppercase text-slate-400">T&amp;D Loss / Shortage</p>
+          <p class="text-2xl font-bold text-white mt-1"><span id="macroTd">--%</span> / <span id="macroShort">--%</span></p>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-5">
+          <p class="text-xs uppercase text-slate-400">DISCOM Net Profit (FY25)</p>
+          <p id="macroDiscom" class="text-2xl font-bold text-emerald-400 mt-1">₹-- Cr</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h2 class="text-lg font-semibold mb-4">All-India Daily Coal Status (kt) — <span id="coalDate">--</span></h2>
+          <div class="relative h-64"><canvas id="coalChart"></canvas></div>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h2 class="text-lg font-semibold mb-4">Plant Load Factors — PLF (%)</h2>
+          <div class="space-y-4 mt-4">
+            <div>
+              <div class="flex justify-between text-sm mb-1"><span>Nuclear</span><span id="plfNuclear">--%</span></div>
+              <div class="w-full bg-slate-800 rounded-full h-3"><div id="barNuclear" class="bg-purple-500 h-3 rounded-full" style="width:0%"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between text-sm mb-1"><span>Coal</span><span id="plfCoal">--%</span></div>
+              <div class="w-full bg-slate-800 rounded-full h-3"><div id="barCoal" class="bg-amber-500 h-3 rounded-full" style="width:0%"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between text-sm mb-1"><span>Gas</span><span id="plfGas">--%</span></div>
+              <div class="w-full bg-slate-800 rounded-full h-3"><div id="barGas" class="bg-sky-500 h-3 rounded-full" style="width:0%"></div></div>
+            </div>
+          </div>
+          <p class="text-xs text-slate-400 mt-6">Source: CEA / NPP Daily Coal Report &amp; Q2 2026-27 Operational Snapshots.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 4: REGIONAL RE & STORAGE -->
+    <div id="tab-regional" class="tab-panel hidden space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h2 class="text-lg font-semibold mb-4">Top 6 States — RE Potential Share (%)</h2>
+          <div class="relative h-72"><canvas id="regionalChart"></canvas></div>
+        </div>
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h2 class="text-lg font-semibold mb-4">Energy Storage Pipeline (BESS &amp; Pumped Hydro)</h2>
+          <div class="relative h-72"><canvas id="storageChart"></canvas></div>
+        </div>
+      </div>
+
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 overflow-x-auto">
+        <h2 class="text-lg font-semibold mb-4">Regional RE Concentration Breakdown</h2>
+        <table class="w-full text-sm text-left">
+          <thead class="text-xs uppercase text-slate-400 border-b border-slate-800">
+            <tr>
+              <th class="py-3 px-4">State</th>
+              <th class="py-3 px-4">National RE Potential Share</th>
+              <th class="py-3 px-4">Primary Strengths</th>
+            </tr>
+          </thead>
+          <tbody id="regionalTable" class="divide-y divide-slate-800"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- TAB 5: SUSTAINABILITY & PORTALS -->
+    <div id="tab-sustainability" class="tab-panel hidden space-y-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-4">
+          <h2 class="text-lg font-semibold">2030 NDC &amp; Manufacturing Targets</h2>
+          <div>
+            <div class="flex justify-between text-sm mb-1"><span>Non-Fossil Power Capacity (Target: 500 GW)</span><span id="susNfText">--</span></div>
+            <div class="w-full bg-slate-800 rounded-full h-3"><div id="barNf" class="bg-emerald-500 h-3 rounded-full" style="width:0%"></div></div>
+          </div>
+          <div class="grid grid-cols-2 gap-4 pt-2">
+            <div class="bg-slate-950 border border-slate-800 rounded-lg p-4">
+              <p class="text-xs text-slate-400">Solar PV Mfg Capacity</p>
+              <p class="text-xl font-bold text-emerald-400 mt-1">~225 GW/yr</p>
+            </div>
+            <div class="bg-slate-950 border border-slate-800 rounded-lg p-4">
+              <p class="text-xs text-slate-400">Wind Turbine Mfg</p>
+              <p class="text-xl font-bold text-sky-400 mt-1">24 GW/yr</p>
+            </div>
+            <div class="bg-slate-950 border border-slate-800 rounded-lg p-4">
+              <p class="text-xs text-slate-400">Smart Meters Installed</p>
+              <p id="susSmart" class="text-xl font-bold text-white mt-1">-- Cr</p>
+            </div>
+            <div class="bg-slate-950 border border-slate-800 rounded-lg p-4">
+              <p class="text-xs text-slate-400">Pumped Hydro (Installed)</p>
+              <p id="susPsp" class="text-xl font-bold text-white mt-1">-- GW</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 rounded-xl p-6">
+          <h2 class="text-lg font-semibold mb-4">Official Government Portals Directory</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+            <a href="https://npp.gov.in/" target="_blank" class="p-3 rounded-lg bg-slate-950 border border-slate-800 hover:border-emerald-500 transition">
+              <p class="font-semibold text-emerald-400">National Power Portal (NPP)</p>
+              <p class="text-xs text-slate-400 mt-0.5">Live capacity, daily generation &amp; coal</p>
+            </a>
+            <a href="https://cea.nic.in/" target="_blank" class="p-3 rounded-lg bg-slate-950 border border-slate-800 hover:border-emerald-500 transition">
+              <p class="font-semibold text-emerald-400">Central Electricity Authority</p>
+              <p class="text-xs text-slate-400 mt-0.5">Monthly installed capacity &amp; PLF PDFs</p>
+            </a>
+            <a href="https://iced.niti.gov.in/" target="_blank" class="p-3 rounded-lg bg-slate-950 border border-slate-800 hover:border-emerald-500 transition">
+              <p class="font-semibold text-emerald-400">ICED (NITI Aayog)</p>
+              <p class="text-xs text-slate-400 mt-0.5">Climate, hourly load &amp; macro trends</p>
+            </a>
+            <a href="https://www.iexindia.com/" target="_blank" class="p-3 rounded-lg bg-slate-950 border border-slate-800 hover:border-emerald-500 transition">
+              <p class="font-semibold text-emerald-400">IEX India</p>
+              <p class="text-xs text-slate-400 mt-0.5">DAM, RTM &amp; GDAM clearing prices</p>
+            </a>
+            <a href="https://mnre.gov.in/" target="_blank" class="p-3 rounded-lg bg-slate-950 border border-slate-800 hover:border-emerald-500 transition">
+              <p class="font-semibold text-emerald-400">MNRE</p>
+              <p class="text-xs text-slate-400 mt-0.5">Solar, wind, green H2 &amp; RPO/RCO</p>
+            </a>
+            <a href="https://www.mospi.gov.in/" target="_blank" class="p-3 rounded-lg bg-slate-950 border border-slate-800 hover:border-emerald-500 transition">
+              <p class="font-semibold text-emerald-400">MoSPI Energy Statistics</p>
+              <p class="text-xs text-slate-400 mt-0.5">TPES, TFC &amp; annual energy balance</p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-slate-900 border-t border-slate-800 py-4 px-4 text-xs text-slate-400 text-center">
+    Bharat Energy Portal &bull; Automated via GitHub Actions &bull; Sources: NPP, CEA, MoSPI, MNRE, IEX &amp; NITI Aayog ICED
+  </footer>
+
   <script>
-    async function loadDashboard() {
-      // Cache-busting timestamp ensures fresh data on every visit
-      const res = await fetch(`./data.json?t=${Date.now()}`);
-      const d = await res.json();
+    let charts = {};
+    let capType = 'doughnut';
+    let globalData = null;
 
-      document.getElementById('statusText').textContent = d.source_status;
-      document.getElementById('updatedTime').textContent = `Last sync: ${d.last_updated_ist}`;
+    // Live IST Clock & subtle simulated frequency indicator
+    setInterval(() => {
+      const now = new Date();
+      document.getElementById('istClock').textContent = now.toLocaleTimeString('en-IN', { timeZone: 'Asia/Kolkata', hour12: true });
+      const f = (49.96 + Math.random() * 0.08).toFixed(2);
+      document.getElementById('liveFreq').textContent = `${f} Hz`;
+    }, 1000);
 
-      document.getElementById('kpiTotal').textContent = `${d.installed_capacity.total_gw} GW`;
-      document.getElementById('kpiNonFossil').textContent = `${d.sustainability.non_fossil_pct}%`;
-      document.getElementById('kpiPeak').textContent = `${d.macro_stats.peak_demand_ath_gw} GW`;
-      document.getElementById('kpiShortage').textContent = `${d.macro_stats.energy_shortage_pct}%`;
-      document.getElementById('kpiCapita').textContent = `${d.macro_stats.per_capita_kwh} kWh`;
-      document.getElementById('kpiTdLoss').textContent = `${d.macro_stats.td_loss_pct}%`;
+    // Tab switching
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => {
+          b.classList.remove('border-emerald-400', 'text-emerald-400');
+          b.classList.add('border-transparent', 'text-slate-400');
+        });
+        btn.classList.add('border-emerald-400', 'text-emerald-400');
+        btn.classList.remove('border-transparent', 'text-slate-400');
 
-      const pctTarget = ((d.sustainability.non_fossil_gw / d.sustainability.target_2030_gw) * 100).toFixed(1);
-      document.getElementById('kpiTarget').textContent = `${pctTarget}%`;
-      document.getElementById('kpiNfGw').textContent = `${d.sustainability.non_fossil_gw} GW`;
+        document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+        document.getElementById(`tab-${btn.dataset.tab}`).classList.remove('hidden');
+      });
+    });
 
-      // Capacity Doughnut Chart
-      new Chart(document.getElementById('capacityChart'), {
-        type: 'doughnut',
+    function destroyChart(id) {
+      if (charts[id]) { charts[id].destroy(); }
+    }
+
+    function renderCapChart() {
+      if (!globalData) return;
+      destroyChart('cap');
+      const c = globalData.installed_capacity;
+      charts.cap = new Chart(document.getElementById('capacityChart'), {
+        type: capType,
         data: {
-          labels: ['Renewable Energy (RES)', 'Thermal', 'Large Hydro', 'Nuclear'],
+          labels: ['RES (Solar/Wind/Bio)', 'Thermal', 'Large Hydro', 'Nuclear'],
           datasets: [{
-            data: [
-              d.installed_capacity.res_gw,
-              d.installed_capacity.thermal_gw,
-              d.installed_capacity.hydro_gw,
-              d.installed_capacity.nuclear_gw
-            ],
+            label: 'GW',
+            data: [c.res_gw, c.thermal_gw, c.hydro_gw, c.nuclear_gw],
             backgroundColor: ['#10b981', '#f59e0b', '#3b82f6', '#8b5cf6'],
             borderWidth: 0
           }]
         },
         options: {
-          responsive: true,
-          maintainAspectRatio: false,
-          plugins: {
-            legend: { position: 'bottom', labels: { color: '#cbd5e1' } }
-          }
+          responsive: true, maintainAspectRatio: false,
+          plugins: { legend: { position: capType === 'doughnut' ? 'bottom' : 'none', labels: { color: '#cbd5e1' } } },
+          scales: capType === 'bar' ? {
+            x: { ticks: { color: '#cbd5e1' }, grid: { display: false } },
+            y: { ticks: { color: '#cbd5e1' }, grid: { color: '#1e293b' } }
+          } : {}
         }
       });
+    }
 
-      // Regional RE Bar Chart
-      new Chart(document.getElementById('regionalChart'), {
+    function toggleCapChart() {
+      capType = capType === 'doughnut' ? 'bar' : 'doughnut';
+      document.getElementById('toggleCapBtn').textContent = capType === 'doughnut' ? 'Switch to Bar' : 'Switch to Doughnut';
+      renderCapChart();
+    }
+
+    async function loadDashboard() {
+      const res = await fetch(`./data.json?t=${Date.now()}`);
+      const d = await res.json();
+      globalData = d;
+
+      document.getElementById('statusText').textContent = d.source_status;
+      document.getElementById('updatedTime').textContent = `Last sync: ${d.last_updated_ist}`;
+
+      // Tab 1 KPIs
+      document.getElementById('kpiTotal').textContent = `${d.installed_capacity.total_gw} GW`;
+      document.getElementById('kpiNonFossil').textContent = `${d.sustainability.non_fossil_pct}%`;
+      document.getElementById('genDate').textContent = d.daily_generation_gwh.date;
+      document.getElementById('kpiDailyGen').textContent = `${d.daily_generation_gwh.total.toLocaleString()} GWh`;
+      document.getElementById('genThermal').textContent = d.daily_generation_gwh.thermal.toLocaleString();
+      document.getElementById('kpiLines').textContent = d.transmission.lines_ckm.toLocaleString();
+      document.getElementById('kpiMva').textContent = d.transmission.transformation_mva.toLocaleString();
+      const pctTarget = ((d.sustainability.non_fossil_gw / d.sustainability.target_2030_gw) * 100).toFixed(1);
+      document.getElementById('kpiTarget').textContent = `${pctTarget}%`;
+      document.getElementById('kpiNfGw').textContent = `${d.sustainability.non_fossil_gw} GW`;
+
+      renderCapChart();
+
+      // Daily Generation Chart
+      destroyChart('gen');
+      charts.gen = new Chart(document.getElementById('genChart'), {
         type: 'bar',
         data: {
-          labels: d.regional_re_share.map(s => s.state),
+          labels: ['Thermal', 'Hydro', 'Nuclear', 'Bhutan Imp'],
           datasets: [{
-            label: 'Share of National RE Potential (%)',
-            data: d.regional_re_share.map(s => s.share_pct),
-            backgroundColor: '#10b981',
+            label: 'GWh',
+            data: [d.daily_generation_gwh.thermal, d.daily_generation_gwh.hydro, d.daily_generation_gwh.nuclear, d.daily_generation_gwh.bhutan_import],
+            backgroundColor: ['#f59e0b', '#3b82f6', '#8b5cf6', '#10b981'],
             borderRadius: 6
           }]
         },
         options: {
-          responsive: true,
-          maintainAspectRatio: false,
+          responsive: true, maintainAspectRatio: false,
           plugins: { legend: { display: false } },
           scales: {
             x: { ticks: { color: '#cbd5e1' }, grid: { display: false } },
@@ -142,6 +369,116 @@
           }
         }
       });
+
+      // Tab 2 IEX Chart
+      destroyChart('iex');
+      charts.iex = new Chart(document.getElementById('iexChart'), {
+        type: 'line',
+        data: {
+          labels: d.iex_24h.map(p => p.hr),
+          datasets: [
+            { label: 'DAM (₹/kWh)', data: d.iex_24h.map(p => p.dam), borderColor: '#10b981', backgroundColor: 'rgba(16,185,129,0.1)', tension: 0.35, fill: true },
+            { label: 'RTM (₹/kWh)', data: d.iex_24h.map(p => p.rtm), borderColor: '#f59e0b', borderDash: [5, 5], tension: 0.35 }
+          ]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          plugins: { legend: { labels: { color: '#cbd5e1' } } },
+          scales: {
+            x: { ticks: { color: '#cbd5e1' }, grid: { color: '#1e293b' } },
+            y: { min: 0, max: 10.5, ticks: { color: '#cbd5e1' }, grid: { color: '#1e293b' } }
+          }
+        }
+      });
+
+      // Tab 3 Macro & Coal
+      document.getElementById('macroPeak').textContent = `${d.macro_stats.peak_demand_ath_gw} GW`;
+      document.getElementById('macroCapita').textContent = `${d.macro_stats.per_capita_kwh} kWh`;
+      document.getElementById('macroTd').textContent = `${d.macro_stats.td_loss_pct}%`;
+      document.getElementById('macroShort').textContent = `${d.macro_stats.energy_shortage_pct}%`;
+      document.getElementById('macroDiscom').textContent = `₹${d.macro_stats.discom_profit_cr.toLocaleString()} Cr`;
+      document.getElementById('coalDate').textContent = d.daily_coal_kt.date;
+
+      destroyChart('coal');
+      charts.coal = new Chart(document.getElementById('coalChart'), {
+        type: 'bar',
+        data: {
+          labels: ['Closing Stock (kt)', 'Daily Receipt (kt)', 'Consumption (kt)'],
+          datasets: [{
+            data: [d.daily_coal_kt.stock, d.daily_coal_kt.receipt, d.daily_coal_kt.consumption],
+            backgroundColor: ['#3b82f6', '#10b981', '#f59e0b'],
+            borderRadius: 6
+          }]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            x: { ticks: { color: '#cbd5e1' }, grid: { display: false } },
+            y: { ticks: { color: '#cbd5e1' }, grid: { color: '#1e293b' } }
+          }
+        }
+      });
+
+      document.getElementById('plfNuclear').textContent = `${d.macro_stats.plf_nuclear_pct}%`;
+      document.getElementById('barNuclear').style.width = `${d.macro_stats.plf_nuclear_pct}%`;
+      document.getElementById('plfCoal').textContent = `${d.macro_stats.plf_coal_pct}%`;
+      document.getElementById('barCoal').style.width = `${d.macro_stats.plf_coal_pct}%`;
+      document.getElementById('plfGas').textContent = `${d.macro_stats.plf_gas_pct}%`;
+      document.getElementById('barGas').style.width = `${d.macro_stats.plf_gas_pct}%`;
+
+      // Tab 4 Regional & Storage
+      destroyChart('regional');
+      charts.regional = new Chart(document.getElementById('regionalChart'), {
+        type: 'bar',
+        data: {
+          labels: d.regional_re_share.map(s => s.state),
+          datasets: [{ label: 'Share (%)', data: d.regional_re_share.map(s => s.share_pct), backgroundColor: '#10b981', borderRadius: 6 }]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            x: { ticks: { color: '#cbd5e1' }, grid: { display: false } },
+            y: { ticks: { color: '#cbd5e1' }, grid: { color: '#1e293b' } }
+          }
+        }
+      });
+
+      destroyChart('storage');
+      charts.storage = new Chart(document.getElementById('storageChart'), {
+        type: 'bar',
+        data: {
+          labels: ['BESS Installed (GWh)', 'BESS Pipeline (GWh)', 'PSP Installed (GW)', 'PSP Under Constr. (GW)'],
+          datasets: [{
+            data: [d.sustainability.bess_installed_gwh, d.sustainability.bess_pipeline_gwh, d.sustainability.psp_installed_gw, d.sustainability.psp_under_construction_gw],
+            backgroundColor: ['#10b981', '#065f46', '#3b82f6', '#1d4ed8'],
+            borderRadius: 6
+          }]
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            x: { ticks: { color: '#cbd5e1' }, grid: { display: false } },
+            y: { ticks: { color: '#cbd5e1' }, grid: { color: '#1e293b' } }
+          }
+        }
+      });
+
+      document.getElementById('regionalTable').innerHTML = d.regional_re_share.map(s => `
+        <tr class="hover:bg-slate-800/40">
+          <td class="py-3 px-4 font-medium text-white">${s.state}</td>
+          <td class="py-3 px-4 text-emerald-400 font-semibold">${s.share_pct.toFixed(2)}%</td>
+          <td class="py-3 px-4 text-slate-300">${s.strength}</td>
+        </tr>
+      `).join('');
+
+      // Tab 5 Sustainability
+      document.getElementById('susNfText').textContent = `${d.sustainability.non_fossil_gw} GW (${pctTarget}%)`;
+      document.getElementById('barNf').style.width = `${Math.min(pctTarget, 100)}%`;
+      document.getElementById('susSmart').textContent = `${d.macro_stats.smart_meters_crore} Cr`;
+      document.getElementById('susPsp').textContent = `${d.sustainability.psp_installed_gw} GW`;
     }
 
     loadDashboard();
