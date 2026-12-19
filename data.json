@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "19 Dec 2026, 12:19 PM IST",
+  "last_updated_ist": "19 Dec 2026, 12:30 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -156,32 +156,8 @@
   ],
   "latest_news": [
     {
-      "category": "Policy",
-      "title": "Centre to pay out Rs 1 lakh crore via direct benefit transfer scheme in 2017-18",
-      "link": "https://energy.economictimes.indiatimes.com/news/centre-to-pay-out-rs-1-lakh-crore-via-direct-benefit-transfer-scheme-in-2017-18/58709884",
-      "pub_date": "Wed, 17 May 2017 08:37:45 +0530"
-    },
-    {
-      "category": "Policy",
-      "title": "Trump calls for expanded US nuclear capability until &#039;world comes to its senses&#039;",
-      "link": "https://energy.economictimes.indiatimes.com/news/trump-calls-for-expanded-us-nuclear-capability-until-world-comes-to-its-senses/56131602",
-      "pub_date": "Fri, 23 Dec 2016 07:48:10 +0530"
-    },
-    {
-      "category": "Policy",
-      "title": "No tax concession for political parties, clarifies FM Arun Jaitley",
-      "link": "https://energy.economictimes.indiatimes.com/news/no-tax-concession-for-political-parties-clarifies-fm-arun-jaitley/56039244",
-      "pub_date": "Sat, 17 Dec 2016 21:24:11 +0530"
-    },
-    {
-      "category": "Policy",
-      "title": "Government launches cash prize scheme to promote digital payments",
-      "link": "https://energy.economictimes.indiatimes.com/news/government-launches-cash-prize-scheme-to-promote-digital-payments/56000116",
-      "pub_date": "Thu, 15 Dec 2016 16:17:40 +0530"
-    },
-    {
       "category": "Power",
-      "title": "Battery Smart files draft papers for \u20b91,650-cr IPO",
+      "title": "Battery Smart files draft papers for ₹1,650-cr IPO",
       "link": "https://energy.economictimes.indiatimes.com/news/power/battery-smart-files-draft-papers-for-1650-cr-ipo/136870060",
       "pub_date": "Sat, 19 Dec 2026 11:31:31 +0530"
     },
@@ -199,15 +175,9 @@
     },
     {
       "category": "Power",
-      "title": "Centre sanctions \u20b943.62 crore for 236 EV chargers across Kerala under PM E-DRIVE",
+      "title": "Centre sanctions ₹43.62 crore for 236 EV chargers across Kerala under PM E-DRIVE",
       "link": "https://energy.economictimes.indiatimes.com/news/power/centre-sanctions-43-62-crore-for-236-ev-chargers-across-kerala-under-pm-e-drive/136868483",
       "pub_date": "Sat, 19 Dec 2026 10:00:00 +0530"
-    },
-    {
-      "category": "Renewable",
-      "title": "West Bengal signs pact with Adani for 2,500MW green power; group announces \u20b950,000cr investment",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/west-bengal-signs-pact-with-adani-for-2500mw-green-power-group-announces-50000cr-investment/136870418",
-      "pub_date": "Sat, 19 Dec 2026 11:45:46 +0530"
     },
     {
       "category": "Renewable",
@@ -217,7 +187,7 @@
     },
     {
       "category": "Renewable",
-      "title": "Juniper Green Energy to invest \u20b932,082 cr in Gujarat for over 6 GW renewable capacity",
+      "title": "Juniper Green Energy to invest ₹32,082 cr in Gujarat for over 6 GW renewable capacity",
       "link": "https://energy.economictimes.indiatimes.com/news/renewable/juniper-green-energy-to-invest-32082-cr-in-gujarat-for-over-6-gw-renewable-capacity/136842349",
       "pub_date": "Fri, 18 Dec 2026 12:14:29 +0530"
     },
@@ -228,10 +198,10 @@
       "pub_date": "Fri, 18 Dec 2026 11:24:51 +0530"
     },
     {
-      "category": "Coal",
-      "title": "Drilling rig reaches spot near Chinakuri mine to make boreholes to assess underground conditions",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/drilling-rig-reaches-spot-near-chinakuri-mine-to-make-boreholes-to-assess-underground-conditions/136870726",
-      "pub_date": "Sat, 19 Dec 2026 12:06:29 +0530"
+      "category": "Renewable",
+      "title": "Andhra has potential to emerge as major green hydrogen hub: Pralhad Joshi",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/andhra-has-potential-to-emerge-as-major-green-hydrogen-hub-pralhad-joshi/136821153",
+      "pub_date": "Thu, 17 Dec 2026 17:45:34 +0530"
     },
     {
       "category": "Coal",
@@ -252,6 +222,12 @@
       "pub_date": "Fri, 18 Dec 2026 13:33:32 +0530"
     },
     {
+      "category": "Coal",
+      "title": "5 more bodies recovered from Bengal mine; expert says finding survivors would be 'miracle'",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/5-more-bodies-recovered-from-bengal-mine-expert-says-finding-survivors-would-be-miracle/136840125",
+      "pub_date": "Fri, 18 Dec 2026 10:37:04 +0530"
+    },
+    {
       "category": "Oil & Gas",
       "title": "Oil slips but Middle East tanker attacks reboot risk premium",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium/136867552",
@@ -259,7 +235,7 @@
     },
     {
       "category": "Oil & Gas",
-      "title": "BPCL gets Tamil Nadu notices proposing \u20b93,306 crore VAT penalty",
+      "title": "BPCL gets Tamil Nadu notices proposing ₹3,306 crore VAT penalty",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/bpcl-gets-tamil-nadu-notices-proposing-3306-crore-vat-penalty/136867488",
       "pub_date": "Sat, 19 Dec 2026 08:24:27 +0530"
     },
