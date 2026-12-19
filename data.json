@@ -1,0 +1,54 @@
+{
+  "last_updated_ist": "19 Dec 2026, 11:53 AM IST",
+  "source_status": "NPP MERIT India Reachable (Synced)",
+  "installed_capacity": {
+    "total_gw": 568.47,
+    "res_gw": 256.51,
+    "thermal_gw": 250.87,
+    "hydro_gw": 52.31,
+    "nuclear_gw": 8.78
+  },
+  "macro_stats": {
+    "peak_demand_ath_gw": 270.82,
+    "per_capita_kwh": 1460,
+    "td_loss_pct": 17.0,
+    "energy_shortage_pct": 0.03,
+    "discom_profit_cr": 2701,
+    "smart_meters_crore": 5.62
+  },
+  "sustainability": {
+    "non_fossil_pct": 55.9,
+    "non_fossil_gw": 317.6,
+    "target_2030_gw": 500.0,
+    "solar_mfg_gw_yr": 225.0,
+    "wind_mfg_gw_yr": 24.0,
+    "bess_installed_gwh": 14.9,
+    "bess_pipeline_gwh": 112.6
+  },
+  "regional_re_share": [
+    {
+      "state": "Rajasthan",
+      "share_pct": 23.7
+    },
+    {
+      "state": "Maharashtra",
+      "share_pct": 14.26
+    },
+    {
+      "state": "Gujarat",
+      "share_pct": 9.1
+    },
+    {
+      "state": "Andhra Pradesh",
+      "share_pct": 9.1
+    },
+    {
+      "state": "Karnataka",
+      "share_pct": 8.59
+    },
+    {
+      "state": "Madhya Pradesh",
+      "share_pct": 8.09
+    }
+  ]
+}
