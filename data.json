@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "20 Dec 2026, 07:46 AM IST",
+  "last_updated_ist": "20 Dec 2026, 02:09 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -205,6 +205,12 @@
     },
     {
       "category": "Coal",
+      "title": "Army divers join India coal mine rescue, scant hope of survivors a week on",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/army-divers-join-india-coal-mine-rescue-scant-hope-of-survivors-a-week-on/136889734",
+      "pub_date": "Sun, 20 Dec 2026 10:36:41 +0530"
+    },
+    {
+      "category": "Coal",
       "title": "Drilling rig reaches spot near Chinakuri mine to make boreholes to assess underground conditions",
       "link": "https://energy.economictimes.indiatimes.com/news/coal/drilling-rig-reaches-spot-near-chinakuri-mine-to-make-boreholes-to-assess-underground-conditions/136870726",
       "pub_date": "Sat, 19 Dec 2026 12:06:29 +0530"
@@ -222,10 +228,10 @@
       "pub_date": "Fri, 18 Dec 2026 15:40:58 +0530"
     },
     {
-      "category": "Coal",
-      "title": "Bengal mine explosion: PM Modi reviews Chinakuri rescue operations as death toll hits 42",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/bengal-mine-explosion-pm-modi-reviews-chinakuri-rescue-operations-as-death-toll-hits-42/136844199",
-      "pub_date": "Fri, 18 Dec 2026 13:33:32 +0530"
+      "category": "Oil & Gas",
+      "title": "Nayara Energy commits ₹27.5 cr to IIM Mumbai to support innovation",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/nayara-energy-commits-27-5-cr-to-iim-mumbai-to-support-innovation/136889894",
+      "pub_date": "Sun, 20 Dec 2026 10:46:44 +0530"
     },
     {
       "category": "Oil & Gas",
@@ -244,12 +250,6 @@
       "title": "Oil slips but Middle East tanker attacks reboot risk premium",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium/136867552",
       "pub_date": "Sat, 19 Dec 2026 08:30:51 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "BPCL gets Tamil Nadu notices proposing ₹3,306 crore VAT penalty",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/bpcl-gets-tamil-nadu-notices-proposing-3306-crore-vat-penalty/136867488",
-      "pub_date": "Sat, 19 Dec 2026 08:24:27 +0530"
     }
   ]
 }
