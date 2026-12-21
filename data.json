@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "21 Dec 2026, 01:26 PM IST",
+  "last_updated_ist": "21 Dec 2026, 11:18 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -157,27 +157,27 @@
   "latest_news": [
     {
       "category": "Power",
-      "title": "Prostarm partners with US-based C4V, NPT; eyes 2 GWh battery cell manufacturing capacity in India",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/prostarm-partners-with-us-based-c4v-npt-eyes-2-gwh-battery-cell-manufacturing-capacity-in-india/136913510",
-      "pub_date": "Mon, 21 Dec 2026 12:18:41 +0530"
+      "title": "Developing domestic fuel alternatives critical for achieving energy independence: CSPE President",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/developing-domestic-fuel-alternatives-critical-for-achieving-energy-independence-cspe-president/136920928",
+      "pub_date": "Mon, 21 Dec 2026 17:18:36 +0530"
     },
     {
       "category": "Power",
-      "title": "Skipper bags ₹1,520 crore T&D orders, taking order book past ₹12,000 crore",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/skipper-bags-1520-crore-td-orders-taking-order-book-past-12000-crore/136911634",
-      "pub_date": "Mon, 21 Dec 2026 11:10:26 +0530"
+      "title": "BEE holds meeting with Odisha Chief Secretary to discuss energy-efficient buildings",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/bee-holds-meeting-with-odisha-chief-secretary-to-discuss-energy-efficient-buildings/136918820",
+      "pub_date": "Mon, 21 Dec 2026 16:01:27 +0530"
     },
     {
       "category": "Power",
-      "title": "Skipper partners with Scotland’s HAD-FAB to supply tower steelwork for UK grid expansion",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/skipper-partners-with-scotlands-had-fab-to-supply-tower-steelwork-for-uk-grid-expansion/136911556",
-      "pub_date": "Mon, 21 Dec 2026 11:04:31 +0530"
+      "title": "India to step up transmission, energy storage tenders in 2027: S&P Global",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/india-to-step-up-transmission-energy-storage-tenders-in-2027-sp-global/136918698",
+      "pub_date": "Mon, 21 Dec 2026 15:58:19 +0530"
     },
     {
       "category": "Power",
-      "title": "Battery Smart files draft papers for ₹1,650 cr IPO",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/battery-smart-files-draft-papers-for-1650-cr-ipo/136870060",
-      "pub_date": "Sat, 19 Dec 2026 11:31:31 +0530"
+      "title": "OpenAI reports 27% drop in electricity use per AI query, 49% fall in data centre water consumption",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/openai-reports-27-drop-in-electricity-use-per-ai-query-49-fall-in-data-centre-water-consumption/136916277",
+      "pub_date": "Mon, 21 Dec 2026 14:22:41 +0530"
     },
     {
       "category": "Renewable",
@@ -205,6 +205,12 @@
     },
     {
       "category": "Coal",
+      "title": "India's core sector growth slows to 4.5% in November as fertiliser, cement output contracts",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/indias-core-sector-growth-slows-to-4-5-in-november-as-fertiliser-cement-output-contracts/136925595",
+      "pub_date": "Mon, 21 Dec 2026 19:55:29 +0530"
+    },
+    {
+      "category": "Coal",
       "title": "India coal mine disaster puts spotlight on worker safety",
       "link": "https://energy.economictimes.indiatimes.com/news/coal/india-coal-mine-disaster-puts-spotlight-on-worker-safety/136914513",
       "pub_date": "Mon, 21 Dec 2026 13:05:45 +0530"
@@ -220,12 +226,6 @@
       "title": "Drilling rig reaches spot near Chinakuri mine to make boreholes to assess underground conditions",
       "link": "https://energy.economictimes.indiatimes.com/news/coal/drilling-rig-reaches-spot-near-chinakuri-mine-to-make-boreholes-to-assess-underground-conditions/136870726",
       "pub_date": "Sat, 19 Dec 2026 12:06:29 +0530"
-    },
-    {
-      "category": "Coal",
-      "title": "WB mine blast: Rescue teams reach areas where 20 workers feared trapped; 34 of 42 bodies recovered",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/wb-mine-blast-rescue-teams-reach-areas-where-20-workers-feared-trapped-34-of-42-bodies-recovered/136869491",
-      "pub_date": "Sat, 19 Dec 2026 10:53:03 +0530"
     },
     {
       "category": "Oil & Gas",
