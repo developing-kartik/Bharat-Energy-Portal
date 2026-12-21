@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "21 Dec 2026, 07:01 AM IST",
+  "last_updated_ist": "21 Dec 2026, 01:26 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -157,27 +157,33 @@
   "latest_news": [
     {
       "category": "Power",
+      "title": "Prostarm partners with US-based C4V, NPT; eyes 2 GWh battery cell manufacturing capacity in India",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/prostarm-partners-with-us-based-c4v-npt-eyes-2-gwh-battery-cell-manufacturing-capacity-in-india/136913510",
+      "pub_date": "Mon, 21 Dec 2026 12:18:41 +0530"
+    },
+    {
+      "category": "Power",
+      "title": "Skipper bags ₹1,520 crore T&D orders, taking order book past ₹12,000 crore",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/skipper-bags-1520-crore-td-orders-taking-order-book-past-12000-crore/136911634",
+      "pub_date": "Mon, 21 Dec 2026 11:10:26 +0530"
+    },
+    {
+      "category": "Power",
+      "title": "Skipper partners with Scotland’s HAD-FAB to supply tower steelwork for UK grid expansion",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/skipper-partners-with-scotlands-had-fab-to-supply-tower-steelwork-for-uk-grid-expansion/136911556",
+      "pub_date": "Mon, 21 Dec 2026 11:04:31 +0530"
+    },
+    {
+      "category": "Power",
       "title": "Battery Smart files draft papers for ₹1,650 cr IPO",
       "link": "https://energy.economictimes.indiatimes.com/news/power/battery-smart-files-draft-papers-for-1650-cr-ipo/136870060",
       "pub_date": "Sat, 19 Dec 2026 11:31:31 +0530"
     },
     {
-      "category": "Power",
-      "title": "Andhra Pradesh discoms propose higher rates for EV stations, railways",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/andhra-pradesh-discoms-propose-higher-rates-for-ev-stations-railways/136869596",
-      "pub_date": "Sat, 19 Dec 2026 10:58:01 +0530"
-    },
-    {
-      "category": "Power",
-      "title": "Data centres, EVs to push electricity needs; peak demand likely to touch record 300 GW in 2027: Lal",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/data-centres-evs-to-push-electricity-needs-peak-demand-likely-to-touch-record-300-gw-in-2027-lal/136869552",
-      "pub_date": "Sat, 19 Dec 2026 10:55:44 +0530"
-    },
-    {
-      "category": "Power",
-      "title": "Centre sanctions ₹43.62 crore for 236 EV chargers across Kerala under PM E-DRIVE",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/centre-sanctions-43-62-crore-for-236-ev-chargers-across-kerala-under-pm-e-drive/136868483",
-      "pub_date": "Sat, 19 Dec 2026 10:00:00 +0530"
+      "category": "Renewable",
+      "title": "Sterling and Wilson bags two domestic orders worth over ₹2,520 crore",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/sterling-and-wilson-bags-two-domestic-orders-worth-over-2520-crore/136911491",
+      "pub_date": "Mon, 21 Dec 2026 11:02:08 +0530"
     },
     {
       "category": "Renewable",
@@ -198,10 +204,10 @@
       "pub_date": "Sat, 19 Dec 2026 15:56:42 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "West Bengal signs pact with Adani for 2,500 MW green power; group announces ₹50,000 cr investment",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/west-bengal-signs-pact-with-adani-for-2500mw-green-power-group-announces-50000cr-investment/136870418",
-      "pub_date": "Sat, 19 Dec 2026 11:45:46 +0530"
+      "category": "Coal",
+      "title": "India coal mine disaster puts spotlight on worker safety",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/india-coal-mine-disaster-puts-spotlight-on-worker-safety/136914513",
+      "pub_date": "Mon, 21 Dec 2026 13:05:45 +0530"
     },
     {
       "category": "Coal",
@@ -222,34 +228,28 @@
       "pub_date": "Sat, 19 Dec 2026 10:53:03 +0530"
     },
     {
-      "category": "Coal",
-      "title": "Coal Ministry forms high-level panel to probe Chinakuri blast, report expected in 15 days",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/coal-ministry-forms-high-level-panel-to-probe-chinakuri-blast-report-expected-in-15-days/136848038",
-      "pub_date": "Fri, 18 Dec 2026 15:40:58 +0530"
+      "category": "Oil & Gas",
+      "title": "Royal Enfield, HPCL sign MoU to recycle used engine oil, recovers over 26,000 litres",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/royal-enfield-hpcl-sign-mou-to-recycle-used-engine-oil-recovers-over-26000-litres/136913411",
+      "pub_date": "Mon, 21 Dec 2026 12:14:53 +0530"
+    },
+    {
+      "category": "Oil & Gas",
+      "title": "Oil prices rise on supply worries stoked by Middle East attacks",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks/136912174",
+      "pub_date": "Mon, 21 Dec 2026 11:32:23 +0530"
+    },
+    {
+      "category": "Oil & Gas",
+      "title": "MCX launches 500 MMBtu natural gas futures contract to help businesses hedge price risks",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/mcx-launches-500-mmbtu-natural-gas-futures-contract-to-help-businesses-hedge-price-risks/136912025",
+      "pub_date": "Mon, 21 Dec 2026 11:27:54 +0530"
     },
     {
       "category": "Oil & Gas",
       "title": "Iran's oil exports to continue via alternative routes despite sanctions, says Pezeshkian",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/irans-oil-exports-to-continue-via-alternative-routes-despite-sanctions-says-pezeshkian/136894793",
       "pub_date": "Sun, 20 Dec 2026 16:51:51 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "India extends deadline for 18 deepwater oil and gas blocks to December 24",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/govt-extends-deepwater-oil-block-bidding-deadline-for-ninth-time/136892296",
-      "pub_date": "Sun, 20 Dec 2026 13:53:02 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "Nayara Energy commits ₹27.5 cr to IIM Mumbai to support innovation",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/nayara-energy-commits-27-5-cr-to-iim-mumbai-to-support-innovation/136889894",
-      "pub_date": "Sun, 20 Dec 2026 10:46:44 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "ONGC's overseas arm incorporates US subsidiary in Texas to pursue energy biz",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/ongcs-overseas-arm-incorporates-us-subsidiary-in-texas-to-pursue-energy-biz/136872632",
-      "pub_date": "Sat, 19 Dec 2026 14:26:08 +0530"
     }
   ]
 }
