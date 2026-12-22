@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "22 Dec 2026, 08:24 PM IST",
+  "last_updated_ist": "23 Dec 2026, 02:15 AM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -157,6 +157,12 @@
   "latest_news": [
     {
       "category": "Power",
+      "title": "L&T to buy out Mitsubishi partners in two power equipment JVs for ₹661.5 crore",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/lt-to-buy-out-mitsubishi-partners-in-two-power-equipment-jvs-for-661-5-crore/136955153",
+      "pub_date": "Tue, 22 Dec 2026 20:25:47 +0530"
+    },
+    {
+      "category": "Power",
       "title": "India's energy story: Bigger ambitions, tougher choices",
       "link": "https://energy.economictimes.indiatimes.com/news/power/indias-energy-story-bigger-ambitions-tougher-choices/136951795",
       "pub_date": "Tue, 22 Dec 2026 18:24:29 +0530"
@@ -172,12 +178,6 @@
       "title": "Pace Digitek commissions 1.37 GWh of battery storage capacity for MSEDCL",
       "link": "https://energy.economictimes.indiatimes.com/news/power/pace-digitek-commissions-1-37-gwh-of-battery-storage-capacity-for-msedcl/136948260",
       "pub_date": "Tue, 22 Dec 2026 16:05:17 +0530"
-    },
-    {
-      "category": "Power",
-      "title": "India could rank second globally in pumped storage capacity after China post-2032: Additional Secretary, Ministry of Power",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/india-could-rank-second-globally-in-pumped-storage-capacity-after-china-post-2032-additional-secretary-ministry-of-power/136946546",
-      "pub_date": "Tue, 22 Dec 2026 15:09:13 +0530"
     },
     {
       "category": "Renewable",
