@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "22 Dec 2026, 12:27 PM IST",
+  "last_updated_ist": "22 Dec 2026, 08:24 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -157,27 +157,45 @@
   "latest_news": [
     {
       "category": "Power",
-      "title": "Punjab power tariff: PSPCL proposes no hike for FY 2027-28, pegs subsidy at ₹16,424 cr",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/punjab-power-tariff-pspcl-proposes-no-hike-for-fy-2027-28-pegs-subsidy-at-16424-cr/136940809",
-      "pub_date": "Tue, 22 Dec 2026 11:24:52 +0530"
+      "title": "India's energy story: Bigger ambitions, tougher choices",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/indias-energy-story-bigger-ambitions-tougher-choices/136951795",
+      "pub_date": "Tue, 22 Dec 2026 18:24:29 +0530"
     },
     {
       "category": "Power",
-      "title": "DVC explores nuclear power generation, plans renewable energy subsidiary",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/dvc-explores-nuclear-power-generation-plans-renewable-energy-subsidiary/136940257",
-      "pub_date": "Tue, 22 Dec 2026 10:59:22 +0530"
+      "title": "Atlanta Electricals secures LoI from APTRANSCO for ₹296.54 crore transformer order",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/atlanta-electricals-secures-loi-from-aptransco-for-296-54-crore-transformer-order/136948386",
+      "pub_date": "Tue, 22 Dec 2026 16:20:36 +0530"
     },
     {
       "category": "Power",
-      "title": "Oswal Cables to launch ₹435-cr IPO on Dec 28; price band fixed at ₹100-106/share",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/oswal-cables-to-launch-435-cr-ipo-on-dec-28-price-band-fixed-at-100-106/share/136940117",
-      "pub_date": "Tue, 22 Dec 2026 10:50:43 +0530"
+      "title": "Pace Digitek commissions 1.37 GWh of battery storage capacity for MSEDCL",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/pace-digitek-commissions-1-37-gwh-of-battery-storage-capacity-for-msedcl/136948260",
+      "pub_date": "Tue, 22 Dec 2026 16:05:17 +0530"
     },
     {
       "category": "Power",
-      "title": "Govt rolls out National Electricity Data Sharing Framework to boost AI-led power sector innovation",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/govt-rolls-out-national-electricity-data-sharing-framework-to-boost-ai-led-power-sector-innovation/136938003",
-      "pub_date": "Tue, 22 Dec 2026 09:07:40 +0530"
+      "title": "India could rank second globally in pumped storage capacity after China post-2032: Additional Secretary, Ministry of Power",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/india-could-rank-second-globally-in-pumped-storage-capacity-after-china-post-2032-additional-secretary-ministry-of-power/136946546",
+      "pub_date": "Tue, 22 Dec 2026 15:09:13 +0530"
+    },
+    {
+      "category": "Renewable",
+      "title": "Aditya Birla Renewables completes ₹17,200 crore acquisition of Sprng Energy",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/aditya-birla-renewables-completes-17200-crore-acquisition-of-sprng-energy/136952046",
+      "pub_date": "Tue, 22 Dec 2026 18:14:04 +0530"
+    },
+    {
+      "category": "Renewable",
+      "title": "India’s $16 billion solar funding haul is 6x China’s; CleanMax, Juniper lead IPO wave",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/indias-16-billion-solar-funding-haul-is-6x-chinas-cleanmax-juniper-lead-ipo-wave/136951522",
+      "pub_date": "Tue, 22 Dec 2026 18:08:40 +0530"
+    },
+    {
+      "category": "Renewable",
+      "title": "How GCF is unlocking private investment in India's energy transition",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/how-gcf-is-unlocking-private-investment-in-indias-energy-transition/136942585",
+      "pub_date": "Tue, 22 Dec 2026 12:40:10 +0530"
     },
     {
       "category": "Renewable",
@@ -186,22 +204,10 @@
       "pub_date": "Tue, 22 Dec 2026 11:20:23 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "India’s first green ammonia plants reach investment stage as fertiliser subsidy bill swells",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/indias-first-green-ammonia-plants-reach-investment-stage-as-fertiliser-subsidy-bill-swells/136940447",
-      "pub_date": "Tue, 22 Dec 2026 11:05:58 +0530"
-    },
-    {
-      "category": "Renewable",
-      "title": "Sterling and Wilson bags two domestic orders worth over ₹2,520 crore",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/sterling-and-wilson-bags-two-domestic-orders-worth-over-2520-crore/136911491",
-      "pub_date": "Mon, 21 Dec 2026 11:02:08 +0530"
-    },
-    {
-      "category": "Renewable",
-      "title": "Rajasthan renewable energy body urges govt to resume accepting applications under rooftop solar scheme",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/rajasthan-renewable-energy-body-urges-govt-to-resume-accepting-applications-under-rooftop-solar-scheme/136901116",
-      "pub_date": "Sun, 20 Dec 2026 22:31:12 +0530"
+      "category": "Coal",
+      "title": "Bengal mine blast: DNA profiling confirms identity of 17 bodies; 6 handed over to families",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/bengal-mine-blast-dna-profiling-confirms-identity-of-17-bodies-6-handed-over-to-families/136949772",
+      "pub_date": "Tue, 22 Dec 2026 16:59:47 +0530"
     },
     {
       "category": "Coal",
@@ -222,34 +228,28 @@
       "pub_date": "Mon, 21 Dec 2026 19:55:29 +0530"
     },
     {
-      "category": "Coal",
-      "title": "India coal mine disaster puts spotlight on worker safety",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/india-coal-mine-disaster-puts-spotlight-on-worker-safety/136914513",
-      "pub_date": "Mon, 21 Dec 2026 13:05:45 +0530"
+      "category": "Oil & Gas",
+      "title": "ONGC sharpens exploration focus, deepens downstream integration to drive growth",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/ongc-sharpens-exploration-focus-deepens-downstream-integration-to-drive-growth/136950379",
+      "pub_date": "Tue, 22 Dec 2026 17:23:44 +0530"
     },
     {
       "category": "Oil & Gas",
-      "title": "BPCL to begin work in January on India's first LNG bunkering facility at Vizhinjam port",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/bpcl-to-begin-work-in-january-on-indias-first-lng-bunkering-facility-at-vizhinjam-port/136941002",
-      "pub_date": "Tue, 22 Dec 2026 11:35:19 +0530"
+      "title": "BPCL to contest ₹3,306 crore VAT penalty proposed by Tamil Nadu",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/bpcl-to-contest-3306-crore-vat-penalty-proposed-by-tamil-nadu/136950122",
+      "pub_date": "Tue, 22 Dec 2026 17:11:39 +0530"
     },
     {
       "category": "Oil & Gas",
-      "title": "Oil prices inch down as rising supply in Middle East offsets shipping risks",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-prices-inch-down-as-rising-supply-in-middle-east-offsets-shipping-risks/136940127",
-      "pub_date": "Tue, 22 Dec 2026 10:51:44 +0530"
+      "title": "QatarEnergy to supply KOGAS with LNG from 2028 under 3-year deal",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/qatarenergy-to-supply-kogas-with-lng-from-2028-under-3-year-deal/136946924",
+      "pub_date": "Tue, 22 Dec 2026 15:24:12 +0530"
     },
     {
       "category": "Oil & Gas",
-      "title": "OMCs' operating profits to rebound to $17-21 per barrel in FY28 after sharp fall: Crisil",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/omcs-operating-profits-to-rebound-to-17-21-per-barrel-in-fy28-after-sharp-fall-crisil/136940059",
-      "pub_date": "Tue, 22 Dec 2026 10:46:58 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "ONGC's Kankpul-1 gas discovery in West Bengal to begin commercial production by Q4 FY28: Govt",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/ongcs-kankpul-1-gas-discovery-in-west-bengal-to-begin-commercial-production-by-q4-fy28-govt/136936702",
-      "pub_date": "Tue, 22 Dec 2026 07:45:09 +0530"
+      "title": "Crude oil futures rise on fresh buying, supply concerns",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/crude-oil-futures-rise-on-fresh-buying-supply-concerns/136941578",
+      "pub_date": "Tue, 22 Dec 2026 11:54:24 +0530"
     }
   ]
 }
