@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "22 Dec 2026, 05:47 AM IST",
+  "last_updated_ist": "22 Dec 2026, 12:27 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -157,27 +157,39 @@
   "latest_news": [
     {
       "category": "Power",
-      "title": "Developing domestic fuel alternatives critical for achieving energy independence: CSPE President",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/developing-domestic-fuel-alternatives-critical-for-achieving-energy-independence-cspe-president/136920928",
-      "pub_date": "Mon, 21 Dec 2026 17:18:36 +0530"
+      "title": "Punjab power tariff: PSPCL proposes no hike for FY 2027-28, pegs subsidy at ₹16,424 cr",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/punjab-power-tariff-pspcl-proposes-no-hike-for-fy-2027-28-pegs-subsidy-at-16424-cr/136940809",
+      "pub_date": "Tue, 22 Dec 2026 11:24:52 +0530"
     },
     {
       "category": "Power",
-      "title": "BEE holds meeting with Odisha Chief Secretary to discuss energy-efficient buildings",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/bee-holds-meeting-with-odisha-chief-secretary-to-discuss-energy-efficient-buildings/136918820",
-      "pub_date": "Mon, 21 Dec 2026 16:01:27 +0530"
+      "title": "DVC explores nuclear power generation, plans renewable energy subsidiary",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/dvc-explores-nuclear-power-generation-plans-renewable-energy-subsidiary/136940257",
+      "pub_date": "Tue, 22 Dec 2026 10:59:22 +0530"
     },
     {
       "category": "Power",
-      "title": "India to step up transmission, energy storage tenders in 2027: S&P Global",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/india-to-step-up-transmission-energy-storage-tenders-in-2027-sp-global/136918698",
-      "pub_date": "Mon, 21 Dec 2026 15:58:19 +0530"
+      "title": "Oswal Cables to launch ₹435-cr IPO on Dec 28; price band fixed at ₹100-106/share",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/oswal-cables-to-launch-435-cr-ipo-on-dec-28-price-band-fixed-at-100-106/share/136940117",
+      "pub_date": "Tue, 22 Dec 2026 10:50:43 +0530"
     },
     {
       "category": "Power",
-      "title": "OpenAI reports 27% drop in electricity use per AI query, 49% fall in data centre water consumption",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/openai-reports-27-drop-in-electricity-use-per-ai-query-49-fall-in-data-centre-water-consumption/136916277",
-      "pub_date": "Mon, 21 Dec 2026 14:22:41 +0530"
+      "title": "Govt rolls out National Electricity Data Sharing Framework to boost AI-led power sector innovation",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/govt-rolls-out-national-electricity-data-sharing-framework-to-boost-ai-led-power-sector-innovation/136938003",
+      "pub_date": "Tue, 22 Dec 2026 09:07:40 +0530"
+    },
+    {
+      "category": "Renewable",
+      "title": "Germany awards nearly ₹300 crore to Andhra Pradesh green hydrogen project near Visakhapatnam",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/germany-awards-nearly-300-crore-to-andhra-pradesh-green-hydrogen-project-near-visakhapatnam/136940694",
+      "pub_date": "Tue, 22 Dec 2026 11:20:23 +0530"
+    },
+    {
+      "category": "Renewable",
+      "title": "India’s first green ammonia plants reach investment stage as fertiliser subsidy bill swells",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/indias-first-green-ammonia-plants-reach-investment-stage-as-fertiliser-subsidy-bill-swells/136940447",
+      "pub_date": "Tue, 22 Dec 2026 11:05:58 +0530"
     },
     {
       "category": "Renewable",
@@ -192,16 +204,16 @@
       "pub_date": "Sun, 20 Dec 2026 22:31:12 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "Rooftop solar installations may slow after March 2027 as subsidy rules tighten: Bernstein",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/rooftop-solar-installations-may-slow-after-march-2027-as-subsidy-rules-tighten-bernstein/136894119",
-      "pub_date": "Sun, 20 Dec 2026 16:13:35 +0530"
+      "category": "Coal",
+      "title": "Australia digs coal and pumps gas after 'COP flop'",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/australia-digs-coal-and-pumps-gas-after-cop-flop/136940213",
+      "pub_date": "Tue, 22 Dec 2026 10:57:22 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "TruAlt Bioenergy MD Vijay Murugesh Nirani appointed ISMA vice president",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/trualt-bioenergy-md-vijay-murugesh-nirani-appointed-isma-vice-president/136874148",
-      "pub_date": "Sat, 19 Dec 2026 15:56:42 +0530"
+      "category": "Coal",
+      "title": "Chinakuri mine blast: Ex-Navy divers join rescue operation on 10th day; 20 still feared trapped",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/chinakuri-mine-blast-ex-navy-divers-join-rescue-operation-on-10th-day-20-still-feared-trapped/136940053",
+      "pub_date": "Tue, 22 Dec 2026 10:46:26 +0530"
     },
     {
       "category": "Coal",
@@ -216,40 +228,28 @@
       "pub_date": "Mon, 21 Dec 2026 13:05:45 +0530"
     },
     {
-      "category": "Coal",
-      "title": "Army divers join India coal mine rescue, scant hope of survivors a week on",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/army-divers-join-india-coal-mine-rescue-scant-hope-of-survivors-a-week-on/136889734",
-      "pub_date": "Sun, 20 Dec 2026 10:36:41 +0530"
-    },
-    {
-      "category": "Coal",
-      "title": "Drilling rig reaches spot near Chinakuri mine to make boreholes to assess underground conditions",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/drilling-rig-reaches-spot-near-chinakuri-mine-to-make-boreholes-to-assess-underground-conditions/136870726",
-      "pub_date": "Sat, 19 Dec 2026 12:06:29 +0530"
+      "category": "Oil & Gas",
+      "title": "BPCL to begin work in January on India's first LNG bunkering facility at Vizhinjam port",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/bpcl-to-begin-work-in-january-on-indias-first-lng-bunkering-facility-at-vizhinjam-port/136941002",
+      "pub_date": "Tue, 22 Dec 2026 11:35:19 +0530"
     },
     {
       "category": "Oil & Gas",
-      "title": "Royal Enfield, HPCL sign MoU to recycle used engine oil, recovers over 26,000 litres",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/royal-enfield-hpcl-sign-mou-to-recycle-used-engine-oil-recovers-over-26000-litres/136913411",
-      "pub_date": "Mon, 21 Dec 2026 12:14:53 +0530"
+      "title": "Oil prices inch down as rising supply in Middle East offsets shipping risks",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-prices-inch-down-as-rising-supply-in-middle-east-offsets-shipping-risks/136940127",
+      "pub_date": "Tue, 22 Dec 2026 10:51:44 +0530"
     },
     {
       "category": "Oil & Gas",
-      "title": "Oil prices rise on supply worries stoked by Middle East attacks",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks/136912174",
-      "pub_date": "Mon, 21 Dec 2026 11:32:23 +0530"
+      "title": "OMCs' operating profits to rebound to $17-21 per barrel in FY28 after sharp fall: Crisil",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/omcs-operating-profits-to-rebound-to-17-21-per-barrel-in-fy28-after-sharp-fall-crisil/136940059",
+      "pub_date": "Tue, 22 Dec 2026 10:46:58 +0530"
     },
     {
       "category": "Oil & Gas",
-      "title": "MCX launches 500 MMBtu natural gas futures contract to help businesses hedge price risks",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/mcx-launches-500-mmbtu-natural-gas-futures-contract-to-help-businesses-hedge-price-risks/136912025",
-      "pub_date": "Mon, 21 Dec 2026 11:27:54 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "Iran's oil exports to continue via alternative routes despite sanctions, says Pezeshkian",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/irans-oil-exports-to-continue-via-alternative-routes-despite-sanctions-says-pezeshkian/136894793",
-      "pub_date": "Sun, 20 Dec 2026 16:51:51 +0530"
+      "title": "ONGC's Kankpul-1 gas discovery in West Bengal to begin commercial production by Q4 FY28: Govt",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/ongcs-kankpul-1-gas-discovery-in-west-bengal-to-begin-commercial-production-by-q4-fy28-govt/136936702",
+      "pub_date": "Tue, 22 Dec 2026 07:45:09 +0530"
     }
   ]
 }
