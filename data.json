@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "23 Dec 2026, 06:19 AM IST",
+  "last_updated_ist": "23 Dec 2026, 12:28 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -157,6 +157,18 @@
   "latest_news": [
     {
       "category": "Power",
+      "title": "India targets 24x7 affordable power in 2027, but ₹7 lakh cr discoms' losses pose hurdle",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/india-targets-24x7-affordable-power-in-2027-but-7-lakh-cr-discoms-losses-pose-hurdle/136970908",
+      "pub_date": "Wed, 23 Dec 2026 11:12:45 +0530"
+    },
+    {
+      "category": "Power",
+      "title": "India's battery storage bids below break-even in 80% of assessed projects: IEEFA",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/indias-battery-storage-bids-below-break-even-in-80-of-assessed-projects-ieefa/136927366",
+      "pub_date": "Wed, 23 Dec 2026 10:00:00 +0530"
+    },
+    {
+      "category": "Power",
       "title": "L&T to buy out Mitsubishi partners in two power equipment JVs for ₹661.5 crore",
       "link": "https://energy.economictimes.indiatimes.com/news/power/lt-to-buy-out-mitsubishi-partners-in-two-power-equipment-jvs-for-661-5-crore/136955153",
       "pub_date": "Tue, 22 Dec 2026 20:25:47 +0530"
@@ -166,18 +178,6 @@
       "title": "India's energy story: Bigger ambitions, tougher choices",
       "link": "https://energy.economictimes.indiatimes.com/news/power/indias-energy-story-bigger-ambitions-tougher-choices/136951795",
       "pub_date": "Tue, 22 Dec 2026 18:24:29 +0530"
-    },
-    {
-      "category": "Power",
-      "title": "Atlanta Electricals secures LoI from APTRANSCO for ₹296.54 crore transformer order",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/atlanta-electricals-secures-loi-from-aptransco-for-296-54-crore-transformer-order/136948386",
-      "pub_date": "Tue, 22 Dec 2026 16:20:36 +0530"
-    },
-    {
-      "category": "Power",
-      "title": "Pace Digitek commissions 1.37 GWh of battery storage capacity for MSEDCL",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/pace-digitek-commissions-1-37-gwh-of-battery-storage-capacity-for-msedcl/136948260",
-      "pub_date": "Tue, 22 Dec 2026 16:05:17 +0530"
     },
     {
       "category": "Renewable",
@@ -205,27 +205,39 @@
     },
     {
       "category": "Coal",
-      "title": "Bengal mine blast: DNA profiling confirms identity of 17 bodies; 6 handed over to families",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/bengal-mine-blast-dna-profiling-confirms-identity-of-17-bodies-6-handed-over-to-families/136949772",
-      "pub_date": "Tue, 22 Dec 2026 16:59:47 +0530"
+      "title": "Eight workers hospitalised after electrical fault fills BCCL's Moonidih coal mine with smoke",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/eight-workers-hospitalised-after-electrical-fault-fills-bccls-moonidih-coal-mine-with-smoke/136971817",
+      "pub_date": "Wed, 23 Dec 2026 11:39:44 +0530"
     },
     {
       "category": "Coal",
-      "title": "Australia digs coal and pumps gas after 'COP flop'",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/australia-digs-coal-and-pumps-gas-after-cop-flop/136940213",
-      "pub_date": "Tue, 22 Dec 2026 10:57:22 +0530"
+      "title": "Bengal mine blast: Divers retreat amid challenging conditions; 20 still feared trapped on 11th day",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/bengal-mine-blast-divers-retreat-amid-challenging-conditions-20-still-feared-trapped-on-11th-day/136971595",
+      "pub_date": "Wed, 23 Dec 2026 11:33:39 +0530"
     },
     {
       "category": "Coal",
-      "title": "Chinakuri mine blast: Ex-Navy divers join rescue operation on 10th day; 20 still feared trapped",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/chinakuri-mine-blast-ex-navy-divers-join-rescue-operation-on-10th-day-20-still-feared-trapped/136940053",
-      "pub_date": "Tue, 22 Dec 2026 10:46:26 +0530"
+      "title": "Power supply restored up to 2,000 metres inside Chinakuri mine; teams step up rescue efforts",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/power-supply-restored-up-to-2000-metres-inside-chinakuri-mine-teams-step-up-rescue-efforts/136970507",
+      "pub_date": "Wed, 23 Dec 2026 10:55:20 +0530"
     },
     {
       "category": "Coal",
-      "title": "India's core sector growth slows to 4.5% in November as fertiliser, cement output contracts",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/indias-core-sector-growth-slows-to-4-5-in-november-as-fertiliser-cement-output-contracts/136925595",
-      "pub_date": "Mon, 21 Dec 2026 19:55:29 +0530"
+      "title": "Bengal mine blast: 8 more bodies identified through DNA tests, count now 25",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/bengal-mine-blast-8-more-bodies-identified-through-dna-tests-count-now-25/136970402",
+      "pub_date": "Wed, 23 Dec 2026 10:50:29 +0530"
+    },
+    {
+      "category": "Oil & Gas",
+      "title": "Oil prices fall as Trump rules out fresh US action against Iran amid Middle East tensions",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-prices-fall-as-trump-rules-out-fresh-us-action-against-iran-amid-middle-east-tensions/136971759",
+      "pub_date": "Wed, 23 Dec 2026 11:35:05 +0530"
+    },
+    {
+      "category": "Oil & Gas",
+      "title": "Rupee falls 13 paise to 92.95 against dollar as FII outflows, crude prices weigh",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/rupee-falls-13-paise-to-92-95-against-dollar-as-fii-outflows-crude-prices-weigh/136970835",
+      "pub_date": "Wed, 23 Dec 2026 11:01:51 +0530"
     },
     {
       "category": "Oil & Gas",
@@ -238,18 +250,6 @@
       "title": "BPCL to contest ₹3,306 crore VAT penalty proposed by Tamil Nadu",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/bpcl-to-contest-3306-crore-vat-penalty-proposed-by-tamil-nadu/136950122",
       "pub_date": "Tue, 22 Dec 2026 17:11:39 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "QatarEnergy to supply KOGAS with LNG from 2028 under 3-year deal",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/qatarenergy-to-supply-kogas-with-lng-from-2028-under-3-year-deal/136946924",
-      "pub_date": "Tue, 22 Dec 2026 15:24:12 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "Crude oil futures rise on fresh buying, supply concerns",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/crude-oil-futures-rise-on-fresh-buying-supply-concerns/136941578",
-      "pub_date": "Tue, 22 Dec 2026 11:54:24 +0530"
     }
   ]
 }
