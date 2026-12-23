@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "23 Dec 2026, 12:28 PM IST",
+  "last_updated_ist": "23 Dec 2026, 08:17 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -157,51 +157,63 @@
   "latest_news": [
     {
       "category": "Power",
+      "title": "India’s largest discom MSEDCL aims to ease debt burden via IPO",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/indias-largest-discom-msedcl-aims-to-ease-debt-burden-via-ipo/136985656",
+      "pub_date": "Wed, 23 Dec 2026 18:54:16 +0530"
+    },
+    {
+      "category": "Power",
+      "title": "Resonia commissions 1,000 MW Udupi-Kasargod transmission project",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/resonia-commissions-1000-mw-udupi-kasargod-transmission-project/136983870",
+      "pub_date": "Wed, 23 Dec 2026 17:55:20 +0530"
+    },
+    {
+      "category": "Power",
+      "title": "Odisha clears ₹84,614 crore projects in power, metals, technology and textiles",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/odisha-clears-84614-crore-projects-in-power-metals-technology-and-textiles/136977203",
+      "pub_date": "Wed, 23 Dec 2026 15:00:11 +0530"
+    },
+    {
+      "category": "Power",
       "title": "India targets 24x7 affordable power in 2027, but ₹7 lakh cr discoms' losses pose hurdle",
       "link": "https://energy.economictimes.indiatimes.com/news/power/india-targets-24x7-affordable-power-in-2027-but-7-lakh-cr-discoms-losses-pose-hurdle/136970908",
       "pub_date": "Wed, 23 Dec 2026 11:12:45 +0530"
     },
     {
-      "category": "Power",
-      "title": "India's battery storage bids below break-even in 80% of assessed projects: IEEFA",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/indias-battery-storage-bids-below-break-even-in-80-of-assessed-projects-ieefa/136927366",
-      "pub_date": "Wed, 23 Dec 2026 10:00:00 +0530"
-    },
-    {
-      "category": "Power",
-      "title": "L&T to buy out Mitsubishi partners in two power equipment JVs for ₹661.5 crore",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/lt-to-buy-out-mitsubishi-partners-in-two-power-equipment-jvs-for-661-5-crore/136955153",
-      "pub_date": "Tue, 22 Dec 2026 20:25:47 +0530"
-    },
-    {
-      "category": "Power",
-      "title": "India's energy story: Bigger ambitions, tougher choices",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/indias-energy-story-bigger-ambitions-tougher-choices/136951795",
-      "pub_date": "Tue, 22 Dec 2026 18:24:29 +0530"
+      "category": "Renewable",
+      "title": "Nextpower to supply solar trackers for Evren's 431 MW project in Andhra Pradesh",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/nextpower-to-supply-solar-trackers-for-evrens-431-mw-project-in-andhra-pradesh/136979309",
+      "pub_date": "Wed, 23 Dec 2026 15:59:44 +0530"
     },
     {
       "category": "Renewable",
-      "title": "Aditya Birla Renewables completes ₹17,200 crore acquisition of Sprng Energy",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/aditya-birla-renewables-completes-17200-crore-acquisition-of-sprng-energy/136952046",
-      "pub_date": "Tue, 22 Dec 2026 18:14:04 +0530"
+      "title": "Juno Joule secures €30 mn German grant for green hydrogen project in Andhra Pradesh",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/juno-joule-secures-30-mn-german-grant-for-green-hydrogen-project-in-andhra-pradesh/136976733",
+      "pub_date": "Wed, 23 Dec 2026 14:47:01 +0530"
     },
     {
       "category": "Renewable",
-      "title": "India’s $16 billion solar funding haul is 6x China’s; CleanMax, Juniper lead IPO wave",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/indias-16-billion-solar-funding-haul-is-6x-chinas-cleanmax-juniper-lead-ipo-wave/136951522",
-      "pub_date": "Tue, 22 Dec 2026 18:08:40 +0530"
+      "title": "Why the commercial and industrial sector must lead the next phase of India's energy transition",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/why-the-commercial-and-industrial-sector-must-lead-the-next-phase-of-indias-energy-transition/136976183",
+      "pub_date": "Wed, 23 Dec 2026 14:31:54 +0530"
     },
     {
       "category": "Renewable",
-      "title": "How GCF is unlocking private investment in India's energy transition",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/how-gcf-is-unlocking-private-investment-in-indias-energy-transition/136942585",
-      "pub_date": "Tue, 22 Dec 2026 12:40:10 +0530"
+      "title": "Model status for 8 Odisha villages under PM Surya Ghar scheme",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/model-status-for-8-odisha-villages-under-pm-surya-ghar-scheme/136974326",
+      "pub_date": "Wed, 23 Dec 2026 13:07:36 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "Germany awards nearly ₹300 crore to Andhra Pradesh green hydrogen project near Visakhapatnam",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/germany-awards-nearly-300-crore-to-andhra-pradesh-green-hydrogen-project-near-visakhapatnam/136940694",
-      "pub_date": "Tue, 22 Dec 2026 11:20:23 +0530"
+      "category": "Coal",
+      "title": "India’s top companies step up emissions reporting, sustainability disclosures: KPMG",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/indias-top-companies-step-up-emissions-reporting-sustainability-disclosures-kpmg/136981826",
+      "pub_date": "Wed, 23 Dec 2026 16:58:10 +0530"
+    },
+    {
+      "category": "Coal",
+      "title": "No injuries in Moonidih underground mine electrical flash: BCCL",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/no-injuries-in-moonidih-underground-mine-electrical-flash-bccl/136974702",
+      "pub_date": "Wed, 23 Dec 2026 13:25:43 +0530"
     },
     {
       "category": "Coal",
@@ -216,40 +228,28 @@
       "pub_date": "Wed, 23 Dec 2026 11:33:39 +0530"
     },
     {
-      "category": "Coal",
-      "title": "Power supply restored up to 2,000 metres inside Chinakuri mine; teams step up rescue efforts",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/power-supply-restored-up-to-2000-metres-inside-chinakuri-mine-teams-step-up-rescue-efforts/136970507",
-      "pub_date": "Wed, 23 Dec 2026 10:55:20 +0530"
+      "category": "Oil & Gas",
+      "title": "ONGC makes fresh oil, gas discovery in Assam-Arakan Basin",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/ongc-makes-fresh-oil-gas-discovery-in-assam-arakan-basin/136981215",
+      "pub_date": "Wed, 23 Dec 2026 16:45:23 +0530"
     },
     {
-      "category": "Coal",
-      "title": "Bengal mine blast: 8 more bodies identified through DNA tests, count now 25",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/bengal-mine-blast-8-more-bodies-identified-through-dna-tests-count-now-25/136970402",
-      "pub_date": "Wed, 23 Dec 2026 10:50:29 +0530"
+      "category": "Oil & Gas",
+      "title": "India’s LNG imports to rise up to 10% in 2027 on demand growth: S&P Global",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/indias-lng-imports-to-grow-up-to-10-in-2027-despite-high-prices-sp-global/136976663",
+      "pub_date": "Wed, 23 Dec 2026 14:43:28 +0530"
+    },
+    {
+      "category": "Oil & Gas",
+      "title": "Nayara Energy cuts petrol prices by ₹5, diesel by ₹3 per litre as crude oil eases",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/nayara-energy-cuts-petrol-prices-by-5-diesel-by-3-per-litre-as-crude-oil-eases/136972105",
+      "pub_date": "Wed, 23 Dec 2026 11:50:32 +0530"
     },
     {
       "category": "Oil & Gas",
       "title": "Oil prices fall as Trump rules out fresh US action against Iran amid Middle East tensions",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-prices-fall-as-trump-rules-out-fresh-us-action-against-iran-amid-middle-east-tensions/136971759",
       "pub_date": "Wed, 23 Dec 2026 11:35:05 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "Rupee falls 13 paise to 92.95 against dollar as FII outflows, crude prices weigh",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/rupee-falls-13-paise-to-92-95-against-dollar-as-fii-outflows-crude-prices-weigh/136970835",
-      "pub_date": "Wed, 23 Dec 2026 11:01:51 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "ONGC sharpens exploration focus, deepens downstream integration to drive growth",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/ongc-sharpens-exploration-focus-deepens-downstream-integration-to-drive-growth/136950379",
-      "pub_date": "Tue, 22 Dec 2026 17:23:44 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "BPCL to contest ₹3,306 crore VAT penalty proposed by Tamil Nadu",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/bpcl-to-contest-3306-crore-vat-penalty-proposed-by-tamil-nadu/136950122",
-      "pub_date": "Tue, 22 Dec 2026 17:11:39 +0530"
     }
   ]
 }
