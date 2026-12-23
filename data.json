@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "23 Dec 2026, 08:17 PM IST",
+  "last_updated_ist": "24 Dec 2026, 02:00 AM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -181,6 +181,12 @@
     },
     {
       "category": "Renewable",
+      "title": "CleanMax, GACL expand RE partnership to 299 MW with ₹2,000 crore investment",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/cleanmax-gacl-expand-re-partnership-to-299-mw-with-2000-crore-investment/136987333",
+      "pub_date": "Wed, 23 Dec 2026 19:58:22 +0530"
+    },
+    {
+      "category": "Renewable",
       "title": "Nextpower to supply solar trackers for Evren's 431 MW project in Andhra Pradesh",
       "link": "https://energy.economictimes.indiatimes.com/news/renewable/nextpower-to-supply-solar-trackers-for-evrens-431-mw-project-in-andhra-pradesh/136979309",
       "pub_date": "Wed, 23 Dec 2026 15:59:44 +0530"
@@ -196,12 +202,6 @@
       "title": "Why the commercial and industrial sector must lead the next phase of India's energy transition",
       "link": "https://energy.economictimes.indiatimes.com/news/renewable/why-the-commercial-and-industrial-sector-must-lead-the-next-phase-of-indias-energy-transition/136976183",
       "pub_date": "Wed, 23 Dec 2026 14:31:54 +0530"
-    },
-    {
-      "category": "Renewable",
-      "title": "Model status for 8 Odisha villages under PM Surya Ghar scheme",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/model-status-for-8-odisha-villages-under-pm-surya-ghar-scheme/136974326",
-      "pub_date": "Wed, 23 Dec 2026 13:07:36 +0530"
     },
     {
       "category": "Coal",
@@ -229,6 +229,12 @@
     },
     {
       "category": "Oil & Gas",
+      "title": "IRH Global Trading to invest $1.25 billion in Essar Energy Platform",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/irh-global-trading-to-invest-1-25-billion-in-essar-energy-platform/136987494",
+      "pub_date": "Wed, 23 Dec 2026 20:03:09 +0530"
+    },
+    {
+      "category": "Oil & Gas",
       "title": "ONGC makes fresh oil, gas discovery in Assam-Arakan Basin",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/ongc-makes-fresh-oil-gas-discovery-in-assam-arakan-basin/136981215",
       "pub_date": "Wed, 23 Dec 2026 16:45:23 +0530"
@@ -244,12 +250,6 @@
       "title": "Nayara Energy cuts petrol prices by ₹5, diesel by ₹3 per litre as crude oil eases",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/nayara-energy-cuts-petrol-prices-by-5-diesel-by-3-per-litre-as-crude-oil-eases/136972105",
       "pub_date": "Wed, 23 Dec 2026 11:50:32 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "Oil prices fall as Trump rules out fresh US action against Iran amid Middle East tensions",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-prices-fall-as-trump-rules-out-fresh-us-action-against-iran-amid-middle-east-tensions/136971759",
-      "pub_date": "Wed, 23 Dec 2026 11:35:05 +0530"
     }
   ]
 }
