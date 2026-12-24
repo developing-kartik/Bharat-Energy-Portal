@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "24 Dec 2026, 12:44 PM IST",
+  "last_updated_ist": "24 Dec 2026, 08:26 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -157,27 +157,39 @@
   "latest_news": [
     {
       "category": "Power",
-      "title": "Govt clears SHANTI Act rules, moves closer to opening nuclear power sector to private firms",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/govt-clears-shanti-act-rules-moves-closer-to-opening-nuclear-power-sector-to-private-firms/137004489",
-      "pub_date": "Thu, 24 Dec 2026 11:21:00 +0530"
+      "title": "RECPDCL, PTC India sign MoU to explore power sector business",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/recpdcl-ptc-india-sign-mou-to-explore-power-sector-business/137011870",
+      "pub_date": "Thu, 24 Dec 2026 15:55:05 +0530"
     },
     {
       "category": "Power",
-      "title": "Fujiyama Power Systems commissions 0.5 GWh tubular battery plant in Uttar Pradesh",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/fujiyama-power-systems-commissions-0-5-gwh-tubular-battery-plant-in-uttar-pradesh/137004417",
-      "pub_date": "Thu, 24 Dec 2026 11:19:47 +0530"
+      "title": "Making the best use of electricity storage: A tale of two FDRE bids",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/making-the-best-use-of-electricity-storage-a-tale-of-two-fdre-bids/137010718",
+      "pub_date": "Thu, 24 Dec 2026 15:27:32 +0530"
     },
     {
       "category": "Power",
-      "title": "Global power grid investment may double to $600 billion annually by 2030: Bernstein",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/global-power-grid-investment-may-double-to-600-billion-annually-by-2030-bernstein/137004383",
-      "pub_date": "Thu, 24 Dec 2026 11:16:45 +0530"
+      "title": "Pace Digitek subsidiary bags ₹367 crore BESS order for NTPC Mouda project",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/pace-digitek-subsidiary-bags-367-crore-bess-order-for-ntpc-mouda-project/137010269",
+      "pub_date": "Thu, 24 Dec 2026 15:04:27 +0530"
     },
     {
       "category": "Power",
-      "title": "Thermal power plants' coal stock rise nearly 49% from seasonal low; govt cites better preparedness",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/thermal-power-plants-coal-stock-rise-nearly-49-from-seasonal-low-govt-cites-better-preparedness/137004252",
-      "pub_date": "Thu, 24 Dec 2026 11:11:07 +0530"
+      "title": "India eyes 46 GW nuclear capacity addition through PSUs, private sector by 2047",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/india-eyes-46-gw-nuclear-capacity-addition-through-psus-private-sector-by-2047/137006004",
+      "pub_date": "Thu, 24 Dec 2026 12:15:40 +0530"
+    },
+    {
+      "category": "Renewable",
+      "title": "Karnataka plans 43 MW power capacity at Bidadi with waste-to-energy and solar projects",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/karnataka-plans-43-mw-power-capacity-at-bidadi-with-waste-to-energy-and-solar-projects/137005710",
+      "pub_date": "Thu, 24 Dec 2026 12:05:14 +0530"
+    },
+    {
+      "category": "Renewable",
+      "title": "Dexter Energy signs 20-year solar power deal with Toyota Boshoku in Haryana",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/dexter-energy-signs-20-year-solar-power-deal-with-toyota-boshoku-in-haryana/137005656",
+      "pub_date": "Thu, 24 Dec 2026 12:01:14 +0530"
     },
     {
       "category": "Renewable",
@@ -190,18 +202,6 @@
       "title": "CleanMax, GACL expand RE partnership to 299 MW with ₹2,000 crore investment",
       "link": "https://energy.economictimes.indiatimes.com/news/renewable/cleanmax-gacl-expand-re-partnership-to-299-mw-with-2000-crore-investment/136987333",
       "pub_date": "Wed, 23 Dec 2026 19:58:22 +0530"
-    },
-    {
-      "category": "Renewable",
-      "title": "Nextpower to supply solar trackers for Evren's 431 MW project in Andhra Pradesh",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/nextpower-to-supply-solar-trackers-for-evrens-431-mw-project-in-andhra-pradesh/136979309",
-      "pub_date": "Wed, 23 Dec 2026 15:59:44 +0530"
-    },
-    {
-      "category": "Renewable",
-      "title": "Juno Joule secures €30 mn German grant for green hydrogen project in Andhra Pradesh",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/juno-joule-secures-30-mn-german-grant-for-green-hydrogen-project-in-andhra-pradesh/136976733",
-      "pub_date": "Wed, 23 Dec 2026 14:47:01 +0530"
     },
     {
       "category": "Coal",
@@ -229,6 +229,18 @@
     },
     {
       "category": "Oil & Gas",
+      "title": "OMCs suffer over ₹74,000 crore in LPG under-recoveries as of November",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/omcs-suffer-over-74000-crore-in-lpg-under-recoveries-as-of-november/137010497",
+      "pub_date": "Thu, 24 Dec 2026 15:09:51 +0530"
+    },
+    {
+      "category": "Oil & Gas",
+      "title": "ASSOCHAM seeks zero import duty on refinery feedstocks, LNG; calls for removal of crude NCCD",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/assocham-seeks-zero-import-duty-on-refinery-feedstocks-lng-calls-for-removal-of-crude-nccd/137007419",
+      "pub_date": "Thu, 24 Dec 2026 13:07:31 +0530"
+    },
+    {
+      "category": "Oil & Gas",
       "title": "Transport fuels to boost Indian influence over global oil demand",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/transport-fuels-to-boost-indian-influence-over-global-oil-demand/137005587",
       "pub_date": "Thu, 24 Dec 2026 11:59:44 +0530"
@@ -238,18 +250,6 @@
       "title": "IRH Global Trading to invest $1.25 billion in Essar Energy Platform",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/irh-global-trading-to-invest-1-25-billion-in-essar-energy-platform/136987494",
       "pub_date": "Wed, 23 Dec 2026 20:03:09 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "ONGC makes fresh oil, gas discovery in Assam-Arakan Basin",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/ongc-makes-fresh-oil-gas-discovery-in-assam-arakan-basin/136981215",
-      "pub_date": "Wed, 23 Dec 2026 16:45:23 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "India’s LNG imports to rise up to 10% in 2027 on demand growth: S&P Global",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/indias-lng-imports-to-grow-up-to-10-in-2027-despite-high-prices-sp-global/136976663",
-      "pub_date": "Wed, 23 Dec 2026 14:43:28 +0530"
     }
   ]
 }
