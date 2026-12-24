@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "24 Dec 2026, 06:25 AM IST",
+  "last_updated_ist": "24 Dec 2026, 12:44 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -157,27 +157,33 @@
   "latest_news": [
     {
       "category": "Power",
-      "title": "India’s largest discom MSEDCL aims to ease debt burden via IPO",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/indias-largest-discom-msedcl-aims-to-ease-debt-burden-via-ipo/136985656",
-      "pub_date": "Wed, 23 Dec 2026 18:54:16 +0530"
+      "title": "Govt clears SHANTI Act rules, moves closer to opening nuclear power sector to private firms",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/govt-clears-shanti-act-rules-moves-closer-to-opening-nuclear-power-sector-to-private-firms/137004489",
+      "pub_date": "Thu, 24 Dec 2026 11:21:00 +0530"
     },
     {
       "category": "Power",
-      "title": "Resonia commissions 1,000 MW Udupi-Kasargod transmission project",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/resonia-commissions-1000-mw-udupi-kasargod-transmission-project/136983870",
-      "pub_date": "Wed, 23 Dec 2026 17:55:20 +0530"
+      "title": "Fujiyama Power Systems commissions 0.5 GWh tubular battery plant in Uttar Pradesh",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/fujiyama-power-systems-commissions-0-5-gwh-tubular-battery-plant-in-uttar-pradesh/137004417",
+      "pub_date": "Thu, 24 Dec 2026 11:19:47 +0530"
     },
     {
       "category": "Power",
-      "title": "Odisha clears ₹84,614 crore projects in power, metals, technology and textiles",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/odisha-clears-84614-crore-projects-in-power-metals-technology-and-textiles/136977203",
-      "pub_date": "Wed, 23 Dec 2026 15:00:11 +0530"
+      "title": "Global power grid investment may double to $600 billion annually by 2030: Bernstein",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/global-power-grid-investment-may-double-to-600-billion-annually-by-2030-bernstein/137004383",
+      "pub_date": "Thu, 24 Dec 2026 11:16:45 +0530"
     },
     {
       "category": "Power",
-      "title": "India targets 24x7 affordable power in 2027, but ₹7 lakh cr discoms' losses pose hurdle",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/india-targets-24x7-affordable-power-in-2027-but-7-lakh-cr-discoms-losses-pose-hurdle/136970908",
-      "pub_date": "Wed, 23 Dec 2026 11:12:45 +0530"
+      "title": "Thermal power plants' coal stock rise nearly 49% from seasonal low; govt cites better preparedness",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/thermal-power-plants-coal-stock-rise-nearly-49-from-seasonal-low-govt-cites-better-preparedness/137004252",
+      "pub_date": "Thu, 24 Dec 2026 11:11:07 +0530"
+    },
+    {
+      "category": "Renewable",
+      "title": "India’s solar module manufacturing capacity reaches 231 GW, cell capacity at 49 GW: MNRE",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/indias-solar-module-manufacturing-capacity-reaches-231-gw-cell-capacity-at-49-gw-mnre/137004552",
+      "pub_date": "Thu, 24 Dec 2026 11:22:40 +0530"
     },
     {
       "category": "Renewable",
@@ -198,10 +204,10 @@
       "pub_date": "Wed, 23 Dec 2026 14:47:01 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "Why the commercial and industrial sector must lead the next phase of India's energy transition",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/why-the-commercial-and-industrial-sector-must-lead-the-next-phase-of-indias-energy-transition/136976183",
-      "pub_date": "Wed, 23 Dec 2026 14:31:54 +0530"
+      "category": "Coal",
+      "title": "All 10 accused arrested in Chinakuri mine blast case; mining firm director, GM held",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/all-10-accused-arrested-in-chinakuri-mine-blast-case-mining-firm-director-gm-held/137003852",
+      "pub_date": "Thu, 24 Dec 2026 10:56:47 +0530"
     },
     {
       "category": "Coal",
@@ -222,10 +228,10 @@
       "pub_date": "Wed, 23 Dec 2026 11:39:44 +0530"
     },
     {
-      "category": "Coal",
-      "title": "Bengal mine blast: Divers retreat amid challenging conditions; 20 still feared trapped on 11th day",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/bengal-mine-blast-divers-retreat-amid-challenging-conditions-20-still-feared-trapped-on-11th-day/136971595",
-      "pub_date": "Wed, 23 Dec 2026 11:33:39 +0530"
+      "category": "Oil & Gas",
+      "title": "Transport fuels to boost Indian influence over global oil demand",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/transport-fuels-to-boost-indian-influence-over-global-oil-demand/137005587",
+      "pub_date": "Thu, 24 Dec 2026 11:59:44 +0530"
     },
     {
       "category": "Oil & Gas",
@@ -244,12 +250,6 @@
       "title": "India’s LNG imports to rise up to 10% in 2027 on demand growth: S&P Global",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/indias-lng-imports-to-grow-up-to-10-in-2027-despite-high-prices-sp-global/136976663",
       "pub_date": "Wed, 23 Dec 2026 14:43:28 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "Nayara Energy cuts petrol prices by ₹5, diesel by ₹3 per litre as crude oil eases",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/nayara-energy-cuts-petrol-prices-by-5-diesel-by-3-per-litre-as-crude-oil-eases/136972105",
-      "pub_date": "Wed, 23 Dec 2026 11:50:32 +0530"
     }
   ]
 }
