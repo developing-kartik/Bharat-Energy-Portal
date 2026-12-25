@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "25 Dec 2026, 01:01 PM IST",
+  "last_updated_ist": "25 Dec 2026, 08:44 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -157,6 +157,12 @@
   "latest_news": [
     {
       "category": "Power",
+      "title": "Jakson Powergen files IPO papers with Sebi via confidential route",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/jakson-powergen-files-ipo-papers-with-sebi-via-confidential-route/137037161",
+      "pub_date": "Fri, 25 Dec 2026 15:07:27 +0530"
+    },
+    {
+      "category": "Power",
       "title": "Meine Electric secures ₹25 crore RDI support for iron-air battery",
       "link": "https://energy.economictimes.indiatimes.com/news/power/meine-electric-secures-25-crore-rdi-support-for-iron-air-battery/137034172",
       "pub_date": "Fri, 25 Dec 2026 12:03:48 +0530"
@@ -174,10 +180,16 @@
       "pub_date": "Thu, 24 Dec 2026 15:55:05 +0530"
     },
     {
-      "category": "Power",
-      "title": "Making the best use of electricity storage: A tale of two FDRE bids",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/making-the-best-use-of-electricity-storage-a-tale-of-two-fdre-bids/137010718",
-      "pub_date": "Thu, 24 Dec 2026 15:27:32 +0530"
+      "category": "Renewable",
+      "title": "Energy storage may be part of PM rooftop solar scheme if rolled out in second phase",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/energy-storage-may-be-part-of-pm-rooftop-solar-scheme-if-rolled-out-in-second-phase/137037016",
+      "pub_date": "Fri, 25 Dec 2026 15:04:03 +0530"
+    },
+    {
+      "category": "Renewable",
+      "title": "India records 'highest-ever' renewable energy capacity in November; solar leads growth",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/india-records-highest-ever-renewable-energy-capacity-in-november-solar-leads-growth/137035730",
+      "pub_date": "Fri, 25 Dec 2026 13:36:35 +0530"
     },
     {
       "category": "Renewable",
@@ -192,16 +204,16 @@
       "pub_date": "Fri, 25 Dec 2026 11:42:15 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "Karnataka plans 43 MW power capacity at Bidadi with waste-to-energy and solar projects",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/karnataka-plans-43-mw-power-capacity-at-bidadi-with-waste-to-energy-and-solar-projects/137005710",
-      "pub_date": "Thu, 24 Dec 2026 12:05:14 +0530"
+      "category": "Coal",
+      "title": "Bengal mine blast: Families receive remains of 34 workers after DNA profiling",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/bengal-mine-blast-families-receive-remains-of-34-workers-after-dna-profiling/137036077",
+      "pub_date": "Fri, 25 Dec 2026 14:01:38 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "Dexter Energy signs 20-year solar power deal with Toyota Boshoku in Haryana",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/dexter-energy-signs-20-year-solar-power-deal-with-toyota-boshoku-in-haryana/137005656",
-      "pub_date": "Thu, 24 Dec 2026 12:01:14 +0530"
+      "category": "Coal",
+      "title": "Tata Power's Mundra plant to run at full capacity till may 2027",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/tata-powers-mundra-plant-to-run-at-full-capacity-till-may-2027/137035672",
+      "pub_date": "Fri, 25 Dec 2026 13:30:28 +0530"
     },
     {
       "category": "Coal",
@@ -214,18 +226,6 @@
       "title": "All 10 accused arrested in Chinakuri mine blast case; mining firm director, GM held",
       "link": "https://energy.economictimes.indiatimes.com/news/coal/all-10-accused-arrested-in-chinakuri-mine-blast-case-mining-firm-director-gm-held/137003852",
       "pub_date": "Thu, 24 Dec 2026 10:56:47 +0530"
-    },
-    {
-      "category": "Coal",
-      "title": "India’s top companies step up emissions reporting, sustainability disclosures: KPMG",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/indias-top-companies-step-up-emissions-reporting-sustainability-disclosures-kpmg/136981826",
-      "pub_date": "Wed, 23 Dec 2026 16:58:10 +0530"
-    },
-    {
-      "category": "Coal",
-      "title": "No injuries in Moonidih underground mine electrical flash: BCCL",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/no-injuries-in-moonidih-underground-mine-electrical-flash-bccl/136974702",
-      "pub_date": "Wed, 23 Dec 2026 13:25:43 +0530"
     },
     {
       "category": "Oil & Gas",
