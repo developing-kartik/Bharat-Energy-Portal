@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "25 Dec 2026, 06:21 AM IST",
+  "last_updated_ist": "25 Dec 2026, 01:01 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -157,6 +157,18 @@
   "latest_news": [
     {
       "category": "Power",
+      "title": "Meine Electric secures ₹25 crore RDI support for iron-air battery",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/meine-electric-secures-25-crore-rdi-support-for-iron-air-battery/137034172",
+      "pub_date": "Fri, 25 Dec 2026 12:03:48 +0530"
+    },
+    {
+      "category": "Power",
+      "title": "Data centres, nuclear projects drive nearly half of India's capex pipeline, raise concentration risks: UBI",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/data-centres-nuclear-projects-drive-nearly-half-of-indias-capex-pipeline-raise-concentration-risks-ubi/137034058",
+      "pub_date": "Fri, 25 Dec 2026 11:48:08 +0530"
+    },
+    {
+      "category": "Power",
       "title": "RECPDCL, PTC India sign MoU to explore power sector business",
       "link": "https://energy.economictimes.indiatimes.com/news/power/recpdcl-ptc-india-sign-mou-to-explore-power-sector-business/137011870",
       "pub_date": "Thu, 24 Dec 2026 15:55:05 +0530"
@@ -168,16 +180,16 @@
       "pub_date": "Thu, 24 Dec 2026 15:27:32 +0530"
     },
     {
-      "category": "Power",
-      "title": "Pace Digitek subsidiary bags ₹367 crore BESS order for NTPC Mouda project",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/pace-digitek-subsidiary-bags-367-crore-bess-order-for-ntpc-mouda-project/137010269",
-      "pub_date": "Thu, 24 Dec 2026 15:04:27 +0530"
+      "category": "Renewable",
+      "title": "India needs ₹2.5 lakh cr annual investment in renewables from 2027 to meet 500-GW target",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/india-needs-2-5-lakh-cr-annual-investment-in-renewables-from-2027-to-meet-500-gw-target/137034148",
+      "pub_date": "Fri, 25 Dec 2026 11:59:25 +0530"
     },
     {
-      "category": "Power",
-      "title": "India eyes 46 GW nuclear capacity addition through PSUs, private sector by 2047",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/india-eyes-46-gw-nuclear-capacity-addition-through-psus-private-sector-by-2047/137006004",
-      "pub_date": "Thu, 24 Dec 2026 12:15:40 +0530"
+      "category": "Renewable",
+      "title": "ENGIE bags 300 MW battery-backed renewable energy projects in India",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/engie-bags-300-mw-battery-backed-renewable-energy-projects-in-india/137034008",
+      "pub_date": "Fri, 25 Dec 2026 11:42:15 +0530"
     },
     {
       "category": "Renewable",
@@ -192,16 +204,10 @@
       "pub_date": "Thu, 24 Dec 2026 12:01:14 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "India’s solar module manufacturing capacity reaches 231 GW, cell capacity at 49 GW: MNRE",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/indias-solar-module-manufacturing-capacity-reaches-231-gw-cell-capacity-at-49-gw-mnre/137004552",
-      "pub_date": "Thu, 24 Dec 2026 11:22:40 +0530"
-    },
-    {
-      "category": "Renewable",
-      "title": "CleanMax, GACL expand RE partnership to 299 MW with ₹2,000 crore investment",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/cleanmax-gacl-expand-re-partnership-to-299-mw-with-2000-crore-investment/136987333",
-      "pub_date": "Wed, 23 Dec 2026 19:58:22 +0530"
+      "category": "Coal",
+      "title": "Air quality 'very poor' as dense fog shrouds capital; pall to persist Friday morning, cautions IMD",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/air-quality-very-poor-as-dense-fog-shrouds-capital-pall-to-persist-friday-morning-cautions-imd/137032845",
+      "pub_date": "Fri, 25 Dec 2026 10:23:39 +0530"
     },
     {
       "category": "Coal",
@@ -222,34 +228,28 @@
       "pub_date": "Wed, 23 Dec 2026 13:25:43 +0530"
     },
     {
-      "category": "Coal",
-      "title": "Eight workers hospitalised after electrical fault fills BCCL's Moonidih coal mine with smoke",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/eight-workers-hospitalised-after-electrical-fault-fills-bccls-moonidih-coal-mine-with-smoke/136971817",
-      "pub_date": "Wed, 23 Dec 2026 11:39:44 +0530"
+      "category": "Oil & Gas",
+      "title": "Oil Industry seeks removal of windfall tax on fuel exports",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/137033214",
+      "pub_date": "Fri, 25 Dec 2026 10:50:31 +0530"
+    },
+    {
+      "category": "Oil & Gas",
+      "title": "Gorakhpur to get ₹125 cr biogas plant at Suthni",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/gorakhpur-to-get-125-cr-biogas-plant-at-suthni/137032788",
+      "pub_date": "Fri, 25 Dec 2026 10:19:42 +0530"
+    },
+    {
+      "category": "Oil & Gas",
+      "title": "Hormuz tensions escalate as three vessels hit, Iran claims US drones downed",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/hormuz-tensions-escalate-as-three-vessels-hit-iran-claims-us-drones-downed/137032747",
+      "pub_date": "Fri, 25 Dec 2026 10:17:46 +0530"
     },
     {
       "category": "Oil & Gas",
       "title": "OMCs suffer over ₹74,000 crore in LPG under-recoveries as of November",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/omcs-suffer-over-74000-crore-in-lpg-under-recoveries-as-of-november/137010497",
       "pub_date": "Thu, 24 Dec 2026 15:09:51 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "ASSOCHAM seeks zero import duty on refinery feedstocks, LNG; calls for removal of crude NCCD",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/assocham-seeks-zero-import-duty-on-refinery-feedstocks-lng-calls-for-removal-of-crude-nccd/137007419",
-      "pub_date": "Thu, 24 Dec 2026 13:07:31 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "Transport fuels to boost Indian influence over global oil demand",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/transport-fuels-to-boost-indian-influence-over-global-oil-demand/137005587",
-      "pub_date": "Thu, 24 Dec 2026 11:59:44 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "IRH Global Trading to invest $1.25 billion in Essar Energy Platform",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/irh-global-trading-to-invest-1-25-billion-in-essar-energy-platform/136987494",
-      "pub_date": "Wed, 23 Dec 2026 20:03:09 +0530"
     }
   ]
 }
