@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "26 Dec 2026, 12:15 PM IST",
+  "last_updated_ist": "26 Dec 2026, 07:19 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -229,6 +229,18 @@
     },
     {
       "category": "Oil & Gas",
+      "title": "India achieves 44% of FY27 offshore drilling target in first seven months",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/india-achieves-44-of-fy27-offshore-drilling-target-in-first-seven-months/137057053",
+      "pub_date": "Sat, 26 Dec 2026 13:40:49 +0530"
+    },
+    {
+      "category": "Oil & Gas",
+      "title": "Govt targets award of ₹3,619 crore offshore seismic survey contracts in January",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/govt-targets-award-of-3619-crore-offshore-seismic-survey-contracts-in-january/137056956",
+      "pub_date": "Sat, 26 Dec 2026 13:35:19 +0530"
+    },
+    {
+      "category": "Oil & Gas",
       "title": "Indian OMCs face ₹1.4 lakh crore funding requirement in FY27 amid crude price volatility: CareEdge",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/indian-omcs-face-1-4-lakh-crore-funding-requirement-in-fy27-amid-crude-price-volatility-careedge/137054706",
       "pub_date": "Sat, 26 Dec 2026 11:21:37 +0530"
@@ -238,18 +250,6 @@
       "title": "Gujarat rolls out policy to provide ₹6,000 to Ujjwala households switching from LPG to PNG",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/gujarat-rolls-out-policy-to-provide-6000-to-ujjwala-households-switching-from-lpg-to-png/137053880",
       "pub_date": "Sat, 26 Dec 2026 11:00:28 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "Russian government says new equipment at oil plants will boost fuel supply",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/russian-government-says-new-equipment-at-oil-plants-will-boost-fuel-supply/137052080",
-      "pub_date": "Sat, 26 Dec 2026 08:03:56 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "Gujarat CM launches 'Gujarat City Gas Distribution Policy, 2026' on Good Governance Day",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/gujarat-cm-launches-gujarat-city-gas-distribution-policy-2026-on-good-governance-day/137052029",
-      "pub_date": "Sat, 26 Dec 2026 07:58:20 +0530"
     }
   ]
 }
