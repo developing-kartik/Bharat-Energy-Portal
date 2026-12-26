@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "26 Dec 2026, 06:09 AM IST",
+  "last_updated_ist": "26 Dec 2026, 12:15 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -157,27 +157,33 @@
   "latest_news": [
     {
       "category": "Power",
+      "title": "Masayoshi Son’s $500 billion data centre bet tested by unit IPO pause",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/137053835",
+      "pub_date": "Sat, 26 Dec 2026 10:23:11 +0530"
+    },
+    {
+      "category": "Power",
+      "title": "Greaves Cotton targets ₹5,000 crore core revenue by 2030, eyes 16-18% annual growth",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/greaves-cotton-targets-5000-crore-core-revenue-by-2030-eyes-16-18-annual-growth/137052116",
+      "pub_date": "Sat, 26 Dec 2026 08:05:33 +0530"
+    },
+    {
+      "category": "Power",
+      "title": "Andhra discom, EESL explore 4 MW battery storage projects to strengthen power network",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/andhra-discom-eesl-explore-4-mw-battery-storage-projects-to-strengthen-power-network/137052068",
+      "pub_date": "Sat, 26 Dec 2026 08:01:28 +0530"
+    },
+    {
+      "category": "Power",
       "title": "Jakson Powergen files IPO papers with Sebi via confidential route",
       "link": "https://energy.economictimes.indiatimes.com/news/power/jakson-powergen-files-ipo-papers-with-sebi-via-confidential-route/137037161",
       "pub_date": "Fri, 25 Dec 2026 15:07:27 +0530"
     },
     {
-      "category": "Power",
-      "title": "Meine Electric secures ₹25 crore RDI support for iron-air battery",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/meine-electric-secures-25-crore-rdi-support-for-iron-air-battery/137034172",
-      "pub_date": "Fri, 25 Dec 2026 12:03:48 +0530"
-    },
-    {
-      "category": "Power",
-      "title": "Data centres, nuclear projects drive nearly half of India's capex pipeline, raise concentration risks: UBI",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/data-centres-nuclear-projects-drive-nearly-half-of-indias-capex-pipeline-raise-concentration-risks-ubi/137034058",
-      "pub_date": "Fri, 25 Dec 2026 11:48:08 +0530"
-    },
-    {
-      "category": "Power",
-      "title": "RECPDCL, PTC India sign MoU to explore power sector business",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/recpdcl-ptc-india-sign-mou-to-explore-power-sector-business/137011870",
-      "pub_date": "Thu, 24 Dec 2026 15:55:05 +0530"
+      "category": "Renewable",
+      "title": "India becomes world's third-largest renewable energy producer as capacity crosses 309 GW",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/india-becomes-worlds-third-largest-renewable-energy-producer-as-capacity-crosses-309-gw/137053739",
+      "pub_date": "Sat, 26 Dec 2026 10:17:05 +0530"
     },
     {
       "category": "Renewable",
@@ -198,10 +204,10 @@
       "pub_date": "Fri, 25 Dec 2026 11:59:25 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "ENGIE bags 300 MW battery-backed renewable energy projects in India",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/engie-bags-300-mw-battery-backed-renewable-energy-projects-in-india/137034008",
-      "pub_date": "Fri, 25 Dec 2026 11:42:15 +0530"
+      "category": "Coal",
+      "title": "Safety concerns shadow over 1,100-MT coal production target for 2027 after West Bengal mine blast",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/safety-concerns-shadow-over-1100-mt-coal-production-target-for-2027-after-west-bengal-mine-blast/137054512",
+      "pub_date": "Sat, 26 Dec 2026 11:11:59 +0530"
     },
     {
       "category": "Coal",
@@ -211,7 +217,7 @@
     },
     {
       "category": "Coal",
-      "title": "Tata Power's Mundra plant to run at full capacity till may 2027",
+      "title": "Tata Power's Mundra plant to run at full capacity till May 2027",
       "link": "https://energy.economictimes.indiatimes.com/news/coal/tata-powers-mundra-plant-to-run-at-full-capacity-till-may-2027/137035672",
       "pub_date": "Fri, 25 Dec 2026 13:30:28 +0530"
     },
@@ -222,34 +228,28 @@
       "pub_date": "Fri, 25 Dec 2026 10:23:39 +0530"
     },
     {
-      "category": "Coal",
-      "title": "All 10 accused arrested in Chinakuri mine blast case; mining firm director, GM held",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/all-10-accused-arrested-in-chinakuri-mine-blast-case-mining-firm-director-gm-held/137003852",
-      "pub_date": "Thu, 24 Dec 2026 10:56:47 +0530"
+      "category": "Oil & Gas",
+      "title": "Indian OMCs face ₹1.4 lakh crore funding requirement in FY27 amid crude price volatility: CareEdge",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/indian-omcs-face-1-4-lakh-crore-funding-requirement-in-fy27-amid-crude-price-volatility-careedge/137054706",
+      "pub_date": "Sat, 26 Dec 2026 11:21:37 +0530"
     },
     {
       "category": "Oil & Gas",
-      "title": "Oil Industry seeks removal of windfall tax on fuel exports",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/137033214",
-      "pub_date": "Fri, 25 Dec 2026 10:50:31 +0530"
+      "title": "Gujarat rolls out policy to provide ₹6,000 to Ujjwala households switching from LPG to PNG",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/gujarat-rolls-out-policy-to-provide-6000-to-ujjwala-households-switching-from-lpg-to-png/137053880",
+      "pub_date": "Sat, 26 Dec 2026 11:00:28 +0530"
     },
     {
       "category": "Oil & Gas",
-      "title": "Gorakhpur to get ₹125 cr biogas plant at Suthni",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/gorakhpur-to-get-125-cr-biogas-plant-at-suthni/137032788",
-      "pub_date": "Fri, 25 Dec 2026 10:19:42 +0530"
+      "title": "Russian government says new equipment at oil plants will boost fuel supply",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/russian-government-says-new-equipment-at-oil-plants-will-boost-fuel-supply/137052080",
+      "pub_date": "Sat, 26 Dec 2026 08:03:56 +0530"
     },
     {
       "category": "Oil & Gas",
-      "title": "Hormuz tensions escalate as three vessels hit, Iran claims US drones downed",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/hormuz-tensions-escalate-as-three-vessels-hit-iran-claims-us-drones-downed/137032747",
-      "pub_date": "Fri, 25 Dec 2026 10:17:46 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "OMCs suffer over ₹74,000 crore in LPG under-recoveries as of November",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/omcs-suffer-over-74000-crore-in-lpg-under-recoveries-as-of-november/137010497",
-      "pub_date": "Thu, 24 Dec 2026 15:09:51 +0530"
+      "title": "Gujarat CM launches 'Gujarat City Gas Distribution Policy, 2026' on Good Governance Day",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/gujarat-cm-launches-gujarat-city-gas-distribution-policy-2026-on-good-governance-day/137052029",
+      "pub_date": "Sat, 26 Dec 2026 07:58:20 +0530"
     }
   ]
 }
