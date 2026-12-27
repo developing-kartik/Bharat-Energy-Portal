@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "27 Dec 2026, 07:22 AM IST",
+  "last_updated_ist": "27 Dec 2026, 02:02 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -181,27 +181,27 @@
     },
     {
       "category": "Renewable",
+      "title": "Andhra plans 18 solar power plants in Markapuram dist at ₹283.86 cr",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/andhra-plans-18-solar-power-plants-in-markapuram-dist-at-283-86-cr/137075861",
+      "pub_date": "Sun, 27 Dec 2026 11:25:00 +0530"
+    },
+    {
+      "category": "Renewable",
+      "title": "Tamil Nadu plans 44,260MW capacity boost as power deficit set to soar",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/tamil-nadu-plans-44260mw-capacity-boost-as-power-deficit-set-to-soar/137075911",
+      "pub_date": "Sun, 27 Dec 2026 11:24:07 +0530"
+    },
+    {
+      "category": "Renewable",
+      "title": "China plans controls for solar, battery output capacity in 2027",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/china-plans-controls-for-solar-battery-output-capacity-in-2027/137075781",
+      "pub_date": "Sun, 27 Dec 2026 11:12:49 +0530"
+    },
+    {
+      "category": "Renewable",
       "title": "India becomes world's third-largest renewable energy producer as capacity crosses 309 GW",
       "link": "https://energy.economictimes.indiatimes.com/news/renewable/india-becomes-worlds-third-largest-renewable-energy-producer-as-capacity-crosses-309-gw/137053739",
       "pub_date": "Sat, 26 Dec 2026 10:17:05 +0530"
-    },
-    {
-      "category": "Renewable",
-      "title": "Energy storage may be part of PM rooftop solar scheme if rolled out in second phase",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/energy-storage-may-be-part-of-pm-rooftop-solar-scheme-if-rolled-out-in-second-phase/137037016",
-      "pub_date": "Fri, 25 Dec 2026 15:04:03 +0530"
-    },
-    {
-      "category": "Renewable",
-      "title": "India records 'highest-ever' renewable energy capacity in November; solar leads growth",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/india-records-highest-ever-renewable-energy-capacity-in-november-solar-leads-growth/137035730",
-      "pub_date": "Fri, 25 Dec 2026 13:36:35 +0530"
-    },
-    {
-      "category": "Renewable",
-      "title": "India needs ₹2.5 lakh cr annual investment in renewables from 2027 to meet 500-GW target",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/india-needs-2-5-lakh-cr-annual-investment-in-renewables-from-2027-to-meet-500-gw-target/137034148",
-      "pub_date": "Fri, 25 Dec 2026 11:59:25 +0530"
     },
     {
       "category": "Coal",
@@ -229,6 +229,12 @@
     },
     {
       "category": "Oil & Gas",
+      "title": "India-UK trade deal implementation strengthens bilateral ties in 2026",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/india-uk-trade-deal-implementation-strengthens-bilateral-ties-in-2026/137075500",
+      "pub_date": "Sun, 27 Dec 2026 10:48:30 +0530"
+    },
+    {
+      "category": "Oil & Gas",
       "title": "India achieves 44% of FY27 offshore drilling target in first seven months",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/india-achieves-44-of-fy27-offshore-drilling-target-in-first-seven-months/137057053",
       "pub_date": "Sat, 26 Dec 2026 13:40:49 +0530"
@@ -244,12 +250,6 @@
       "title": "Indian OMCs face ₹1.4 lakh crore funding requirement in FY27 amid crude price volatility: CareEdge",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/indian-omcs-face-1-4-lakh-crore-funding-requirement-in-fy27-amid-crude-price-volatility-careedge/137054706",
       "pub_date": "Sat, 26 Dec 2026 11:21:37 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "Gujarat rolls out policy to provide ₹6,000 to Ujjwala households switching from LPG to PNG",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/gujarat-rolls-out-policy-to-provide-6000-to-ujjwala-households-switching-from-lpg-to-png/137053880",
-      "pub_date": "Sat, 26 Dec 2026 11:00:28 +0530"
     }
   ]
 }
