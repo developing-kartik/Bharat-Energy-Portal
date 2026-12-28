@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "28 Dec 2026, 05:27 AM IST",
+  "last_updated_ist": "28 Dec 2026, 11:29 AM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -157,6 +157,12 @@
   "latest_news": [
     {
       "category": "Power",
+      "title": "Tech firms turn to high seas to set up data centers",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/tech-firms-turn-to-high-seas-to-set-up-data-centers/137095147",
+      "pub_date": "Mon, 28 Dec 2026 08:06:00 +0530"
+    },
+    {
+      "category": "Power",
       "title": "Masayoshi Son’s $500 billion data centre bet tested by unit IPO pause",
       "link": "https://energy.economictimes.indiatimes.com/news/power/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/137053835",
       "pub_date": "Sat, 26 Dec 2026 10:23:11 +0530"
@@ -174,10 +180,16 @@
       "pub_date": "Sat, 26 Dec 2026 08:01:28 +0530"
     },
     {
-      "category": "Power",
-      "title": "Jakson Powergen files IPO papers with Sebi via confidential route",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/jakson-powergen-files-ipo-papers-with-sebi-via-confidential-route/137037161",
-      "pub_date": "Fri, 25 Dec 2026 15:07:27 +0530"
+      "category": "Renewable",
+      "title": "Govt begins phased assessment of 25 GW legacy wind projects",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/govt-begins-phased-assessment-of-25-gw-legacy-wind-projects/137095328",
+      "pub_date": "Mon, 28 Dec 2026 08:15:06 +0530"
+    },
+    {
+      "category": "Renewable",
+      "title": "Odisha consumer commission orders solar firms to pay ₹1.1 lakh over PM Surya Ghar delay",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/odisha-consumer-commission-orders-solar-firms-to-pay-1-1-lakh-over-pm-surya-ghar-delay/137095187",
+      "pub_date": "Mon, 28 Dec 2026 08:09:25 +0530"
     },
     {
       "category": "Renewable",
@@ -192,16 +204,16 @@
       "pub_date": "Sun, 27 Dec 2026 11:24:07 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "China plans controls for solar, battery output capacity in 2027",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/china-plans-controls-for-solar-battery-output-capacity-in-2027/137075781",
-      "pub_date": "Sun, 27 Dec 2026 11:12:49 +0530"
+      "category": "Coal",
+      "title": "Bengal mine blast: Rescue operations enter 15th day, 20 still feared trapped",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/bengal-mine-blast-rescue-operations-enter-15th-day-20-still-feared-trapped/137095371",
+      "pub_date": "Mon, 28 Dec 2026 08:19:43 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "India becomes world's third-largest renewable energy producer as capacity crosses 309 GW",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/india-becomes-worlds-third-largest-renewable-energy-producer-as-capacity-crosses-309-gw/137053739",
-      "pub_date": "Sat, 26 Dec 2026 10:17:05 +0530"
+      "category": "Coal",
+      "title": "India stepped up push for mineral security in 2026, auctioned 204 mineral blocks",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/india-stepped-up-push-for-mineral-security-in-2026-auctioned-204-mineral-blocks/137095287",
+      "pub_date": "Mon, 28 Dec 2026 08:13:03 +0530"
     },
     {
       "category": "Coal",
@@ -216,16 +228,10 @@
       "pub_date": "Fri, 25 Dec 2026 14:01:38 +0530"
     },
     {
-      "category": "Coal",
-      "title": "Tata Power's Mundra plant to run at full capacity till May 2027",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/tata-powers-mundra-plant-to-run-at-full-capacity-till-may-2027/137035672",
-      "pub_date": "Fri, 25 Dec 2026 13:30:28 +0530"
-    },
-    {
-      "category": "Coal",
-      "title": "Air quality 'very poor' as dense fog shrouds capital; pall to persist Friday morning, cautions IMD",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/air-quality-very-poor-as-dense-fog-shrouds-capital-pall-to-persist-friday-morning-cautions-imd/137032845",
-      "pub_date": "Fri, 25 Dec 2026 10:23:39 +0530"
+      "category": "Oil & Gas",
+      "title": "Oil falls as US push for direct talks with Iran reduces Middle East tensions",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions/137095104",
+      "pub_date": "Mon, 28 Dec 2026 08:03:56 +0530"
     },
     {
       "category": "Oil & Gas",
@@ -244,12 +250,6 @@
       "title": "Govt targets award of ₹3,619 crore offshore seismic survey contracts in January",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/govt-targets-award-of-3619-crore-offshore-seismic-survey-contracts-in-january/137056956",
       "pub_date": "Sat, 26 Dec 2026 13:35:19 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "Indian OMCs face ₹1.4 lakh crore funding requirement in FY27 amid crude price volatility: CareEdge",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/indian-omcs-face-1-4-lakh-crore-funding-requirement-in-fy27-amid-crude-price-volatility-careedge/137054706",
-      "pub_date": "Sat, 26 Dec 2026 11:21:37 +0530"
     }
   ]
 }
