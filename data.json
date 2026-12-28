@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "28 Dec 2026, 11:29 AM IST",
+  "last_updated_ist": "28 Dec 2026, 09:51 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -157,27 +157,33 @@
   "latest_news": [
     {
       "category": "Power",
-      "title": "Tech firms turn to high seas to set up data centers",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/tech-firms-turn-to-high-seas-to-set-up-data-centers/137095147",
-      "pub_date": "Mon, 28 Dec 2026 08:06:00 +0530"
+      "title": "Industrial production growth slips to 2.8% in Nov: Govt data",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/industrial-production-growth-slips-to-2-8-in-nov-govt-data/137107963",
+      "pub_date": "Mon, 28 Dec 2026 16:44:26 +0530"
     },
     {
       "category": "Power",
-      "title": "Masayoshi Son’s $500 billion data centre bet tested by unit IPO pause",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/137053835",
-      "pub_date": "Sat, 26 Dec 2026 10:23:11 +0530"
+      "title": "India's power demand exceeds projections in 3 of last 5 years: Govt",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/indias-power-demand-exceeds-projections-in-3-of-last-5-years-govt/137105357",
+      "pub_date": "Mon, 28 Dec 2026 15:12:49 +0530"
     },
     {
       "category": "Power",
-      "title": "Greaves Cotton targets ₹5,000 crore core revenue by 2030, eyes 16-18% annual growth",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/greaves-cotton-targets-5000-crore-core-revenue-by-2030-eyes-16-18-annual-growth/137052116",
-      "pub_date": "Sat, 26 Dec 2026 08:05:33 +0530"
+      "title": "Rajasthan to operationalise 1,000 MWh battery storage projects by April to meet peak power demand",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/rajasthan-to-operationalise-1000-mwh-battery-storage-projects-by-april-to-meet-peak-power-demand/137100936",
+      "pub_date": "Mon, 28 Dec 2026 12:58:20 +0530"
     },
     {
       "category": "Power",
-      "title": "Andhra discom, EESL explore 4 MW battery storage projects to strengthen power network",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/andhra-discom-eesl-explore-4-mw-battery-storage-projects-to-strengthen-power-network/137052068",
-      "pub_date": "Sat, 26 Dec 2026 08:01:28 +0530"
+      "title": "Power transformer brings hope of tap water to tribal hamlet in Thane district",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/power-transformer-brings-hope-of-tap-water-to-tribal-hamlet-in-thane-district/137100813",
+      "pub_date": "Mon, 28 Dec 2026 12:40:55 +0530"
+    },
+    {
+      "category": "Renewable",
+      "title": "Pace Digitek raises ₹250 crore through NCD issuance to fund Karnataka solar, battery storage project",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/pace-digitek-raises-250-crore-through-ncd-issuance-to-fund-karnataka-solar-battery-storage-project/137108733",
+      "pub_date": "Mon, 28 Dec 2026 17:16:17 +0530"
     },
     {
       "category": "Renewable",
@@ -198,10 +204,22 @@
       "pub_date": "Sun, 27 Dec 2026 11:25:00 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "Tamil Nadu plans 44,260MW capacity boost as power deficit set to soar",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/tamil-nadu-plans-44260mw-capacity-boost-as-power-deficit-set-to-soar/137075911",
-      "pub_date": "Sun, 27 Dec 2026 11:24:07 +0530"
+      "category": "Coal",
+      "title": "More US coking coal will not solve India’s steel energy security challenge",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/more-us-coking-coal-will-not-solve-indias-steel-energy-security-challenge/137100470",
+      "pub_date": "Mon, 28 Dec 2026 12:42:40 +0530"
+    },
+    {
+      "category": "Coal",
+      "title": "India-Argentina trade nears $7 billion in 2026 as ties deepen in lithium, energy and agriculture",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/india-argentina-trade-nears-7-billion-in-2026-as-ties-deepen-in-lithium-energy-and-agriculture/137098736",
+      "pub_date": "Mon, 28 Dec 2026 11:23:02 +0530"
+    },
+    {
+      "category": "Coal",
+      "title": "Meghalaya coal mine blast: 3 arrested in illegal rat-hole mining case",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/meghalaya-coal-mine-blast-3-arrested-in-illegal-rat-hole-mining-case/137098621",
+      "pub_date": "Mon, 28 Dec 2026 11:17:16 +0530"
     },
     {
       "category": "Coal",
@@ -210,46 +228,28 @@
       "pub_date": "Mon, 28 Dec 2026 08:19:43 +0530"
     },
     {
-      "category": "Coal",
-      "title": "India stepped up push for mineral security in 2026, auctioned 204 mineral blocks",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/india-stepped-up-push-for-mineral-security-in-2026-auctioned-204-mineral-blocks/137095287",
-      "pub_date": "Mon, 28 Dec 2026 08:13:03 +0530"
-    },
-    {
-      "category": "Coal",
-      "title": "Safety concerns shadow over 1,100-MT coal production target for 2027 after West Bengal mine blast",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/safety-concerns-shadow-over-1100-mt-coal-production-target-for-2027-after-west-bengal-mine-blast/137054512",
-      "pub_date": "Sat, 26 Dec 2026 11:11:59 +0530"
-    },
-    {
-      "category": "Coal",
-      "title": "Bengal mine blast: Families receive remains of 34 workers after DNA profiling",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/bengal-mine-blast-families-receive-remains-of-34-workers-after-dna-profiling/137036077",
-      "pub_date": "Fri, 25 Dec 2026 14:01:38 +0530"
+      "category": "Oil & Gas",
+      "title": "OMCs bore ₹5,323 crore burden to cap jet fuel price hikes during April-June: Govt",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/omcs-bore-5323-crore-burden-to-cap-jet-fuel-price-hikes-during-april-june-govt/137109661",
+      "pub_date": "Mon, 28 Dec 2026 17:35:26 +0530"
     },
     {
       "category": "Oil & Gas",
-      "title": "Oil falls as US push for direct talks with Iran reduces Middle East tensions",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions/137095104",
-      "pub_date": "Mon, 28 Dec 2026 08:03:56 +0530"
+      "title": "India’s energy conundrum: From crisis management to strategic resilience",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/indias-energy-conundrum-from-crisis-management-to-strategic-resilience/137108734",
+      "pub_date": "Mon, 28 Dec 2026 17:12:32 +0530"
     },
     {
       "category": "Oil & Gas",
-      "title": "India-UK trade deal implementation strengthens bilateral ties in 2026",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/india-uk-trade-deal-implementation-strengthens-bilateral-ties-in-2026/137075500",
-      "pub_date": "Sun, 27 Dec 2026 10:48:30 +0530"
+      "title": "Oil companies' LPG under-recovery rises for third straight month to ₹339 per cylinder in November: Govt",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-companies-lpg-under-recovery-rises-for-third-straight-month-to-339-per-cylinder-in-november-govt/137104638",
+      "pub_date": "Mon, 28 Dec 2026 14:54:13 +0530"
     },
     {
       "category": "Oil & Gas",
-      "title": "India achieves 44% of FY27 offshore drilling target in first seven months",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/india-achieves-44-of-fy27-offshore-drilling-target-in-first-seven-months/137057053",
-      "pub_date": "Sat, 26 Dec 2026 13:40:49 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "Govt targets award of ₹3,619 crore offshore seismic survey contracts in January",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/govt-targets-award-of-3619-crore-offshore-seismic-survey-contracts-in-january/137056956",
-      "pub_date": "Sat, 26 Dec 2026 13:35:19 +0530"
+      "title": "Russia to redirect LNG supplies away from Europe as EU ban looms",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/russia-to-redirect-lng-supplies-away-from-europe-as-eu-ban-looms/137104486",
+      "pub_date": "Mon, 28 Dec 2026 14:47:32 +0530"
     }
   ]
 }
