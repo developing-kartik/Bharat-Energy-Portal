@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "29 Dec 2026, 01:29 PM IST",
+  "last_updated_ist": "29 Dec 2026, 09:57 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -157,31 +157,37 @@
   "latest_news": [
     {
       "category": "Power",
-      "title": "Public EV chargers need 12-13% utilisation to turn profitable: Tata Power CEO",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/public-ev-chargers-need-12-13-utilisation-to-turn-profitable-tata-power-ceo/137130488",
-      "pub_date": "Tue, 29 Dec 2026 12:09:07 +0530"
+      "title": "Fujiyama Power Systems commissions 2 GWh of battery manufacturing capacity in Ratlam",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/fujiyama-power-systems-commissions-2-gwh-of-battery-manufacturing-capacity-in-ratlam/137139417",
+      "pub_date": "Tue, 29 Dec 2026 17:23:28 +0530"
     },
     {
       "category": "Power",
-      "title": "Public EV chargers need 12-13% utilisation to turn profitable: Tata Power CEO",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/public-ev-chargers-need-12-13-utilisation-to-turn-profitable-tata-power-ceo/137130299",
-      "pub_date": "Tue, 29 Dec 2026 12:01:03 +0530"
+      "title": "Madhya Pradesh discoms propose power tariff hikes of up to 9.76% to plug ₹4,304 crore gap",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/madhya-pradesh-discoms-propose-power-tariff-hikes-of-up-to-9-76-to-plug-4304-crore-gap/137136740",
+      "pub_date": "Tue, 29 Dec 2026 16:04:21 +0530"
     },
     {
       "category": "Power",
-      "title": "SPML Infra bags ₹532 crore Power Grid order for Gujarat substation",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/spml-infra-bags-532-crore-power-grid-order-for-gujarat-substation/137129443",
-      "pub_date": "Tue, 29 Dec 2026 11:33:48 +0530"
+      "title": "Jaipur power supply set to improve as Kukas substation capacity rises 50% to 300 MVA",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/jaipur-power-supply-set-to-improve-as-kukas-substation-capacity-rises-50-to-300-mva/137136415",
+      "pub_date": "Tue, 29 Dec 2026 15:52:46 +0530"
     },
     {
       "category": "Power",
-      "title": "Industrial production growth slips to 2.8% in Nov: Govt data",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/industrial-production-growth-slips-to-2-8-in-nov-govt-data/137107963",
-      "pub_date": "Mon, 28 Dec 2026 16:44:26 +0530"
+      "title": "India to account for one-fifth of APAC data centre capacity by 2029: ICRA",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/india-to-account-for-one-fifth-of-apac-data-centre-capacity-by-2029-icra/137132147",
+      "pub_date": "Tue, 29 Dec 2026 13:11:26 +0530"
     },
     {
       "category": "Renewable",
-      "title": "Godrej Energy Solutions targets to double order inflows to ₹5,000 cr in FY27",
+      "title": "India's energy security begins with resource security",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/indias-energy-security-begins-with-resource-security/137139848",
+      "pub_date": "Tue, 29 Dec 2026 17:45:17 +0530"
+    },
+    {
+      "category": "Renewable",
+      "title": "Godrej Enterprises bags ₹3,000 crore orders across power transmission, renewable energy projects",
       "link": "https://energy.economictimes.indiatimes.com/news/renewable/godrej-energy-solutions-targets-to-double-order-inflows-to-5000-cr-in-fy27/137131702",
       "pub_date": "Tue, 29 Dec 2026 12:51:19 +0530"
     },
@@ -198,10 +204,16 @@
       "pub_date": "Tue, 29 Dec 2026 07:51:59 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "Pace Digitek raises ₹250 crore through NCD issuance to fund Karnataka solar, battery storage project",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/pace-digitek-raises-250-crore-through-ncd-issuance-to-fund-karnataka-solar-battery-storage-project/137108733",
-      "pub_date": "Mon, 28 Dec 2026 17:16:17 +0530"
+      "category": "Coal",
+      "title": "India’s climate finance taxonomy must change how capital flows",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/indias-climate-finance-taxonomy-must-change-how-capital-flows/137135375",
+      "pub_date": "Tue, 29 Dec 2026 15:28:43 +0530"
+    },
+    {
+      "category": "Coal",
+      "title": "India advances rare earth magnet manufacturing push, 5 companies receive LoIs for 5,400-tonne capacity",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/india-advances-rare-earth-magnet-manufacturing-push-5-companies-receive-lois-for-5400-tonne-capacity/137134843",
+      "pub_date": "Tue, 29 Dec 2026 14:55:39 +0530"
     },
     {
       "category": "Coal",
@@ -216,40 +228,28 @@
       "pub_date": "Tue, 29 Dec 2026 11:20:52 +0530"
     },
     {
-      "category": "Coal",
-      "title": "More US coking coal will not solve India’s steel energy security challenge",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/more-us-coking-coal-will-not-solve-indias-steel-energy-security-challenge/137100470",
-      "pub_date": "Mon, 28 Dec 2026 12:42:40 +0530"
-    },
-    {
-      "category": "Coal",
-      "title": "India-Argentina trade nears $7 billion in 2026 as ties deepen in lithium, energy and agriculture",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/india-argentina-trade-nears-7-billion-in-2026-as-ties-deepen-in-lithium-energy-and-agriculture/137098736",
-      "pub_date": "Mon, 28 Dec 2026 11:23:02 +0530"
+      "category": "Oil & Gas",
+      "title": "‘Sell every fear-driven rally': PL Capital sees crude oil prices falling up to 30% in 2027",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/sell-every-fear-driven-rally-pl-capital-sees-crude-oil-prices-falling-up-to-30-in-2027/137141252",
+      "pub_date": "Tue, 29 Dec 2026 18:28:44 +0530"
     },
     {
       "category": "Oil & Gas",
-      "title": "Oil prices rise as Hormuz tanker attacks revive supply concern",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern/137129899",
-      "pub_date": "Tue, 29 Dec 2026 11:44:49 +0530"
+      "title": "Nearly 85% of India’s registered compressed biogas plants remain uncommissioned",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/nearly-85-of-indias-registered-cbg-plants-yet-to-be-commissioned/137136466",
+      "pub_date": "Tue, 29 Dec 2026 15:55:20 +0530"
     },
     {
       "category": "Oil & Gas",
-      "title": "OMCs bore ₹5,323 crore burden to cap jet fuel price hikes during April-June: Govt",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/omcs-bore-5323-crore-burden-to-cap-jet-fuel-price-hikes-during-april-june-govt/137109661",
-      "pub_date": "Mon, 28 Dec 2026 17:35:26 +0530"
+      "title": "Asian Energy Services begins integration of Oilmax Energy after merger takes effect",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/asian-energy-services-begins-integration-of-oilmax-energy-after-merger-takes-effect/137135857",
+      "pub_date": "Tue, 29 Dec 2026 15:34:44 +0530"
     },
     {
       "category": "Oil & Gas",
-      "title": "India’s energy conundrum: From crisis management to strategic resilience",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/indias-energy-conundrum-from-crisis-management-to-strategic-resilience/137108734",
-      "pub_date": "Mon, 28 Dec 2026 17:12:32 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "Oil companies' LPG under-recovery rises for third straight month to ₹339 per cylinder in November: Govt",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-companies-lpg-under-recovery-rises-for-third-straight-month-to-339-per-cylinder-in-november-govt/137104638",
-      "pub_date": "Mon, 28 Dec 2026 14:54:13 +0530"
+      "title": "West Asia conflict reshapes India's trade; exports to seven major regional markets fall 10%: Report",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/west-asia-conflict-reshapes-indias-trade-exports-to-seven-major-regional-markets-fall-10-report/137134617",
+      "pub_date": "Tue, 29 Dec 2026 14:48:42 +0530"
     }
   ]
 }
