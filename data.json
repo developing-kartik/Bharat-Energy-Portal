@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "29 Dec 2026, 06:15 AM IST",
+  "last_updated_ist": "29 Dec 2026, 01:29 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -157,27 +157,45 @@
   "latest_news": [
     {
       "category": "Power",
+      "title": "Public EV chargers need 12-13% utilisation to turn profitable: Tata Power CEO",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/public-ev-chargers-need-12-13-utilisation-to-turn-profitable-tata-power-ceo/137130488",
+      "pub_date": "Tue, 29 Dec 2026 12:09:07 +0530"
+    },
+    {
+      "category": "Power",
+      "title": "Public EV chargers need 12-13% utilisation to turn profitable: Tata Power CEO",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/public-ev-chargers-need-12-13-utilisation-to-turn-profitable-tata-power-ceo/137130299",
+      "pub_date": "Tue, 29 Dec 2026 12:01:03 +0530"
+    },
+    {
+      "category": "Power",
+      "title": "SPML Infra bags ₹532 crore Power Grid order for Gujarat substation",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/spml-infra-bags-532-crore-power-grid-order-for-gujarat-substation/137129443",
+      "pub_date": "Tue, 29 Dec 2026 11:33:48 +0530"
+    },
+    {
+      "category": "Power",
       "title": "Industrial production growth slips to 2.8% in Nov: Govt data",
       "link": "https://energy.economictimes.indiatimes.com/news/power/industrial-production-growth-slips-to-2-8-in-nov-govt-data/137107963",
       "pub_date": "Mon, 28 Dec 2026 16:44:26 +0530"
     },
     {
-      "category": "Power",
-      "title": "India's power demand exceeds projections in 3 of last 5 years: Govt",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/indias-power-demand-exceeds-projections-in-3-of-last-5-years-govt/137105357",
-      "pub_date": "Mon, 28 Dec 2026 15:12:49 +0530"
+      "category": "Renewable",
+      "title": "Godrej Energy Solutions targets to double order inflows to ₹5,000 cr in FY27",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/godrej-energy-solutions-targets-to-double-order-inflows-to-5000-cr-in-fy27/137131702",
+      "pub_date": "Tue, 29 Dec 2026 12:51:19 +0530"
     },
     {
-      "category": "Power",
-      "title": "Rajasthan to operationalise 1,000 MWh battery storage projects by April to meet peak power demand",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/rajasthan-to-operationalise-1000-mwh-battery-storage-projects-by-april-to-meet-peak-power-demand/137100936",
-      "pub_date": "Mon, 28 Dec 2026 12:58:20 +0530"
+      "category": "Renewable",
+      "title": "Chandigarh rooftop solar scheme releases ₹9.36 crore in subsidies and credits 3,787 consumers",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/chandigarh-rooftop-solar-scheme-releases-9-36-crore-in-subsidies-and-credits-3787-consumers/137125779",
+      "pub_date": "Tue, 29 Dec 2026 07:59:06 +0530"
     },
     {
-      "category": "Power",
-      "title": "Power transformer brings hope of tap water to tribal hamlet in Thane district",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/power-transformer-brings-hope-of-tap-water-to-tribal-hamlet-in-thane-district/137100813",
-      "pub_date": "Mon, 28 Dec 2026 12:40:55 +0530"
+      "category": "Renewable",
+      "title": "Power & Instrumentation (Gujarat) bags ₹225.11 cr order for 44 MW solar plants in Maharashtra",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/power-instrumentation-gujarat-bags-225-11-cr-order-for-44-mw-solar-plants-in-maharashtra/137125734",
+      "pub_date": "Tue, 29 Dec 2026 07:51:59 +0530"
     },
     {
       "category": "Renewable",
@@ -186,22 +204,16 @@
       "pub_date": "Mon, 28 Dec 2026 17:16:17 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "Govt begins phased assessment of 25 GW legacy wind projects",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/govt-begins-phased-assessment-of-25-gw-legacy-wind-projects/137095328",
-      "pub_date": "Mon, 28 Dec 2026 08:15:06 +0530"
+      "category": "Coal",
+      "title": "Bengal mine blast: Rescue operation enters 16th day, 20 still feared trapped",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/bengal-mine-blast-rescue-operation-enters-16th-day-20-still-feared-trapped/137130027",
+      "pub_date": "Tue, 29 Dec 2026 11:52:50 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "Odisha consumer commission orders solar firms to pay ₹1.1 lakh over PM Surya Ghar delay",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/odisha-consumer-commission-orders-solar-firms-to-pay-1-1-lakh-over-pm-surya-ghar-delay/137095187",
-      "pub_date": "Mon, 28 Dec 2026 08:09:25 +0530"
-    },
-    {
-      "category": "Renewable",
-      "title": "Andhra plans 18 solar power plants in Markapuram dist at ₹283.86 cr",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/andhra-plans-18-solar-power-plants-in-markapuram-dist-at-283-86-cr/137075861",
-      "pub_date": "Sun, 27 Dec 2026 11:25:00 +0530"
+      "category": "Coal",
+      "title": "Coal supply to thermal power plants hits record 2.778 million tonnes in single day",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/coal-supply-to-thermal-power-plants-hits-record-2-778-million-tonnes-in-single-day/137129136",
+      "pub_date": "Tue, 29 Dec 2026 11:20:52 +0530"
     },
     {
       "category": "Coal",
@@ -216,16 +228,10 @@
       "pub_date": "Mon, 28 Dec 2026 11:23:02 +0530"
     },
     {
-      "category": "Coal",
-      "title": "Meghalaya coal mine blast: 3 arrested in illegal rat-hole mining case",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/meghalaya-coal-mine-blast-3-arrested-in-illegal-rat-hole-mining-case/137098621",
-      "pub_date": "Mon, 28 Dec 2026 11:17:16 +0530"
-    },
-    {
-      "category": "Coal",
-      "title": "Bengal mine blast: Rescue operations enter 15th day, 20 still feared trapped",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/bengal-mine-blast-rescue-operations-enter-15th-day-20-still-feared-trapped/137095371",
-      "pub_date": "Mon, 28 Dec 2026 08:19:43 +0530"
+      "category": "Oil & Gas",
+      "title": "Oil prices rise as Hormuz tanker attacks revive supply concern",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern/137129899",
+      "pub_date": "Tue, 29 Dec 2026 11:44:49 +0530"
     },
     {
       "category": "Oil & Gas",
@@ -244,12 +250,6 @@
       "title": "Oil companies' LPG under-recovery rises for third straight month to ₹339 per cylinder in November: Govt",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-companies-lpg-under-recovery-rises-for-third-straight-month-to-339-per-cylinder-in-november-govt/137104638",
       "pub_date": "Mon, 28 Dec 2026 14:54:13 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "Russia to redirect LNG supplies away from Europe as EU ban looms",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/russia-to-redirect-lng-supplies-away-from-europe-as-eu-ban-looms/137104486",
-      "pub_date": "Mon, 28 Dec 2026 14:47:32 +0530"
     }
   ]
 }
