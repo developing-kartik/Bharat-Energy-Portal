@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "30 Dec 2026, 04:01 PM IST",
+  "last_updated_ist": "31 Dec 2026, 04:39 AM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -157,6 +157,18 @@
   "latest_news": [
     {
       "category": "Power",
+      "title": "BHEL bags Odisha power order; ₹10,000 crore project award to follow after initial phase completion",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/bhel-bags-odisha-power-order-10000-crore-project-award-to-follow-after-initial-phase-completion/137171630",
+      "pub_date": "Wed, 30 Dec 2026 18:29:36 +0530"
+    },
+    {
+      "category": "Power",
+      "title": "Eastman unveils lithium batteries for low-speed e2Ws at EV Expo",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/eastman-unveils-lithium-batteries-for-low-speed-e2ws-at-ev-expo/137166581",
+      "pub_date": "Wed, 30 Dec 2026 15:44:36 +0530"
+    },
+    {
+      "category": "Power",
       "title": "Vedanta targets $50 bn revenue, $20 bn profit in 2 yrs, sharpens focus on 10 businesses",
       "link": "https://energy.economictimes.indiatimes.com/news/power/vedanta-targets-50-bn-revenue-20-bn-profit-in-2-yrs-sharpens-focus-on-10-businesses/137162348",
       "pub_date": "Wed, 30 Dec 2026 12:58:00 +0530"
@@ -168,16 +180,10 @@
       "pub_date": "Wed, 30 Dec 2026 12:44:28 +0530"
     },
     {
-      "category": "Power",
-      "title": "Tata Power eyes over 3.8 GW of data centre opportunities in 2027",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/tata-power-eyes-over-3-8-gw-of-data-centre-opportunities-in-2027/137160741",
-      "pub_date": "Wed, 30 Dec 2026 11:55:18 +0530"
-    },
-    {
-      "category": "Power",
-      "title": "Fujiyama Power Systems commissions 2 GWh of battery manufacturing capacity in Ratlam",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/fujiyama-power-systems-commissions-2-gwh-of-battery-manufacturing-capacity-in-ratlam/137139417",
-      "pub_date": "Tue, 29 Dec 2026 17:23:28 +0530"
+      "category": "Renewable",
+      "title": "Waaree Renewable Tech board appoints M V Raghavan as additional director",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/waaree-renewable-tech-board-appoints-m-v-raghavan-as-additional-director/137170704",
+      "pub_date": "Wed, 30 Dec 2026 17:54:27 +0530"
     },
     {
       "category": "Renewable",
@@ -198,10 +204,10 @@
       "pub_date": "Tue, 29 Dec 2026 17:45:17 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "Godrej Energy Solutions targets to double order inflows to ₹5,000 cr in FY27",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/godrej-energy-solutions-targets-to-double-order-inflows-to-5000-cr-in-fy27/137131702",
-      "pub_date": "Tue, 29 Dec 2026 12:51:19 +0530"
+      "category": "Coal",
+      "title": "Govt approves 15 coal gasification projects under two schemes worth ₹46,000 crore",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/govt-approves-15-coal-gasification-projects-under-two-schemes-worth-46000-crore/137169958",
+      "pub_date": "Wed, 30 Dec 2026 17:32:35 +0530"
     },
     {
       "category": "Coal",
@@ -222,10 +228,10 @@
       "pub_date": "Wed, 30 Dec 2026 10:13:05 +0530"
     },
     {
-      "category": "Coal",
-      "title": "India’s climate finance taxonomy must change how capital flows",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/indias-climate-finance-taxonomy-must-change-how-capital-flows/137135375",
-      "pub_date": "Tue, 29 Dec 2026 15:28:43 +0530"
+      "category": "Oil & Gas",
+      "title": "Domestic natural gas consumption falls 11% YoY to 173 mmscmd in November: Equirus",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/domestic-natural-gas-consumption-falls-11-yoy-to-173-mmscmd-in-november-equirus/137168835",
+      "pub_date": "Wed, 30 Dec 2026 16:59:07 +0530"
     },
     {
       "category": "Oil & Gas",
@@ -244,12 +250,6 @@
       "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/137158312",
       "pub_date": "Wed, 30 Dec 2026 10:01:40 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "‘Sell every fear-driven rally': PL Capital sees crude oil prices falling up to 30% in 2027",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/sell-every-fear-driven-rally-pl-capital-sees-crude-oil-prices-falling-up-to-30-in-2027/137141252",
-      "pub_date": "Tue, 29 Dec 2026 18:28:44 +0530"
     }
   ]
 }
