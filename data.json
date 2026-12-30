@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "30 Dec 2026, 08:26 AM IST",
+  "last_updated_ist": "30 Dec 2026, 04:01 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -157,27 +157,39 @@
   "latest_news": [
     {
       "category": "Power",
+      "title": "Vedanta targets $50 bn revenue, $20 bn profit in 2 yrs, sharpens focus on 10 businesses",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/vedanta-targets-50-bn-revenue-20-bn-profit-in-2-yrs-sharpens-focus-on-10-businesses/137162348",
+      "pub_date": "Wed, 30 Dec 2026 12:58:00 +0530"
+    },
+    {
+      "category": "Power",
+      "title": "Govt should announce five-year extension of export incentive scheme RoDTEP: GTRI",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/govt-should-announce-five-year-extension-of-export-incentive-scheme-rodtep-gtri/137162072",
+      "pub_date": "Wed, 30 Dec 2026 12:44:28 +0530"
+    },
+    {
+      "category": "Power",
+      "title": "Tata Power eyes over 3.8 GW of data centre opportunities in 2027",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/tata-power-eyes-over-3-8-gw-of-data-centre-opportunities-in-2027/137160741",
+      "pub_date": "Wed, 30 Dec 2026 11:55:18 +0530"
+    },
+    {
+      "category": "Power",
       "title": "Fujiyama Power Systems commissions 2 GWh of battery manufacturing capacity in Ratlam",
       "link": "https://energy.economictimes.indiatimes.com/news/power/fujiyama-power-systems-commissions-2-gwh-of-battery-manufacturing-capacity-in-ratlam/137139417",
       "pub_date": "Tue, 29 Dec 2026 17:23:28 +0530"
     },
     {
-      "category": "Power",
-      "title": "Madhya Pradesh discoms propose power tariff hikes of up to 9.76% to plug ₹4,304 crore gap",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/madhya-pradesh-discoms-propose-power-tariff-hikes-of-up-to-9-76-to-plug-4304-crore-gap/137136740",
-      "pub_date": "Tue, 29 Dec 2026 16:04:21 +0530"
+      "category": "Renewable",
+      "title": "Saatvik Green gets MNRE nod for Odisha solar cell plant, targets 6 GW capacity by FY28",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/saatvik-green-gets-mnre-nod-for-odisha-solar-cell-plant-targets-6-gw-capacity-by-fy28/137163267",
+      "pub_date": "Wed, 30 Dec 2026 13:38:12 +0530"
     },
     {
-      "category": "Power",
-      "title": "Jaipur power supply set to improve as Kukas substation capacity rises 50% to 300 MVA",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/jaipur-power-supply-set-to-improve-as-kukas-substation-capacity-rises-50-to-300-mva/137136415",
-      "pub_date": "Tue, 29 Dec 2026 15:52:46 +0530"
-    },
-    {
-      "category": "Power",
-      "title": "India to account for one-fifth of APAC data centre capacity by 2029: ICRA",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/india-to-account-for-one-fifth-of-apac-data-centre-capacity-by-2029-icra/137132147",
-      "pub_date": "Tue, 29 Dec 2026 13:11:26 +0530"
+      "category": "Renewable",
+      "title": "Juniper Green Energy signs 25-year PPA with SJVN for 300 MW hybrid project",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/juniper-green-energy-signs-25-year-ppa-with-sjvn-for-300-mw-hybrid-project/137160224",
+      "pub_date": "Wed, 30 Dec 2026 11:33:42 +0530"
     },
     {
       "category": "Renewable",
@@ -192,16 +204,22 @@
       "pub_date": "Tue, 29 Dec 2026 12:51:19 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "Chandigarh rooftop solar scheme releases ₹9.36 crore in subsidies and credits 3,787 consumers",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/chandigarh-rooftop-solar-scheme-releases-9-36-crore-in-subsidies-and-credits-3787-consumers/137125779",
-      "pub_date": "Tue, 29 Dec 2026 07:59:06 +0530"
+      "category": "Coal",
+      "title": "Govt preparing guidelines for ₹2,814 cr scheme to promote critical mineral processing: Reddy",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/govt-preparing-guidelines-for-2814-cr-scheme-to-promote-critical-mineral-processing-reddy/137162103",
+      "pub_date": "Wed, 30 Dec 2026 12:45:25 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "Power & Instrumentation (Gujarat) bags ₹225.11 cr order for 44 MW solar plants in Maharashtra",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/power-instrumentation-gujarat-bags-225-11-cr-order-for-44-mw-solar-plants-in-maharashtra/137125734",
-      "pub_date": "Tue, 29 Dec 2026 07:51:59 +0530"
+      "category": "Coal",
+      "title": "Meghalaya mine blast: Search operation intensifies across coal mines in East Jaintia Hills",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/meghalaya-mine-blast-search-operation-intensifies-across-coal-mines-in-east-jaintia-hills/137158571",
+      "pub_date": "Wed, 30 Dec 2026 10:17:30 +0530"
+    },
+    {
+      "category": "Coal",
+      "title": "Dewatering efforts at Bengal mine blast site remain slow; more pumps being deployed",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/dewatering-efforts-at-bengal-mine-blast-site-remain-slow-more-pumps-being-deployed/137158518",
+      "pub_date": "Wed, 30 Dec 2026 10:13:05 +0530"
     },
     {
       "category": "Coal",
@@ -210,46 +228,28 @@
       "pub_date": "Tue, 29 Dec 2026 15:28:43 +0530"
     },
     {
-      "category": "Coal",
-      "title": "India advances rare earth magnet manufacturing push, 5 companies receive LoIs for 5,400-tonne capacity",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/india-advances-rare-earth-magnet-manufacturing-push-5-companies-receive-lois-for-5400-tonne-capacity/137134843",
-      "pub_date": "Tue, 29 Dec 2026 14:55:39 +0530"
+      "category": "Oil & Gas",
+      "title": "Indian state oil refiners shift bulk of dollar purchases back to open market: Report",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/indian-state-oil-refiners-shift-bulk-of-dollar-purchases-back-to-open-market-report/137158831",
+      "pub_date": "Wed, 30 Dec 2026 10:32:13 +0530"
     },
     {
-      "category": "Coal",
-      "title": "Bengal mine blast: Rescue operation enters 16th day, 20 still feared trapped",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/bengal-mine-blast-rescue-operation-enters-16th-day-20-still-feared-trapped/137130027",
-      "pub_date": "Tue, 29 Dec 2026 11:52:50 +0530"
+      "category": "Oil & Gas",
+      "title": "ONGC subsidiary approves up to $50,000 equity subscription in US arm, raises capital commitment",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/ongc-subsidiary-approves-up-to-50000-equity-subscription-in-us-arm-raises-capital-commitment/137158466",
+      "pub_date": "Wed, 30 Dec 2026 10:12:28 +0530"
     },
     {
-      "category": "Coal",
-      "title": "Coal supply to thermal power plants hits record 2.778 million tonnes in single day",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/coal-supply-to-thermal-power-plants-hits-record-2-778-million-tonnes-in-single-day/137129136",
-      "pub_date": "Tue, 29 Dec 2026 11:20:52 +0530"
+      "category": "Oil & Gas",
+      "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/137158312",
+      "pub_date": "Wed, 30 Dec 2026 10:01:40 +0530"
     },
     {
       "category": "Oil & Gas",
       "title": "‘Sell every fear-driven rally': PL Capital sees crude oil prices falling up to 30% in 2027",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/sell-every-fear-driven-rally-pl-capital-sees-crude-oil-prices-falling-up-to-30-in-2027/137141252",
       "pub_date": "Tue, 29 Dec 2026 18:28:44 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "Nearly 85% of India’s registered compressed biogas plants remain uncommissioned",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/nearly-85-of-indias-registered-cbg-plants-yet-to-be-commissioned/137136466",
-      "pub_date": "Tue, 29 Dec 2026 15:55:20 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "Asian Energy Services begins integration of Oilmax Energy after merger takes effect",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/asian-energy-services-begins-integration-of-oilmax-energy-after-merger-takes-effect/137135857",
-      "pub_date": "Tue, 29 Dec 2026 15:34:44 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "West Asia conflict reshapes India's trade; exports to seven major regional markets fall 10%: Report",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/west-asia-conflict-reshapes-indias-trade-exports-to-seven-major-regional-markets-fall-10-report/137134617",
-      "pub_date": "Tue, 29 Dec 2026 14:48:42 +0530"
     }
   ]
 }
