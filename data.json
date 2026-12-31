@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "31 Dec 2026, 09:24 AM IST",
+  "last_updated_ist": "31 Dec 2026, 05:33 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -157,27 +157,39 @@
   "latest_news": [
     {
       "category": "Power",
-      "title": "BHEL bags Odisha power order; ₹10,000 crore project award to follow after initial phase completion",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/bhel-bags-odisha-power-order-10000-crore-project-award-to-follow-after-initial-phase-completion/137171630",
-      "pub_date": "Wed, 30 Dec 2026 18:29:36 +0530"
+      "title": "Transrail Lighting secures ₹674 crore orders across T&D, solar and railways",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/transrail-lighting-secures-674-crore-orders-across-td-solar-and-railways/137197090",
+      "pub_date": "Thu, 31 Dec 2026 16:18:42 +0530"
     },
     {
       "category": "Power",
-      "title": "Eastman unveils lithium batteries for low-speed e2Ws at EV Expo",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/eastman-unveils-lithium-batteries-for-low-speed-e2ws-at-ev-expo/137166581",
-      "pub_date": "Wed, 30 Dec 2026 15:44:36 +0530"
+      "title": "Rajesh Power signs ₹3,436 crore MoU with Gujarat govt for power infra projects",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/rajesh-power-signs-3436-crore-mou-with-gujarat-govt-for-power-infra-projects/137194230",
+      "pub_date": "Thu, 31 Dec 2026 14:26:48 +0530"
     },
     {
       "category": "Power",
-      "title": "Vedanta targets $50 bn revenue, $20 bn profit in 2 yrs, sharpens focus on 10 businesses",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/vedanta-targets-50-bn-revenue-20-bn-profit-in-2-yrs-sharpens-focus-on-10-businesses/137162348",
-      "pub_date": "Wed, 30 Dec 2026 12:58:00 +0530"
+      "title": "Refex Industries bags ₹243 cr ash management contract, secures six more orders worth ₹665 cr",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/refex-industries-bags-243-cr-ash-management-contract-secures-six-more-orders-worth-665-cr/137193849",
+      "pub_date": "Thu, 31 Dec 2026 14:08:47 +0530"
     },
     {
       "category": "Power",
-      "title": "Govt should announce five-year extension of export incentive scheme RoDTEP: GTRI",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/govt-should-announce-five-year-extension-of-export-incentive-scheme-rodtep-gtri/137162072",
-      "pub_date": "Wed, 30 Dec 2026 12:44:28 +0530"
+      "title": "ONGC explores sale/lease of 51-MW Hazira gas power plant",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/ongc-explores-sale/lease-of-51-mw-hazira-gas-power-plant/137192008",
+      "pub_date": "Thu, 31 Dec 2026 12:50:18 +0530"
+    },
+    {
+      "category": "Renewable",
+      "title": "NTPC Green Energy's installed capacity rises to 11,452.64 MW",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/ntpc-green-energys-installed-capacity-rises-to-11452-64-mw/137193701",
+      "pub_date": "Thu, 31 Dec 2026 14:04:59 +0530"
+    },
+    {
+      "category": "Renewable",
+      "title": "Adani Wind secures ALMM listing for new 5 MW turbine",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/adani-wind-secures-almm-listing-for-new-5-mw-turbine/137191235",
+      "pub_date": "Thu, 31 Dec 2026 12:20:20 +0530"
     },
     {
       "category": "Renewable",
@@ -192,16 +204,16 @@
       "pub_date": "Wed, 30 Dec 2026 13:38:12 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "Juniper Green Energy signs 25-year PPA with SJVN for 300 MW hybrid project",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/juniper-green-energy-signs-25-year-ppa-with-sjvn-for-300-mw-hybrid-project/137160224",
-      "pub_date": "Wed, 30 Dec 2026 11:33:42 +0530"
+      "category": "Coal",
+      "title": "India begins lithium drilling in Argentina to secure critical mineral supplies: Govt",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/india-begins-lithium-drilling-in-argentina-to-secure-critical-mineral-supplies-govt/137188503",
+      "pub_date": "Thu, 31 Dec 2026 10:24:51 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "India's energy security begins with resource security",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/indias-energy-security-begins-with-resource-security/137139848",
-      "pub_date": "Tue, 29 Dec 2026 17:45:17 +0530"
+      "category": "Coal",
+      "title": "Chinakuri blast: Rescuers struggle to progress on last day of 2026 amid headwinds",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/chinakuri-blast-rescuers-struggle-to-progress-on-last-day-of-2026-amid-headwinds/137187772",
+      "pub_date": "Thu, 31 Dec 2026 09:43:11 +0530"
     },
     {
       "category": "Coal",
@@ -216,40 +228,28 @@
       "pub_date": "Wed, 30 Dec 2026 12:45:25 +0530"
     },
     {
-      "category": "Coal",
-      "title": "Meghalaya mine blast: Search operation intensifies across coal mines in East Jaintia Hills",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/meghalaya-mine-blast-search-operation-intensifies-across-coal-mines-in-east-jaintia-hills/137158571",
-      "pub_date": "Wed, 30 Dec 2026 10:17:30 +0530"
+      "category": "Oil & Gas",
+      "title": "Mahanagar Gas signs JV pact for compressed biogas plant in Mumbai",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/mahanagar-gas-signs-jv-pact-for-compressed-biogas-plant-in-mumbai/137196421",
+      "pub_date": "Thu, 31 Dec 2026 15:59:45 +0530"
     },
     {
-      "category": "Coal",
-      "title": "Dewatering efforts at Bengal mine blast site remain slow; more pumps being deployed",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/dewatering-efforts-at-bengal-mine-blast-site-remain-slow-more-pumps-being-deployed/137158518",
-      "pub_date": "Wed, 30 Dec 2026 10:13:05 +0530"
+      "category": "Oil & Gas",
+      "title": "India's gas demand may recover gradually as Qatar supplies return, LNG prices ease: Report",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/indias-gas-demand-may-recover-gradually-as-qatar-supplies-return-lng-prices-ease-report/137191010",
+      "pub_date": "Thu, 31 Dec 2026 12:14:03 +0530"
+    },
+    {
+      "category": "Oil & Gas",
+      "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating/137188455",
+      "pub_date": "Thu, 31 Dec 2026 10:23:15 +0530"
     },
     {
       "category": "Oil & Gas",
       "title": "Domestic natural gas consumption falls 11% YoY to 173 mmscmd in November: Equirus",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/domestic-natural-gas-consumption-falls-11-yoy-to-173-mmscmd-in-november-equirus/137168835",
       "pub_date": "Wed, 30 Dec 2026 16:59:07 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "Indian state oil refiners shift bulk of dollar purchases back to open market: Report",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/indian-state-oil-refiners-shift-bulk-of-dollar-purchases-back-to-open-market-report/137158831",
-      "pub_date": "Wed, 30 Dec 2026 10:32:13 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "ONGC subsidiary approves up to $50,000 equity subscription in US arm, raises capital commitment",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/ongc-subsidiary-approves-up-to-50000-equity-subscription-in-us-arm-raises-capital-commitment/137158466",
-      "pub_date": "Wed, 30 Dec 2026 10:12:28 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/137158312",
-      "pub_date": "Wed, 30 Dec 2026 10:01:40 +0530"
     }
   ]
 }
