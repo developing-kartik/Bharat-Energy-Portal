@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "01 Jan 2027, 06:48 AM IST",
+  "last_updated_ist": "01 Jan 2027, 02:20 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -157,6 +157,18 @@
   "latest_news": [
     {
       "category": "Power",
+      "title": "Bajel Projects wins transmission line project worth over ₹350 crore from POWERGRID",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/bajel-projects-wins-transmission-line-project-worth-over-350-crore-from-powergrid/137216509",
+      "pub_date": "Fri, 01 Jan 2027 11:00:05 +0530"
+    },
+    {
+      "category": "Power",
+      "title": "Kalpataru Projects bags ₹1,837 crore in orders across power T&D, buildings and factories",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/kalpataru-projects-bags-1837-crore-in-orders-across-power-td-buildings-and-factories/137216346",
+      "pub_date": "Fri, 01 Jan 2027 10:48:23 +0530"
+    },
+    {
+      "category": "Power",
       "title": "Transrail Lighting secures ₹674 crore orders across T&D, solar and railways",
       "link": "https://energy.economictimes.indiatimes.com/news/power/transrail-lighting-secures-674-crore-orders-across-td-solar-and-railways/137197090",
       "pub_date": "Thu, 31 Dec 2026 16:18:42 +0530"
@@ -168,16 +180,10 @@
       "pub_date": "Thu, 31 Dec 2026 14:26:48 +0530"
     },
     {
-      "category": "Power",
-      "title": "Refex Industries bags ₹243 cr ash management contract, secures six more orders worth ₹665 cr",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/refex-industries-bags-243-cr-ash-management-contract-secures-six-more-orders-worth-665-cr/137193849",
-      "pub_date": "Thu, 31 Dec 2026 14:08:47 +0530"
-    },
-    {
-      "category": "Power",
-      "title": "ONGC explores sale/lease of 51-MW Hazira gas power plant",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/ongc-explores-sale/lease-of-51-mw-hazira-gas-power-plant/137192008",
-      "pub_date": "Thu, 31 Dec 2026 12:50:18 +0530"
+      "category": "Renewable",
+      "title": "Adani Green, TotalEnergies sign pact for ₹1,550 crore investment",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/adani-green-totalenergies-sign-pact-for-1550-crore-investment/137218524",
+      "pub_date": "Fri, 01 Jan 2027 12:47:20 +0530"
     },
     {
       "category": "Renewable",
@@ -198,10 +204,16 @@
       "pub_date": "Wed, 30 Dec 2026 17:54:27 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "Saatvik Green gets MNRE nod for Odisha solar cell plant, targets 6 GW capacity by FY28",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/saatvik-green-gets-mnre-nod-for-odisha-solar-cell-plant-targets-6-gw-capacity-by-fy28/137163267",
-      "pub_date": "Wed, 30 Dec 2026 13:38:12 +0530"
+      "category": "Coal",
+      "title": "Bengal mine blast: Dewatering exercise resumes after halt over methane gas build-up",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/bengal-mine-blast-dewatering-exercise-resumes-after-halt-over-methane-gas-build-up/137217860",
+      "pub_date": "Fri, 01 Jan 2027 12:13:12 +0530"
+    },
+    {
+      "category": "Coal",
+      "title": "West Bengal mine blast: Rescue efforts hit fresh hurdle as dewatering exercise halted",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/wb-mine-blast-rescue-efforts-hit-fresh-hurdle-as-dewatering-exercise-halted/137216422",
+      "pub_date": "Fri, 01 Jan 2027 10:52:35 +0530"
     },
     {
       "category": "Coal",
@@ -216,40 +228,28 @@
       "pub_date": "Thu, 31 Dec 2026 09:43:11 +0530"
     },
     {
-      "category": "Coal",
-      "title": "Govt approves 15 coal gasification projects under two schemes worth ₹46,000 crore",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/govt-approves-15-coal-gasification-projects-under-two-schemes-worth-46000-crore/137169958",
-      "pub_date": "Wed, 30 Dec 2026 17:32:35 +0530"
-    },
-    {
-      "category": "Coal",
-      "title": "Govt preparing guidelines for ₹2,814 cr scheme to promote critical mineral processing: Reddy",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/govt-preparing-guidelines-for-2814-cr-scheme-to-promote-critical-mineral-processing-reddy/137162103",
-      "pub_date": "Wed, 30 Dec 2026 12:45:25 +0530"
+      "category": "Oil & Gas",
+      "title": "Aviation turbine fuel prices cut for second straight month; LPG rates unchanged",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/aviation-turbine-fuel-prices-cut-for-second-straight-month-lpg-rates-unchanged/137217458",
+      "pub_date": "Fri, 01 Jan 2027 11:49:13 +0530"
     },
     {
       "category": "Oil & Gas",
-      "title": "Mahanagar Gas signs JV pact for compressed biogas plant in Mumbai",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/mahanagar-gas-signs-jv-pact-for-compressed-biogas-plant-in-mumbai/137196421",
-      "pub_date": "Thu, 31 Dec 2026 15:59:45 +0530"
+      "title": "Crude oil prices retreat from highs, India's fuel price relief hinges on 2027 outlook",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/crude-oil-prices-retreat-from-highs-indias-fuel-price-relief-hinges-on-2027-outlook/137216774",
+      "pub_date": "Fri, 01 Jan 2027 11:14:46 +0530"
     },
     {
       "category": "Oil & Gas",
-      "title": "India's gas demand may recover gradually as Qatar supplies return, LNG prices ease: Report",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/indias-gas-demand-may-recover-gradually-as-qatar-supplies-return-lng-prices-ease-report/137191010",
-      "pub_date": "Thu, 31 Dec 2026 12:14:03 +0530"
+      "title": "Petronet LNG extends force majeure notices to GAIL, IOCL and BPCL amid Qatar supply disruptions",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/petronet-lng-extends-force-majeure-notices-to-gail-iocl-and-bpcl-amid-qatar-supply-disruptions/137216622",
+      "pub_date": "Fri, 01 Jan 2027 11:07:47 +0530"
     },
     {
       "category": "Oil & Gas",
-      "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating/137188455",
-      "pub_date": "Thu, 31 Dec 2026 10:23:15 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "Domestic natural gas consumption falls 11% YoY to 173 mmscmd in November: Equirus",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/domestic-natural-gas-consumption-falls-11-yoy-to-173-mmscmd-in-november-equirus/137168835",
-      "pub_date": "Wed, 30 Dec 2026 16:59:07 +0530"
+      "title": "Rupee poised for muted kickoff to 2027, 94 support tipped to draw RBI defence",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/rupee-poised-for-muted-kickoff-to-2027-94-support-tipped-to-draw-rbi-defence/137216586",
+      "pub_date": "Fri, 01 Jan 2027 11:03:34 +0530"
     }
   ]
 }
