@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "01 Jan 2027, 02:20 PM IST",
+  "last_updated_ist": "01 Jan 2027, 10:44 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -157,6 +157,18 @@
   "latest_news": [
     {
       "category": "Power",
+      "title": "India's power consumption rises 7.4% to 147.20 billion units in December",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/indias-power-consumption-rises-7-4-to-147-20-billion-units-in-december/137223220",
+      "pub_date": "Fri, 01 Jan 2027 16:59:47 +0530"
+    },
+    {
+      "category": "Power",
+      "title": "Adani Group outlines five generational bets across AI, energy and manufacturing",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/adani-group-outlines-five-generational-bets-across-ai-energy-and-manufacturing/137221430",
+      "pub_date": "Fri, 01 Jan 2027 15:36:19 +0530"
+    },
+    {
+      "category": "Power",
       "title": "Bajel Projects wins transmission line project worth over ₹350 crore from POWERGRID",
       "link": "https://energy.economictimes.indiatimes.com/news/power/bajel-projects-wins-transmission-line-project-worth-over-350-crore-from-powergrid/137216509",
       "pub_date": "Fri, 01 Jan 2027 11:00:05 +0530"
@@ -168,16 +180,10 @@
       "pub_date": "Fri, 01 Jan 2027 10:48:23 +0530"
     },
     {
-      "category": "Power",
-      "title": "Transrail Lighting secures ₹674 crore orders across T&D, solar and railways",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/transrail-lighting-secures-674-crore-orders-across-td-solar-and-railways/137197090",
-      "pub_date": "Thu, 31 Dec 2026 16:18:42 +0530"
-    },
-    {
-      "category": "Power",
-      "title": "Rajesh Power signs ₹3,436 crore MoU with Gujarat govt for power infra projects",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/rajesh-power-signs-3436-crore-mou-with-gujarat-govt-for-power-infra-projects/137194230",
-      "pub_date": "Thu, 31 Dec 2026 14:26:48 +0530"
+      "category": "Renewable",
+      "title": "Coal India incorporates subsidiary for renewable projects in Uttar Pradesh",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/coal-india-incorporates-subsidiary-for-renewable-projects-in-uttar-pradesh/137222082",
+      "pub_date": "Fri, 01 Jan 2027 16:15:01 +0530"
     },
     {
       "category": "Renewable",
@@ -198,10 +204,10 @@
       "pub_date": "Thu, 31 Dec 2026 12:20:20 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "Waaree Renewable Tech board appoints M V Raghavan as additional director",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/waaree-renewable-tech-board-appoints-m-v-raghavan-as-additional-director/137170704",
-      "pub_date": "Wed, 30 Dec 2026 17:54:27 +0530"
+      "category": "Coal",
+      "title": "Coal India's production rises 8.6% in December; offtake jumps 16.1%",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/coal-indias-production-rises-8-6-in-december-offtake-jumps-16-1/137219799",
+      "pub_date": "Fri, 01 Jan 2027 14:05:23 +0530"
     },
     {
       "category": "Coal",
@@ -222,10 +228,16 @@
       "pub_date": "Thu, 31 Dec 2026 10:24:51 +0530"
     },
     {
-      "category": "Coal",
-      "title": "Chinakuri blast: Rescuers struggle to progress on last day of 2026 amid headwinds",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/chinakuri-blast-rescuers-struggle-to-progress-on-last-day-of-2026-amid-headwinds/137187772",
-      "pub_date": "Thu, 31 Dec 2026 09:43:11 +0530"
+      "category": "Oil & Gas",
+      "title": "Rupee closes first trading session of 2027 down 10 paise at 93.56/USD on crude surge, geopolitical tensions",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/rupee-closes-first-trading-session-of-2027-down-10-paise-at-93-56/usd-on-crude-surge-geopolitical-tensions/137224004",
+      "pub_date": "Fri, 01 Jan 2027 17:36:11 +0530"
+    },
+    {
+      "category": "Oil & Gas",
+      "title": "If Brent crude avg $90/barrel in FY27, India's current account deficit may widen to 1.3% of GDP: Report",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/if-brent-crude-avg-90/barrel-in-fy27-indias-current-account-deficit-may-widen-to-1-3-of-gdp-report/137220938",
+      "pub_date": "Fri, 01 Jan 2027 15:06:59 +0530"
     },
     {
       "category": "Oil & Gas",
@@ -238,18 +250,6 @@
       "title": "Crude oil prices retreat from highs, India's fuel price relief hinges on 2027 outlook",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/crude-oil-prices-retreat-from-highs-indias-fuel-price-relief-hinges-on-2027-outlook/137216774",
       "pub_date": "Fri, 01 Jan 2027 11:14:46 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "Petronet LNG extends force majeure notices to GAIL, IOCL and BPCL amid Qatar supply disruptions",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/petronet-lng-extends-force-majeure-notices-to-gail-iocl-and-bpcl-amid-qatar-supply-disruptions/137216622",
-      "pub_date": "Fri, 01 Jan 2027 11:07:47 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "Rupee poised for muted kickoff to 2027, 94 support tipped to draw RBI defence",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/rupee-poised-for-muted-kickoff-to-2027-94-support-tipped-to-draw-rbi-defence/137216586",
-      "pub_date": "Fri, 01 Jan 2027 11:03:34 +0530"
     }
   ]
 }
