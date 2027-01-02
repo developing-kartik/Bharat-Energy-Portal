@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "02 Jan 2027, 08:44 AM IST",
+  "last_updated_ist": "02 Jan 2027, 04:06 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -157,6 +157,12 @@
   "latest_news": [
     {
       "category": "Power",
+      "title": "Power availability, grid infrastructure emerge as major constraints on global AI expansion: Goldman Sachs",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/power-availability-grid-infrastructure-emerge-as-major-constraints-on-global-ai-expansion-goldman-sachs/137243667",
+      "pub_date": "Sat, 02 Jan 2027 14:19:02 +0530"
+    },
+    {
+      "category": "Power",
       "title": "India's power consumption rises 7.4% to 147.20 billion units in December",
       "link": "https://energy.economictimes.indiatimes.com/news/power/indias-power-consumption-rises-7-4-to-147-20-billion-units-in-december/137223220",
       "pub_date": "Fri, 01 Jan 2027 16:59:47 +0530"
@@ -174,34 +180,34 @@
       "pub_date": "Fri, 01 Jan 2027 11:00:05 +0530"
     },
     {
-      "category": "Power",
-      "title": "Kalpataru Projects bags ₹1,837 crore in orders across power T&D, buildings and factories",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/kalpataru-projects-bags-1837-crore-in-orders-across-power-td-buildings-and-factories/137216346",
-      "pub_date": "Fri, 01 Jan 2027 10:48:23 +0530"
+      "category": "Renewable",
+      "title": "Tripura signs 10 MW solar power purchase deal for project in South Tripura's Belonia area",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/tripura-signs-10-mw-solar-power-purchase-deal-for-project-in-south-tripuras-belonia-area/137245148",
+      "pub_date": "Sat, 02 Jan 2027 15:26:11 +0530"
     },
     {
       "category": "Renewable",
-      "title": "Sunsure Energy to supply 130 MW hybrid renewable power to SJVN",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/sunsure-energy-to-supply-130-mw-hybrid-renewable-power-to-sjvn/137237314",
-      "pub_date": "Sat, 02 Jan 2027 07:37:05 +0530"
+      "title": "Uttar Pradesh offers rooftop solar systems to 2 lakh homes for as little as ₹5,000 per kW",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/uttar-pradesh-offers-rooftop-solar-systems-to-2-lakh-homes-for-as-little-as-5000-per-kw/137245022",
+      "pub_date": "Sat, 02 Jan 2027 15:23:00 +0530"
     },
     {
       "category": "Renewable",
-      "title": "Coal India incorporates subsidiary for renewable projects in Uttar Pradesh",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/coal-india-incorporates-subsidiary-for-renewable-projects-in-uttar-pradesh/137222082",
-      "pub_date": "Fri, 01 Jan 2027 16:15:01 +0530"
+      "title": "Renewables to account for over half of India's 835-845 GW power capacity by FY2031: Report",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/renewables-to-account-for-over-half-of-indias-835-845-gw-power-capacity-by-fy2031-report/137242060",
+      "pub_date": "Sat, 02 Jan 2027 12:45:04 +0530"
     },
     {
       "category": "Renewable",
-      "title": "Adani Green, TotalEnergies sign pact for ₹1,550 crore investment",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/adani-green-totalenergies-sign-pact-for-1550-crore-investment/137218524",
-      "pub_date": "Fri, 01 Jan 2027 12:47:20 +0530"
+      "title": "Jammu: Baglihar hydroelectric project declared prohibited zone",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/jammu-baglihar-hydroelectric-project-declared-prohibited-zone/137239438",
+      "pub_date": "Sat, 02 Jan 2027 10:17:52 +0530"
     },
     {
-      "category": "Renewable",
-      "title": "NTPC Green Energy's installed capacity rises to 11,452.64 MW",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/ntpc-green-energys-installed-capacity-rises-to-11452-64-mw/137193701",
-      "pub_date": "Thu, 31 Dec 2026 14:04:59 +0530"
+      "category": "Coal",
+      "title": "Coal India Q3FY27 production rises 46% QoQ to 220.9 mt, offtake up 17%: Emkay Research",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/coal-india-q3fy27-production-rises-46-qoq-to-220-9-mt-offtake-up-17-emkay-research/137240153",
+      "pub_date": "Sat, 02 Jan 2027 11:03:04 +0530"
     },
     {
       "category": "Coal",
@@ -222,10 +228,16 @@
       "pub_date": "Fri, 01 Jan 2027 10:52:35 +0530"
     },
     {
-      "category": "Coal",
-      "title": "India begins lithium drilling in Argentina to secure critical mineral supplies: Govt",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/india-begins-lithium-drilling-in-argentina-to-secure-critical-mineral-supplies-govt/137188503",
-      "pub_date": "Thu, 31 Dec 2026 10:24:51 +0530"
+      "category": "Oil & Gas",
+      "title": "Experts say Oil prices set to rise after renewed Iran strikes as global buffers wear thin",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/experts-say-oil-prices-set-to-rise-after-renewed-iran-strikes-as-global-buffers-wear-thin/137241974",
+      "pub_date": "Sat, 02 Jan 2027 12:42:23 +0530"
+    },
+    {
+      "category": "Oil & Gas",
+      "title": "Iran bans oil tanker loading at Persian Gulf terminals, threatens strikes",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/iran-bans-oil-tanker-loading-at-persian-gulf-terminals-threatens-strikes/137241754",
+      "pub_date": "Sat, 02 Jan 2027 12:28:50 +0530"
     },
     {
       "category": "Oil & Gas",
@@ -238,18 +250,6 @@
       "title": "Rupee closes first trading session of 2027 down 10 paise at 93.56/USD on crude surge, geopolitical tensions",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/rupee-closes-first-trading-session-of-2027-down-10-paise-at-93-56/usd-on-crude-surge-geopolitical-tensions/137224004",
       "pub_date": "Fri, 01 Jan 2027 17:36:11 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "If Brent crude avg $90/barrel in FY27, India's current account deficit may widen to 1.3% of GDP: Report",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/if-brent-crude-avg-90/barrel-in-fy27-indias-current-account-deficit-may-widen-to-1-3-of-gdp-report/137220938",
-      "pub_date": "Fri, 01 Jan 2027 15:06:59 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "Aviation turbine fuel prices cut for second straight month; LPG rates unchanged",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/aviation-turbine-fuel-prices-cut-for-second-straight-month-lpg-rates-unchanged/137217458",
-      "pub_date": "Fri, 01 Jan 2027 11:49:13 +0530"
     }
   ]
 }
