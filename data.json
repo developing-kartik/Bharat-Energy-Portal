@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "02 Jan 2027, 04:06 PM IST",
+  "last_updated_ist": "02 Jan 2027, 10:37 PM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -157,6 +157,12 @@
   "latest_news": [
     {
       "category": "Power",
+      "title": "KSEB enables digital bill payments at cash counters across Kerala using UPI, credit and debit cards",
+      "link": "https://energy.economictimes.indiatimes.com/news/power/kseb-enables-digital-bill-payments-at-cash-counters-across-kerala-using-upi-credit-and-debit-cards/137245278",
+      "pub_date": "Sat, 02 Jan 2027 15:59:00 +0530"
+    },
+    {
+      "category": "Power",
       "title": "Power availability, grid infrastructure emerge as major constraints on global AI expansion: Goldman Sachs",
       "link": "https://energy.economictimes.indiatimes.com/news/power/power-availability-grid-infrastructure-emerge-as-major-constraints-on-global-ai-expansion-goldman-sachs/137243667",
       "pub_date": "Sat, 02 Jan 2027 14:19:02 +0530"
@@ -172,12 +178,6 @@
       "title": "Adani Group outlines five generational bets across AI, energy and manufacturing",
       "link": "https://energy.economictimes.indiatimes.com/news/power/adani-group-outlines-five-generational-bets-across-ai-energy-and-manufacturing/137221430",
       "pub_date": "Fri, 01 Jan 2027 15:36:19 +0530"
-    },
-    {
-      "category": "Power",
-      "title": "Bajel Projects wins transmission line project worth over ₹350 crore from POWERGRID",
-      "link": "https://energy.economictimes.indiatimes.com/news/power/bajel-projects-wins-transmission-line-project-worth-over-350-crore-from-powergrid/137216509",
-      "pub_date": "Fri, 01 Jan 2027 11:00:05 +0530"
     },
     {
       "category": "Renewable",
@@ -205,6 +205,12 @@
     },
     {
       "category": "Coal",
+      "title": "Meghalaya coal mine blast: Search and rescue operation called off; death toll 13",
+      "link": "https://energy.economictimes.indiatimes.com/news/coal/meghalaya-coal-mine-blast-search-and-rescue-operation-called-off-death-toll-13/137245173",
+      "pub_date": "Sat, 02 Jan 2027 15:30:32 +0530"
+    },
+    {
+      "category": "Coal",
       "title": "Coal India Q3FY27 production rises 46% QoQ to 220.9 mt, offtake up 17%: Emkay Research",
       "link": "https://energy.economictimes.indiatimes.com/news/coal/coal-india-q3fy27-production-rises-46-qoq-to-220-9-mt-offtake-up-17-emkay-research/137240153",
       "pub_date": "Sat, 02 Jan 2027 11:03:04 +0530"
@@ -222,10 +228,16 @@
       "pub_date": "Fri, 01 Jan 2027 12:13:12 +0530"
     },
     {
-      "category": "Coal",
-      "title": "West Bengal mine blast: Rescue efforts hit fresh hurdle as dewatering exercise halted",
-      "link": "https://energy.economictimes.indiatimes.com/news/coal/wb-mine-blast-rescue-efforts-hit-fresh-hurdle-as-dewatering-exercise-halted/137216422",
-      "pub_date": "Fri, 01 Jan 2027 10:52:35 +0530"
+      "category": "Oil & Gas",
+      "title": "West Asia conflict: Modi seeks safety of Indians, diverse crude supply",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/west-asia-conflict-modi-seeks-safety-of-indians-diverse-crude-supply/137246442",
+      "pub_date": "Sat, 02 Jan 2027 16:27:39 +0530"
+    },
+    {
+      "category": "Oil & Gas",
+      "title": "QatarEnergy suspends all port operations at Ras Laffan, Mesaieed amid regional security threats",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/qatarenergy-suspends-all-port-operations-at-ras-laffan-mesaieed-amid-regional-security-threats/137246045",
+      "pub_date": "Sat, 02 Jan 2027 16:08:29 +0530"
     },
     {
       "category": "Oil & Gas",
@@ -238,18 +250,6 @@
       "title": "Iran bans oil tanker loading at Persian Gulf terminals, threatens strikes",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/iran-bans-oil-tanker-loading-at-persian-gulf-terminals-threatens-strikes/137241754",
       "pub_date": "Sat, 02 Jan 2027 12:28:50 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "India brings windfall tax on diesel exports down to nil",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/india-brings-windfall-tax-on-diesel-exports-down-to-nil/137237455",
-      "pub_date": "Sat, 02 Jan 2027 07:51:34 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "Rupee closes first trading session of 2027 down 10 paise at 93.56/USD on crude surge, geopolitical tensions",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/rupee-closes-first-trading-session-of-2027-down-10-paise-at-93-56/usd-on-crude-surge-geopolitical-tensions/137224004",
-      "pub_date": "Fri, 01 Jan 2027 17:36:11 +0530"
     }
   ]
 }
