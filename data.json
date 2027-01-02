@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "02 Jan 2027, 04:18 AM IST",
+  "last_updated_ist": "02 Jan 2027, 08:44 AM IST",
   "source_status": "NPP Reachable + All-Sector Live RSS",
   "installed_capacity": {
     "total_gw": 568.47,
@@ -181,6 +181,12 @@
     },
     {
       "category": "Renewable",
+      "title": "Sunsure Energy to supply 130 MW hybrid renewable power to SJVN",
+      "link": "https://energy.economictimes.indiatimes.com/news/renewable/sunsure-energy-to-supply-130-mw-hybrid-renewable-power-to-sjvn/137237314",
+      "pub_date": "Sat, 02 Jan 2027 07:37:05 +0530"
+    },
+    {
+      "category": "Renewable",
       "title": "Coal India incorporates subsidiary for renewable projects in Uttar Pradesh",
       "link": "https://energy.economictimes.indiatimes.com/news/renewable/coal-india-incorporates-subsidiary-for-renewable-projects-in-uttar-pradesh/137222082",
       "pub_date": "Fri, 01 Jan 2027 16:15:01 +0530"
@@ -196,12 +202,6 @@
       "title": "NTPC Green Energy's installed capacity rises to 11,452.64 MW",
       "link": "https://energy.economictimes.indiatimes.com/news/renewable/ntpc-green-energys-installed-capacity-rises-to-11452-64-mw/137193701",
       "pub_date": "Thu, 31 Dec 2026 14:04:59 +0530"
-    },
-    {
-      "category": "Renewable",
-      "title": "Adani Wind secures ALMM listing for new 5 MW turbine",
-      "link": "https://energy.economictimes.indiatimes.com/news/renewable/adani-wind-secures-almm-listing-for-new-5-mw-turbine/137191235",
-      "pub_date": "Thu, 31 Dec 2026 12:20:20 +0530"
     },
     {
       "category": "Coal",
@@ -229,6 +229,12 @@
     },
     {
       "category": "Oil & Gas",
+      "title": "India brings windfall tax on diesel exports down to nil",
+      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/india-brings-windfall-tax-on-diesel-exports-down-to-nil/137237455",
+      "pub_date": "Sat, 02 Jan 2027 07:51:34 +0530"
+    },
+    {
+      "category": "Oil & Gas",
       "title": "Rupee closes first trading session of 2027 down 10 paise at 93.56/USD on crude surge, geopolitical tensions",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/rupee-closes-first-trading-session-of-2027-down-10-paise-at-93-56/usd-on-crude-surge-geopolitical-tensions/137224004",
       "pub_date": "Fri, 01 Jan 2027 17:36:11 +0530"
@@ -244,12 +250,6 @@
       "title": "Aviation turbine fuel prices cut for second straight month; LPG rates unchanged",
       "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/aviation-turbine-fuel-prices-cut-for-second-straight-month-lpg-rates-unchanged/137217458",
       "pub_date": "Fri, 01 Jan 2027 11:49:13 +0530"
-    },
-    {
-      "category": "Oil & Gas",
-      "title": "Crude oil prices retreat from highs, India's fuel price relief hinges on 2027 outlook",
-      "link": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/crude-oil-prices-retreat-from-highs-indias-fuel-price-relief-hinges-on-2027-outlook/137216774",
-      "pub_date": "Fri, 01 Jan 2027 11:14:46 +0530"
     }
   ]
 }
